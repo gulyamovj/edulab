@@ -1,0 +1,14 @@
+@use 'variable' as *;
+
+
+
+body {
+	background-color: $background;
+	font-family: "Acrom", sans-serif;
+	color: $text-primary;
+}
+
+
+main {
+	color: $text-primary;
+}
