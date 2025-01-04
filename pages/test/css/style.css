@@ -1,12 +1,11 @@
-@font-face {
-  font-family: Acrom;
-  src: url(fonts/Acrom-Regular.woff) format("woff");
-  font-weight: normal;
-  font-style: normal;
-}
 body {
   background-color: #F5F6F5;
   font-family: "Acrom", sans-serif;
+  color: #262626;
+}
+
+main {
+  color: #DFDFDF;
 }
 
 /*# sourceMappingURL=style.css.map */

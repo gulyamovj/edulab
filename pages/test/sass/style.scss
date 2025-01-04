@@ -1,7 +1,6 @@
 @use 'variable' as *;
 
 
-
 body {
 	background-color: $background;
 	font-family: "Acrom", sans-serif;
@@ -10,5 +9,5 @@ body {
 
 
 main {
-	color: $text-primary;
+	color: $text-secondary;
 }
