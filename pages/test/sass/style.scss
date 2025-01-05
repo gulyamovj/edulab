@@ -17,7 +17,8 @@ header {
 	align-items: center;
 	
 	ul {
-		padding: 5px 5px 5px 15px;
+		height: 40px;
+		padding: 0px 8px 0px 16px;
 		display: flex;
 		gap: 16px;
 		align-items: center;
@@ -33,6 +34,7 @@ header {
 			color: $black;
 
 			&:hover {
+				background-color: #fff;
 				color: $accent;
 			}
 		}
@@ -43,8 +45,9 @@ header {
 	all: unset;
 	background-color: $accent;
 	color: $white;
-	padding: 5px 10px;
-	border-radius: 7px;
+	padding: 0px 10px;
+	height: 28px;
+	border-radius: 8px;
 	cursor: pointer;
 }
 

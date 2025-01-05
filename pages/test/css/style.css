@@ -19,7 +19,8 @@ header {
   align-items: center;
 }
 header ul {
-  padding: 5px 5px 5px 15px;
+  height: 40px;
+  padding: 0px 8px 0px 16px;
   display: flex;
   gap: 16px;
   align-items: center;
@@ -41,8 +42,9 @@ header ul a:hover {
   all: unset;
   background-color: #D70C17;
   color: #FFFFFF;
-  padding: 5px 10px;
-  border-radius: 7px;
+  padding: 0px 10px;
+  height: 28px;
+  border-radius: 8px;
   cursor: pointer;
 }
 
