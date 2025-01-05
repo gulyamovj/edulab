@@ -1,3 +1,13 @@
-$background: #F5F6F5;
-$text-primary: #262626; 
-$text-secondary: #DFDFDF;
+$accent: #D70C17;
+$black: #262626;
+$grey: #DFDFDF;
+$grey-light: #EDEDED;
+$grey-lighter: #F5F5F5;
+$white: #FFFFFF;
+$white-opacity: rgba(255, 255, 255, 0.30);
+
+@font-face {
+	font-family: "Acrom";
+	src: url('../fonts/Acrom-Regular.woff2') format('woff2');
+	font-weight: 500;
+}

@@ -1,11 +1,58 @@
+@font-face {
+  font-family: "Acrom";
+  src: url("../fonts/Acrom-Regular.woff2") format("woff2");
+  font-weight: 500;
+}
 body {
-  background-color: #F5F6F5;
   font-family: "Acrom", sans-serif;
-  color: #262626;
+  background-color: #FFFFFF;
+}
+body .container {
+  padding: 0 16px;
+  max-width: 1520px;
+  margin: 0 auto;
 }
 
-main {
-  color: #DFDFDF;
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header ul {
+  padding: 5px 5px 5px 15px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  border: 2px solid #DFDFDF;
+  border-radius: 12px;
+}
+header ul li {
+  list-style: none;
+}
+header ul a {
+  text-decoration: none;
+  color: #262626;
+}
+header ul a:hover {
+  color: #D70C17;
+}
+
+.button {
+  all: unset;
+  background-color: #D70C17;
+  color: #FFFFFF;
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.button-outline {
+  all: unset;
+  color: #262626;
+  border: 2px solid #DFDFDF;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
 /*# sourceMappingURL=style.css.map */

@@ -2,12 +2,63 @@
 
 
 body {
-	background-color: $background;
-	font-family: "Acrom", sans-serif;
-	color: $text-primary;
+	font-family: 'Acrom', sans-serif;
+	background-color: $white;
+
+	.container{
+		padding: 0 16px;
+		max-width: 1520px;
+		margin: 0 auto;
+	}
 }
 
 
-main {
-	color: $text-secondary;
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	
+
+	ul {
+		padding: 5px 5px 5px 15px;
+		display: flex;
+		gap: 16px;
+		align-items: center;
+		border: 2px solid $grey;
+		border-radius: 12px;
+		
+
+		li {
+			list-style: none;
+		}
+
+		a {
+			text-decoration: none;
+			color: $black;
+
+			&:hover {
+				color: $accent;
+			}
+		}
+	}
 }
+
+.button {
+	all: unset;
+	background-color: $accent;
+	color: $white;
+	padding: 5px 10px;
+	border-radius: 7px;
+	cursor: pointer;
+}
+
+.button-outline{
+	all: unset;
+	color: $black;
+	border: 2px solid $grey;
+	padding: 10px 20px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+
