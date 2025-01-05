@@ -1,6 +1,5 @@
 @use 'variable' as *;
 
-
 body {
 	font-family: 'Acrom', sans-serif;
 	background-color: $white;
@@ -12,13 +11,11 @@ body {
 	}
 }
 
-
 header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 	
-
 	ul {
 		padding: 5px 5px 5px 15px;
 		display: flex;
@@ -26,7 +23,6 @@ header {
 		align-items: center;
 		border: 2px solid $grey;
 		border-radius: 12px;
-		
 
 		li {
 			list-style: none;
