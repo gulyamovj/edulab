@@ -1,4 +1,7 @@
+@import "../variables";
+
 .sidebar {
+    font-family: 'Roboto', sans-serif;
     position: fixed;
     height: 100vh;
     top: 0;
@@ -14,7 +17,7 @@
     &__top{
         display: flex;
         flex-direction: column;
-        gap: 40px;
+        gap: 32px;
     }
 
     &__header {
@@ -22,7 +25,7 @@
         display: flex;
         justify-content: center;
         padding: 8px;
-        border-radius: 1000px;
+        border-radius: 8px;
     }
 
     &__search {
@@ -89,9 +92,10 @@
 
         &:hover{
             background-color: rgba(78, 78, 95, 0.20);
+            cursor: pointer;
         }
 
-        .left {
+        &_left {
             display: flex;
             gap: 8px;
             width: 100%;

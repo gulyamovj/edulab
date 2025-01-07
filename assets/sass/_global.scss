@@ -1,0 +1,27 @@
+@import "variables";
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    background-color: $background-page-2;
+    color: $foreground-default
+}
+
+.wrapper {
+    display: flex;
+}
+
+
+.content {
+    padding: 24px 40px 24px 380px;
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 1500px;
+    margin: 0 auto;
+    gap: 24px;
+}
