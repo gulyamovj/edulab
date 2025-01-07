@@ -91,10 +91,94 @@ ul li {
   margin: 0;
 }
 
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Thin.ttf) format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Light.ttf) format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Medium.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Black.ttf) format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-ThinItalic.ttf) format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-LightItalic.ttf) format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-MediumItalic.ttf) format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-BoldItalic.ttf) format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-BlackItalic.ttf) format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
 /* BASE */
 /* TITLES */
 .accent-title-1 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 36px;
   font-style: normal;
   font-weight: 500;
@@ -103,7 +187,7 @@ ul li {
 }
 
 .accent-title-2 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 24px;
   font-style: normal;
   font-weight: 500;
@@ -112,7 +196,7 @@ ul li {
 }
 
 .title-1 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 24px;
   font-style: normal;
   font-weight: 500;
@@ -121,7 +205,7 @@ ul li {
 }
 
 .title-2 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 20px;
   font-style: normal;
   font-weight: 700;
@@ -130,7 +214,7 @@ ul li {
 }
 
 .title-3 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 17px;
   font-style: normal;
   font-weight: 500;
@@ -140,7 +224,7 @@ ul li {
 
 /* HEADLINE */
 .headline-1 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 16px;
   font-style: normal;
   font-weight: 500;
@@ -149,7 +233,7 @@ ul li {
 }
 
 .headline-2 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 15px;
   font-style: normal;
   font-weight: 500;
@@ -159,7 +243,7 @@ ul li {
 
 /* TEXT */
 .text {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 16px;
   font-style: normal;
   font-weight: 400;
@@ -169,8 +253,8 @@ ul li {
 
 /* PARAGRAPH */
 .paragraph-1 {
-  font-family: var(--Body, Roboto);
-  font-size: var(--Base-Paragraph-1-Size, 15px);
+  font-family: "Roboto";
+  font-size: 15px;
   font-style: normal;
   font-weight: 400;
   line-height: 20px;
@@ -178,7 +262,7 @@ ul li {
 }
 
 .paragraph-2 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -188,7 +272,7 @@ ul li {
 
 /* SUBHEAD */
 .subhead {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 14px;
   font-style: normal;
   font-weight: 400;
@@ -198,7 +282,7 @@ ul li {
 
 /* FOOTNOTE */
 .footnote {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 13px;
   font-style: normal;
   font-weight: 400;
@@ -207,7 +291,7 @@ ul li {
 }
 
 .footnote-caps {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 13px;
   font-style: normal;
   font-weight: 500;
@@ -218,7 +302,7 @@ ul li {
 
 /* CAPTION */
 .caption-1 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 12px;
   font-style: normal;
   font-weight: 400;
@@ -227,7 +311,7 @@ ul li {
 }
 
 .caption-1-caps {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 12px;
   font-style: normal;
   font-weight: 400;
@@ -237,7 +321,7 @@ ul li {
 }
 
 .caption-2 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 11px;
   font-style: normal;
   font-weight: 400;
@@ -246,7 +330,7 @@ ul li {
 }
 
 .caption-2-caps {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 11px;
   font-style: normal;
   font-weight: 400;
@@ -256,7 +340,7 @@ ul li {
 }
 
 .caption-3 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 10px;
   font-style: normal;
   font-weight: 400;
@@ -265,7 +349,7 @@ ul li {
 }
 
 .caption-3 {
-  font-family: Roboto;
+  font-family: "Roboto";
   font-size: 10px;
   font-style: normal;
   font-weight: 400;
@@ -276,7 +360,286 @@ ul li {
 
 /* CUSTOM TYPO */
 .title-2-custom {
-  font-family: Roboto;
+  font-family: "Roboto";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+}
+
+/* 🌝 light */
+/* color */
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Thin.ttf) format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Light.ttf) format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Medium.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Black.ttf) format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-ThinItalic.ttf) format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-LightItalic.ttf) format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-Italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-MediumItalic.ttf) format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-BoldItalic.ttf) format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url(../fonts/Roboto-BlackItalic.ttf) format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+/* BASE */
+/* TITLES */
+.accent-title-1 {
+  font-family: "Roboto";
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 44px;
+  letter-spacing: 0px;
+}
+
+.accent-title-2 {
+  font-family: "Roboto";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 32px;
+  letter-spacing: 0px;
+}
+
+.title-1 {
+  font-family: "Roboto";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: -0.48px;
+}
+
+.title-2 {
+  font-family: "Roboto";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: -0.2px;
+}
+
+.title-3 {
+  font-family: "Roboto";
+  font-size: 17px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 22px;
+  letter-spacing: -0.17px;
+}
+
+/* HEADLINE */
+.headline-1 {
+  font-family: "Roboto";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.16px;
+}
+
+.headline-2 {
+  font-family: "Roboto";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.07px;
+}
+
+/* TEXT */
+.text {
+  font-family: "Roboto";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+/* PARAGRAPH */
+.paragraph-1 {
+  font-family: "Roboto";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+.paragraph-2 {
+  font-family: "Roboto";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+/* SUBHEAD */
+.subhead {
+  font-family: "Roboto";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: 0px;
+}
+
+/* FOOTNOTE */
+.footnote {
+  font-family: "Roboto";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 16px;
+  letter-spacing: 0px;
+}
+
+.footnote-caps {
+  font-family: "Roboto";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 16px;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+}
+
+/* CAPTION */
+.caption-1 {
+  font-family: "Roboto";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0.2px;
+}
+
+.caption-1-caps {
+  font-family: "Roboto";
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+}
+
+.caption-2 {
+  font-family: "Roboto";
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0.3px;
+}
+
+.caption-2-caps {
+  font-family: "Roboto";
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.caption-3 {
+  font-family: "Roboto";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+  letter-spacing: 0.3px;
+}
+
+.caption-3 {
+  font-family: "Roboto";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 12px;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+/* CUSTOM TYPO */
+.title-2-custom {
+  font-family: "Roboto";
   font-size: 20px;
   font-style: normal;
   font-weight: 500;
@@ -318,396 +681,6 @@ body {
   gap: 24px;
 }
 
-/* BASE */
-/* TITLES */
-.accent-title-1 {
-  font-family: Roboto;
-  font-size: 36px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 44px;
-  letter-spacing: 0px;
-}
-
-.accent-title-2 {
-  font-family: Roboto;
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 32px;
-  letter-spacing: 0px;
-}
-
-.title-1 {
-  font-family: Roboto;
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 28px;
-  letter-spacing: -0.48px;
-}
-
-.title-2 {
-  font-family: Roboto;
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: 24px;
-  letter-spacing: -0.2px;
-}
-
-.title-3 {
-  font-family: Roboto;
-  font-size: 17px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 22px;
-  letter-spacing: -0.17px;
-}
-
-/* HEADLINE */
-.headline-1 {
-  font-family: Roboto;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  letter-spacing: -0.16px;
-}
-
-.headline-2 {
-  font-family: Roboto;
-  font-size: 15px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  letter-spacing: -0.07px;
-}
-
-/* TEXT */
-.text {
-  font-family: Roboto;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-/* PARAGRAPH */
-.paragraph-1 {
-  font-family: var(--Body, Roboto);
-  font-size: var(--Base-Paragraph-1-Size, 15px);
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-.paragraph-2 {
-  font-family: Roboto;
-  font-size: 14px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-/* SUBHEAD */
-.subhead {
-  font-family: Roboto;
-  font-size: 14px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 18px;
-  letter-spacing: 0px;
-}
-
-/* FOOTNOTE */
-.footnote {
-  font-family: Roboto;
-  font-size: 13px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 16px;
-  letter-spacing: 0px;
-}
-
-.footnote-caps {
-  font-family: Roboto;
-  font-size: 13px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 16px;
-  letter-spacing: 0.2px;
-  text-transform: uppercase;
-}
-
-/* CAPTION */
-.caption-1 {
-  font-family: Roboto;
-  font-size: 12px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.2px;
-}
-
-.caption-1-caps {
-  font-family: Roboto;
-  font-size: 12px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.2px;
-  text-transform: uppercase;
-}
-
-.caption-2 {
-  font-family: Roboto;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.3px;
-}
-
-.caption-2-caps {
-  font-family: Roboto;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
-}
-
-.caption-3 {
-  font-family: Roboto;
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 12px;
-  letter-spacing: 0.3px;
-}
-
-.caption-3 {
-  font-family: Roboto;
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 12px;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
-}
-
-/* CUSTOM TYPO */
-.title-2-custom {
-  font-family: Roboto;
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 24px;
-  letter-spacing: -0.2px;
-}
-
-/* 🌝 light */
-/* color */
-/* BASE */
-/* TITLES */
-.accent-title-1 {
-  font-family: Roboto;
-  font-size: 36px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 44px;
-  letter-spacing: 0px;
-}
-
-.accent-title-2 {
-  font-family: Roboto;
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 32px;
-  letter-spacing: 0px;
-}
-
-.title-1 {
-  font-family: Roboto;
-  font-size: 24px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 28px;
-  letter-spacing: -0.48px;
-}
-
-.title-2 {
-  font-family: Roboto;
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 700;
-  line-height: 24px;
-  letter-spacing: -0.2px;
-}
-
-.title-3 {
-  font-family: Roboto;
-  font-size: 17px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 22px;
-  letter-spacing: -0.17px;
-}
-
-/* HEADLINE */
-.headline-1 {
-  font-family: Roboto;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  letter-spacing: -0.16px;
-}
-
-.headline-2 {
-  font-family: Roboto;
-  font-size: 15px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  letter-spacing: -0.07px;
-}
-
-/* TEXT */
-.text {
-  font-family: Roboto;
-  font-size: 16px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-/* PARAGRAPH */
-.paragraph-1 {
-  font-family: var(--Body, Roboto);
-  font-size: var(--Base-Paragraph-1-Size, 15px);
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-.paragraph-2 {
-  font-family: Roboto;
-  font-size: 14px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 20px;
-  letter-spacing: 0px;
-}
-
-/* SUBHEAD */
-.subhead {
-  font-family: Roboto;
-  font-size: 14px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 18px;
-  letter-spacing: 0px;
-}
-
-/* FOOTNOTE */
-.footnote {
-  font-family: Roboto;
-  font-size: 13px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 16px;
-  letter-spacing: 0px;
-}
-
-.footnote-caps {
-  font-family: Roboto;
-  font-size: 13px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 16px;
-  letter-spacing: 0.2px;
-  text-transform: uppercase;
-}
-
-/* CAPTION */
-.caption-1 {
-  font-family: Roboto;
-  font-size: 12px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.2px;
-}
-
-.caption-1-caps {
-  font-family: Roboto;
-  font-size: 12px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.2px;
-  text-transform: uppercase;
-}
-
-.caption-2 {
-  font-family: Roboto;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.3px;
-}
-
-.caption-2-caps {
-  font-family: Roboto;
-  font-size: 11px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 14px;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
-}
-
-.caption-3 {
-  font-family: Roboto;
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 12px;
-  letter-spacing: 0.3px;
-}
-
-.caption-3 {
-  font-family: Roboto;
-  font-size: 10px;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 12px;
-  letter-spacing: 0.3px;
-  text-transform: uppercase;
-}
-
-/* CUSTOM TYPO */
-.title-2-custom {
-  font-family: Roboto;
-  font-size: 20px;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 24px;
-  letter-spacing: -0.2px;
-}
-
-/* 🌝 light */
-/* color */
 .sidebar {
   font-family: "Roboto", sans-serif;
   position: fixed;

@@ -1,8 +1,110 @@
+$heading:    'Roboto';
+$body:        'Roboto';
+$descriptors: 'Roboto';
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Thin.ttf) format("truetype");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Light.ttf) format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Regular.ttf) format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Medium.ttf) format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Bold.ttf) format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Black.ttf) format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+// ITALIC
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-ThinItalic.ttf) format("truetype");
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-LightItalic.ttf) format("truetype");
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-Italic.ttf) format("truetype");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-MediumItalic.ttf) format("truetype");
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-BoldItalic.ttf) format("truetype");
+    font-weight: 700;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url(../fonts/Roboto-BlackItalic.ttf) format("truetype");
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
 /* BASE */
 /* TITLES */
 
 .accent-title-1 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 36px;
     font-style: normal;
     font-weight: 500;
@@ -11,7 +113,7 @@
 }
 
 .accent-title-2 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 24px;
     font-style: normal;
     font-weight: 500;
@@ -20,7 +122,7 @@
 }
 
 .title-1 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 24px;
     font-style: normal;
     font-weight: 500;
@@ -29,7 +131,7 @@
 }
 
 .title-2 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 20px;
     font-style: normal;
     font-weight: 700;
@@ -38,7 +140,7 @@
 }
 
 .title-3 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 17px;
     font-style: normal;
     font-weight: 500;
@@ -49,7 +151,7 @@
 /* HEADLINE */
 
 .headline-1 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 16px;
     font-style: normal;
     font-weight: 500;
@@ -58,7 +160,7 @@
 }
 
 .headline-2 {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 15px;
     font-style: normal;
     font-weight: 500;
@@ -69,7 +171,7 @@
 /* TEXT */
 
 .text {
-    font-family: Roboto;
+    font-family: $body;
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -80,8 +182,8 @@
 /* PARAGRAPH */
 
 .paragraph-1 {
-    font-family: var(--Body, Roboto);
-    font-size: var(--Base-Paragraph-1-Size, 15px);
+    font-family: $body;
+    font-size: 15px;
     font-style: normal;
     font-weight: 400;
     line-height: 20px; 
@@ -89,7 +191,7 @@
 }
 
 .paragraph-2 {
-    font-family: Roboto;
+    font-family: $body;
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
@@ -100,7 +202,7 @@
 /* SUBHEAD */
 
 .subhead {
-    font-family: Roboto;
+    font-family: $body;
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
@@ -111,7 +213,7 @@
 /* FOOTNOTE */
 
 .footnote {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 13px;
     font-style: normal;
     font-weight: 400;
@@ -120,7 +222,7 @@
 }
 
 .footnote-caps {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 13px;
     font-style: normal;
     font-weight: 500;
@@ -132,7 +234,7 @@
 /* CAPTION */
 
 .caption-1 {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 12px;
     font-style: normal;
     font-weight: 400;
@@ -141,7 +243,7 @@
 }
 
 .caption-1-caps {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 12px;
     font-style: normal;
     font-weight: 400;
@@ -151,7 +253,7 @@
 }
 
 .caption-2 {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 11px;
     font-style: normal;
     font-weight: 400;
@@ -160,7 +262,7 @@
 }
 
 .caption-2-caps {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 11px;
     font-style: normal;
     font-weight: 400;
@@ -170,7 +272,7 @@
 }
 
 .caption-3 {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 10px;
     font-style: normal;
     font-weight: 400;
@@ -179,7 +281,7 @@
 }
 
 .caption-3 {
-    font-family: Roboto;
+    font-family: $descriptors;
     font-size: 10px;
     font-style: normal;
     font-weight: 400;
@@ -191,7 +293,7 @@
 /* CUSTOM TYPO */
 
 .title-2-custom {
-    font-family: Roboto;
+    font-family: $heading;
     font-size: 20px;
     font-style: normal;
     font-weight: 500;
