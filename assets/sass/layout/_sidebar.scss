@@ -5,12 +5,13 @@
     top: 0;
     left: 0;
     width: 330px; 
-    background-color: #ffffff; 
+    background-color: $background-surface-1; 
     
     padding: 16px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+
 
     &__top{
         display: flex;
@@ -19,7 +20,7 @@
     }
 
     &__header {
-        background-color: rgba(78, 78, 95, 0.10);
+        background-color: $neutral-container-default;
         display: flex;
         justify-content: center;
         padding: 8px;
@@ -34,8 +35,7 @@
         width: 100%;
         height: 48px;
         border-radius: 32px;
-        border: 1px solid rgba(78, 78, 95, 0.15);
-        background:  rgba(255, 255, 255, 0.00);
+        border: 1px solid $border-muted;
 
         & > input {
             flex: 1;
@@ -53,27 +53,29 @@
     }
 
     &__item {
-        color: #4E4E5F;
+        color: $foreground-soft;
         border-radius: 999px;
         display: flex;
         align-items: center;
         padding: 0 12px;
         gap: 12px;
         height: 44px;
+        transition: all 0.3s ease, 0.3s ease;
 
         &--active {
-            color: #101013;
-            background-color: rgba(0, 85, 255, 0.10);
+            color: $foreground-default;
+            background-color: $accent-container-default;
 
             &:hover{
-                background-color: rgba(0, 85, 255, 0.10);
+                background-color: $accent-container-default;
             }
         }
 
-        &:hover {
-            background-color: rgba(78, 78, 95, 0.05);
+        &:not(&--active):hover {
+            background-color: $neutral-container-soft;
             cursor: pointer;
         }
+
     }
 
     &__footer{
@@ -84,17 +86,21 @@
 
     &__profile{
         display: flex;
+        align-items: center;
+        
         padding: 8px;
-        background-color: rgba(78, 78, 95, 0.10);
+        background-color: $neutral-container-soft;
         border-radius: 999px;
-
+        transition: all 0.2s ease, 0.2s ease;
+        
         &:hover{
-            background-color: rgba(78, 78, 95, 0.20);
+            background-color: $neutral-container-hover;
             cursor: pointer;
         }
 
         &_left {
             display: flex;
+            align-items: center;
             gap: 8px;
             width: 100%;
 
@@ -104,26 +110,12 @@
             }
         }
 
-        &__name {
-            color: #101013;
-            font-feature-settings: 'liga' off;
-            font-family: Roboto;
-            font-size: 15px;
-            font-style: normal;
-            font-weight: 500;
-            line-height: var(--Base-Headline-2-Line-height, 20px); /* 133.333% */
-            letter-spacing: var(--Base-Headline-2-Letter-spacing, -0.07px);
+        &_name {
+            color: $foreground-default;
         }
 
-        &__mail{
-            color:  #8C8C97;
-            font-feature-settings: 'liga' off;
-            font-family: Roboto;
-            font-size: 12px;
-            font-style: normal;
-            font-weight: 400;
-            line-height: 14px;
-            letter-spacing: 0.2px;
+        &_mail {
+            color: $foreground-muted;
         }
     }
 }
