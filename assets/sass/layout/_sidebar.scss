@@ -1,0 +1,127 @@
+.sidebar {
+    position: fixed;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    width: 330px; 
+    background-color: #ffffff; 
+    
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    &__top{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    &__header {
+        background-color: rgba(78, 78, 95, 0.10);
+        display: flex;
+        justify-content: center;
+        padding: 8px;
+        border-radius: 1000px;
+    }
+
+    &__search {
+        display: flex;
+        align-items: center;
+        padding: 0px 12px;
+        gap: 12px;
+        width: 100%;
+        height: 48px;
+        border-radius: 32px;
+        border: 1px solid rgba(78, 78, 95, 0.15);
+        background:  rgba(255, 255, 255, 0.00);
+
+        & > input {
+            flex: 1;
+            height: 40px;
+            border: none;
+            outline: none;
+            font-size: 18px;
+        }
+    }
+
+    &__nav{
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    &__item {
+        color: #4E4E5F;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        gap: 12px;
+        height: 44px;
+
+        &--active {
+            color: #101013;
+            background-color: rgba(0, 85, 255, 0.10);
+
+            &:hover{
+                background-color: rgba(0, 85, 255, 0.10);
+            }
+        }
+
+        &:hover {
+            background-color: rgba(78, 78, 95, 0.05);
+            cursor: pointer;
+        }
+    }
+
+    &__footer{
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    &__profile{
+        display: flex;
+        padding: 8px;
+        background-color: rgba(78, 78, 95, 0.10);
+        border-radius: 999px;
+
+        &:hover{
+            background-color: rgba(78, 78, 95, 0.20);
+        }
+
+        .left {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+
+            & img {
+                height: 36px;
+                width: 36px;
+            }
+        }
+
+        &__name {
+            color: #101013;
+            font-feature-settings: 'liga' off;
+            font-family: Roboto;
+            font-size: 15px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: var(--Base-Headline-2-Line-height, 20px); /* 133.333% */
+            letter-spacing: var(--Base-Headline-2-Letter-spacing, -0.07px);
+        }
+
+        &__mail{
+            color:  #8C8C97;
+            font-feature-settings: 'liga' off;
+            font-family: Roboto;
+            font-size: 12px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 14px;
+            letter-spacing: 0.2px;
+        }
+    }
+}
