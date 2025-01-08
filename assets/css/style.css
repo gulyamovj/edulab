@@ -7,35 +7,6 @@ nav ul {
     row-gap: 20px;
 }
 
-/* .chip {
-    color: #101013;
-    text-align: center;
-    font-feature-settings: 'liga' off;
-    font-size: 15px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: 20px; 
-
-    padding: 6px 20px;
-    border-radius: var(--rounded-lg, 8px);
-    border: 2px solid var(--static-transparent, rgba(255, 255, 255, 0.00));
-    background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
-
-}
-
-.chip:hover {
-    background: rgba(78, 78, 95, 0.20);
-}
-
-.chip--active {
-    color: #FFF;
-    background: #373743;
-}
-
-.chip--active:hover {
-    color: #FFF;
-    background: #373743;
-} */
 
 /* NAV ITEMS END */
 

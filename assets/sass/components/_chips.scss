@@ -1,14 +1,10 @@
 .chip {
     color: $foreground-muted;
     text-align: center;
-    font-feature-settings: 'liga' off;
-    font-size: 15px;
-    font-style: normal;
-    font-weight: 500;
-    line-height: 20px; 
+
 
     padding: 6px 20px;
-    border-radius: var(--rounded-lg, 8px);
+    border-radius: 8px;
     border: 2px solid var(--static-transparent, rgba(255, 255, 255, 0.00));
     background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
 
@@ -17,12 +13,12 @@
     }
 
     &--active {
-        color: #FFF;
-        background-color: #373743;
+        color:$accent-on-container;
+        background-color: $neutral-container-soft;
 
         &:hover{
             color: #FFF;
-            background-color: #373743;
+            background-color: #07071a;
         }
     }
 
