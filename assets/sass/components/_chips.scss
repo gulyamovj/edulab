@@ -1,0 +1,36 @@
+.chip {
+    color: $foreground-muted;
+    text-align: center;
+    font-feature-settings: 'liga' off;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 20px; 
+
+    padding: 6px 20px;
+    border-radius: var(--rounded-lg, 8px);
+    border: 2px solid var(--static-transparent, rgba(255, 255, 255, 0.00));
+    background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
+
+    &:not(&:--active):hover {
+        background-color: rgba(26, 26, 65, 0.2);
+    }
+
+    &--active {
+        color: #FFF;
+        background-color: #373743;
+
+        &:hover{
+            color: #FFF;
+            background-color: #373743;
+        }
+    }
+
+}
+
+&:not(&--active):hover {
+    background-color: $neutral-container-soft;
+    cursor: pointer;
+}
+
+
