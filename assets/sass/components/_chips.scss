@@ -1,32 +1,25 @@
 .chip {
-    color: $foreground-muted;
-    text-align: center;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
 
+    color: $foreground-default;
+    font-weight: 500;
+    padding: 0px 12px;
+    height: 32px;
+    border-radius: 999px;
+    background-color: $neutral-container-default;
 
-    padding: 6px 20px;
-    border-radius: 8px;
-    border: 2px solid var(--static-transparent, rgba(255, 255, 255, 0.00));
-    background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
-
-    &:not(&:--active):hover {
-        background-color: rgba(26, 26, 65, 0.2);
-    }
+    transition: background 0.2s ease-in-out;
 
     &--active {
-        color:$accent-on-container;
-        background-color: $neutral-container-soft;
-
-        &:hover{
-            color: #FFF;
-            background-color: #07071a;
-        }
+        color: $neutral-on-neutral;
+        background-color: $neutral-active;
     }
 
+    &:not(&--active):hover {
+        background-color: $neutral-container-hover;
+        cursor: pointer;
+    }
 }
-
-&:not(&--active):hover {
-    background-color: $neutral-container-soft;
-    cursor: pointer;
-}
-
-

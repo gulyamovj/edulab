@@ -589,27 +589,24 @@ body {
 }
 
 .chip {
-  color: #101013;
-  text-align: center;
-  -webkit-font-feature-settings: "liga" off;
-          font-feature-settings: "liga" off;
-  font-size: 15px;
-  font-style: normal;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: hsl(240, 9%, 7%);
   font-weight: 500;
-  line-height: 20px;
-  padding: 6px 20px;
-  border-radius: var(--rounded-lg, 8px);
-  border: 2px solid var(--static-transparent, rgba(255, 255, 255, 0));
-  background: var(--neutral-container-default, rgba(78, 78, 95, 0.1));
-}
-.chip:not(.chip:--active):hover {
-  background-color: rgba(26, 26, 65, 0.2);
+  padding: 0px 12px;
+  height: 32px;
+  border-radius: 999px;
+  background-color: hsla(240, 10%, 34%, 0.1);
+  -webkit-transition: background 0.2s ease-in-out;
+  transition: background 0.2s ease-in-out;
 }
 .chip--active {
-  color: #FFF;
-  background-color: #373743;
+  color: hsl(0, 0%, 100%);
+  background-color: hsl(240, 10%, 24%);
 }
-.chip--active:hover {
-  color: #FFF;
-  background-color: #373743;
+.chip:not(.chip--active):hover {
+  background-color: hsla(240, 10%, 34%, 0.2);
+  cursor: pointer;
 }
