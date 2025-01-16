@@ -12,5 +12,5 @@ function activeClassToggler(itemsSelector, activeClass){
 // FOR SIDEBAR
 activeClassToggler('.sidebar__item', 'sidebar__item--active');
 
-// fFOR CHIPS
+// FOR CHIPS
 activeClassToggler('.chip', 'chip--active');
