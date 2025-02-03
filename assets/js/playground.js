@@ -1,3 +1,7 @@
-// JS file for testings
+let pause = true;
 
-console.log(1 + "9" * 2);
+function isPaused() {
+    pause = !pause;
+}
+
+console.log(pause);
