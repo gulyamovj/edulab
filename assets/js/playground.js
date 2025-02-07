@@ -5,3 +5,5 @@ function isPaused() {
 }
 
 console.log(pause);
+
+var someNew, someOld, noCode;
