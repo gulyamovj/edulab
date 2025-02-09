@@ -607,3 +607,42 @@ body {
   background-color: hsla(240, 10%, 34%, 0.2);
   cursor: pointer;
 }
+
+.segment-control ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  border-radius: var(--rounded-lg, 8px);
+  background: var(--neutral-container-default, rgba(78, 78, 95, 0.1));
+  padding: 2px;
+}
+
+.segment-control ul li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}
+
+.segment-control .element {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 8px 16px;
+  height: 36px;
+  border-radius: 6px;
+}
+
+.segment-control .element:hover {
+  background: var(--neutral-container-default, rgba(78, 78, 95, 0.1));
+}
+
+.segment-control .active {
+  background-color: #fff;
+}
+
+.segment-control .active:hover {
+  background-color: #fff;
+}

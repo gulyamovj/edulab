@@ -1,3 +1,5 @@
+// Function for switching the active element
+
 function activeClassToggler(itemsSelector, activeClass){
     const items = document.querySelectorAll(itemsSelector);
     
@@ -14,3 +16,6 @@ activeClassToggler('.sidebar__item', 'sidebar__item--active');
 
 // FOR CHIPS
 activeClassToggler('.chip', 'chip--active');
+
+// SEGMENT CONTROLL
+activeClassToggler('');
