@@ -18,4 +18,4 @@ activeClassToggler('.sidebar__item', 'sidebar__item--active');
 activeClassToggler('.chip', 'chip--active');
 
 // SEGMENT CONTROLL
-activeClassToggler('');
+activeClassToggler('.segmentControl-element', 'segmentControl-element--active');

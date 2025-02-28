@@ -1,30 +1,31 @@
-.segment-control ul {
-    display: flex;
-    border-radius: var(--rounded-lg, 8px);
-    background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
-    padding: 2px;
-}
+.segmentControl {
 
-.segment-control ul li{
-    display: flex;
-}
+    ul {
+        display: flex;
+        border-radius: var(--rounded-lg, 8px);
+        background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
+        padding: 2px;
 
-.segment-control .element {
-    display: flex;
-    align-items: center;
-    padding: 8px 16px;
-    height: 36px;
-    border-radius: 6px;
-}
+        li {
+            display: flex;
+        }
+    }
 
-.segment-control .element:hover {
-    background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
-}
+    &-element {
+        display: flex;
+        align-items: center;
+        padding: 8px 16px;
+        height: 36px;
+        border-radius: 6px;
 
-.segment-control .active {
-    background-color: #fff;
-}
+        &:not(&--active):hover {
+            background: var(--neutral-container-default, rgba(78, 78, 95, 0.10));
+            cursor: pointer;
+        }
 
-.segment-control .active:hover {
-    background-color: #fff;
+        &--active{
+            background-color: #fff;
+        }
+    }
+
 }
