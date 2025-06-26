@@ -1,0 +1,97 @@
+.header{
+    width: 100%;
+
+    &__top {
+        background-color: var(--background-surface-1);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 64px;
+        padding: 0 32px;
+
+        .left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+    }
+
+    &__sub{
+        background-color: var(--background-surface-1);
+        border-top: 1px solid var(--border-muted);
+        padding: 12px 32px;
+
+        &-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            font-size: 16px;
+
+            a {
+                display: inline-flex;
+            }
+        }
+    }
+}
+
+.hero {
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+
+    background: linear-gradient(95deg, var(--accent-container-default, rgba(119, 22, 54, 0.10)) 0%, var(--status-04-container-default, rgba(153, 36, 255, 0.10)) 100%);
+
+    &__inner {
+        display: flex;
+        margin: auto;
+        flex-direction: column;
+        gap: var(--space-x6);
+        align-items: center;
+
+        text-align: center;
+    }
+
+    &__medium ul {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: var(--space-x2-5, 0.625rem);
+    }
+}
+
+.badge {
+    display: flex;
+    height: var(--size-32, 2rem);
+    padding: 0rem var(--space-x4, 1rem);
+    justify-content: center;
+    align-items: center;
+    gap: var(--Badge-s-spacing, 0.5rem);
+
+    border-radius: var(--rounded-round, 624.9375rem);
+    background: var(--background-surface-1, #FFF);
+}
+
+.recomendation {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(115, 112, 112);
+    padding: 80px 0;
+
+    &__inner{
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    &__header{
+        display: flex;
+    }
+
+    &__items{
+        display: flex;
+    }
+}

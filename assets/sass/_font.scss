@@ -1,0 +1,176 @@
+:root {
+    --headings: 'Roboto', sans-serif;
+    --body: 'Roboto', sans-serif;
+    --descriptors: 'Roboto', sans-serif;
+}
+
+.text-size-base {
+    font-family: var(--body);
+    font-size: 16px;
+}
+
+.accent-title-1 {
+    font-family: var(--headings);
+    font-size: 2.25rem;
+    font-weight: 500;
+    line-height: 2.75rem;
+    letter-spacing: 0rem;
+}
+
+.accent-title-2 {
+    font-family: var(--headings);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 2rem;
+    letter-spacing: 0rem;
+}
+
+.title-1 {
+    font-family: var(--headings);
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.75rem;
+    letter-spacing: -0.03rem;
+}
+
+.title-2 {
+    font-family: var(--headings);
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+    letter-spacing: -0.0125rem;
+}
+
+.title-3 {
+    font-family: var(--headings);
+    font-size: 1.0625rem;
+    font-weight: 500;
+    line-height: 1.375rem;
+    letter-spacing: -0.01063rem;
+}
+
+.headline-1 {
+    font-family: var(--headings);
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    letter-spacing: -0.01rem;
+}
+
+.headline-2 {
+    font-family: var(--headings);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    line-height: 1.25rem;
+    letter-spacing: -0.00438rem;
+}
+
+.text {
+    font-family: var(--body);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: 0rem;
+}
+
+.paragraph-1 {
+    font-family: var(--body);
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: 0rem;
+}
+
+.paragraph-2 {
+    font-family: var(--body);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.25rem;
+    letter-spacing: 0rem;
+}
+
+.subhead {
+    font-family: var(--body);
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.125rem;
+    letter-spacing: 0rem;
+}
+
+.footnote {
+    font-family: var(--descriptors);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1rem;
+    letter-spacing: 0rem;
+}
+
+.footnote-caps {
+    font-family: var(--descriptors);
+    font-size: 0.8125rem;
+    font-weight: 400;
+    line-height: 1rem;
+    letter-spacing: 0.0125rem;
+    text-transform: uppercase;
+}
+
+.caption-1 {
+    font-family: var(--descriptors);
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 0.875rem;
+    letter-spacing: 0.0125rem;
+}
+
+.caption-1-caps {
+    font-family: var(--descriptors);
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 0.875rem;
+    letter-spacing: 0.0125rem;
+    text-transform: uppercase;
+}
+
+.caption-2 {
+    font-family: var(--descriptors);
+    font-size: 0.6875rem;
+    font-weight: 400;
+    line-height: 0.875rem;
+    letter-spacing: 0.01875rem;
+}
+
+.caption-2-caps {
+    font-family: var(--descriptors);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    line-height: 0.875rem;
+    letter-spacing: 0.01875rem;
+    text-transform: uppercase;
+}
+
+.caption-3 {
+    font-family: var(--descriptors);
+    font-size: 0.625rem;
+    font-weight: 400;
+    line-height: 0.75rem;
+    letter-spacing: 0rem;
+}
+
+.caption-3-caps {
+    font-family: var(--descriptors);
+    font-size: 0.625rem;
+    font-weight: 600;
+    line-height: 0.75rem;
+    letter-spacing: 0.01875rem;
+    text-transform: uppercase;
+}
+
+// CUSTOMS
+
+h1 {
+    font-family: var(--headings, Roboto);
+    font-size: 4rem;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 95%; /* 3.8rem */
+}
