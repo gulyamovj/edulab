@@ -1,11 +1,17 @@
 .container-medium {
     max-width: 720px;
+    width: 100%;
     padding: 0 16px;
+    margin: 0 auto;
 }
 
 .container-large {
     max-width: 1200px;
+    width: 100%;
     padding: 0 16px;
-    display: flex;
-    flex-direction: column;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 80px 0;
 }

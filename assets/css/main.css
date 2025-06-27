@@ -1,87 +1,3 @@
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Thin"), local("Roboto-Thin"), url("Roboto-Thin.woff2") format("woff2"), url("Roboto-Thin.woff") format("woff");
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto"), local("Roboto-Regular"), url("Roboto-Regular.woff2") format("woff2"), url("Roboto-Regular.woff") format("woff");
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Bold Italic"), local("Roboto-BoldItalic"), url("Roboto-BoldItalic.woff2") format("woff2"), url("Roboto-BoldItalic.woff") format("woff");
-  font-weight: bold;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Italic"), local("Roboto-Italic"), url("Roboto-Italic.woff2") format("woff2"), url("Roboto-Italic.woff") format("woff");
-  font-weight: normal;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Medium"), local("Roboto-Medium"), url("Roboto-Medium.woff2") format("woff2"), url("Roboto-Medium.woff") format("woff");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Light"), local("Roboto-Light"), url("Roboto-Light.woff2") format("woff2"), url("Roboto-Light.woff") format("woff");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Bold"), local("Roboto-Bold"), url("Roboto-Bold.woff2") format("woff2"), url("Roboto-Bold.woff") format("woff");
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Light Italic"), local("Roboto-LightItalic"), url("Roboto-LightItalic.woff2") format("woff2"), url("Roboto-LightItalic.woff") format("woff");
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Black"), local("Roboto-Black"), url("Roboto-Black.woff2") format("woff2"), url("Roboto-Black.woff") format("woff");
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Thin Italic"), local("Roboto-ThinItalic"), url("Roboto-ThinItalic.woff2") format("woff2"), url("Roboto-ThinItalic.woff") format("woff");
-  font-weight: 100;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Medium Italic"), local("Roboto-MediumItalic"), url("Roboto-MediumItalic.woff2") format("woff2"), url("Roboto-MediumItalic.woff") format("woff");
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Roboto";
-  src: local("Roboto Black Italic"), local("Roboto-BlackItalic"), url("Roboto-BlackItalic.woff2") format("woff2"), url("Roboto-BlackItalic.woff") format("woff");
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
 /* 1. Use a more-intuitive box-sizing model */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -946,7 +862,7 @@ h1 {
 }
 
 body {
-  background-color: var(--background-page-3);
+  background-color: var(--background-page-1);
   color: var(--foreground-default);
   display: flex;
   flex-direction: column;
@@ -986,14 +902,20 @@ ul, ol, li {
 
 .container-medium {
   max-width: 720px;
+  width: 100%;
   padding: 0 16px;
+  margin: 0 auto;
 }
 
 .container-large {
   max-width: 1200px;
+  width: 100%;
   padding: 0 16px;
-  display: flex;
-  flex-direction: column;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 80px 0;
 }
 
 .header {
@@ -1061,22 +983,45 @@ ul, ol, li {
   background: var(--background-surface-1, #FFF);
 }
 
-.recomendation {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background-color: rgb(115, 112, 112);
-  padding: 80px 0;
-}
 .recomendation__inner {
   display: flex;
-  width: 100%;
   flex-direction: column;
-  gap: 20px;
-}
-.recomendation__header {
-  display: flex;
+  gap: 32px;
 }
 .recomendation__items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
   display: flex;
+  flex-direction: column;
+  background-color: var(--background-surface-1);
+  gap: 16px;
+  border-radius: 16px;
+  padding: 16px;
+  border: 1px solid var(--border-muted);
+}
+.card__top {
+  background-color: var(--background-surface-2);
+  max-height: 140px;
+  height: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.card__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.card__title {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
