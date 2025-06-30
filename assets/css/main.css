@@ -984,7 +984,6 @@ ul, ol, li {
 }
 
 .recomendation__inner {
-  display: flex;
   flex-direction: column;
   gap: 32px;
 }
