@@ -917,6 +917,24 @@ ul, ol, li {
 .section {
   padding: 80px 0;
 }
+.section__header {
+  margin-bottom: 40px;
+}
+
+.badge {
+  display: flex;
+  height: var(--size-32, 2rem);
+  padding: 0rem var(--space-x4, 1rem);
+  justify-content: center;
+  align-items: center;
+  gap: var(--Badge-s-spacing, 0.5rem);
+  border-radius: var(--rounded-round, 624.9375rem);
+  background: var(--background-surface-1, #FFF);
+}
+
+.course_card {
+  display: flex;
+}
 
 .header {
   width: 100%;
@@ -972,17 +990,6 @@ ul, ol, li {
   gap: var(--space-x2-5, 0.625rem);
 }
 
-.badge {
-  display: flex;
-  height: var(--size-32, 2rem);
-  padding: 0rem var(--space-x4, 1rem);
-  justify-content: center;
-  align-items: center;
-  gap: var(--Badge-s-spacing, 0.5rem);
-  border-radius: var(--rounded-round, 624.9375rem);
-  background: var(--background-surface-1, #FFF);
-}
-
 .recomendation__inner {
   flex-direction: column;
   gap: 32px;
@@ -991,36 +998,4 @@ ul, ol, li {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
-}
-
-.card {
-  display: flex;
-  flex-direction: column;
-  background-color: var(--background-surface-1);
-  gap: 16px;
-  border-radius: 16px;
-  padding: 16px;
-  border: 1px solid var(--border-muted);
-}
-.card__top {
-  background-color: var(--background-surface-2);
-  max-height: 140px;
-  height: 100%;
-  border-radius: 8px;
-  overflow: hidden;
-}
-.card__bottom {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-.card__details {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-}
-.card__title {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
 }

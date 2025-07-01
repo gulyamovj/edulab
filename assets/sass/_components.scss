@@ -1,64 +1,5 @@
-.header{
-    width: 100%;
+.button {
 
-    &__top {
-        background-color: var(--background-surface-1);
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        height: 64px;
-        padding: 0 32px;
-
-        .left {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-        }
-    }
-
-    &__sub{
-        background-color: var(--background-surface-1);
-        border-top: 1px solid var(--border-muted);
-        padding: 12px 32px;
-
-        &-navigation {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            font-size: 16px;
-
-            a {
-                display: inline-flex;
-            }
-        }
-    }
-}
-
-.hero {
-    padding: 80px 0;
-    display: flex;
-    flex-direction: column;
-    align-items:center;
-
-    background: linear-gradient(95deg, var(--accent-container-default, rgba(119, 22, 54, 0.10)) 0%, var(--status-04-container-default, rgba(153, 36, 255, 0.10)) 100%);
-
-    &__inner {
-        display: flex;
-        margin: auto;
-        flex-direction: column;
-        gap: var(--space-x6);
-        align-items: center;
-
-        text-align: center;
-    }
-
-    &__medium ul {
-        display: flex;
-        justify-content: center;
-        align-items: flex-start;
-        flex-wrap: wrap;
-        gap: var(--space-x2-5, 0.625rem);
-    }
 }
 
 .badge {
@@ -73,52 +14,7 @@
     background: var(--background-surface-1, #FFF);
 }
 
-.recomendation {
-    &__inner {
-        flex-direction: column;
-        gap: 32px;
-    }
 
-    &__items{
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 20px;
-    }
-
-}
-
-.card {
+.course_card {
     display: flex;
-    flex-direction: column;
-    background-color: var(--background-surface-1);
-    gap: 16px;
-    border-radius: 16px;
-    padding: 16px; 
-    border: 1px solid var(--border-muted);
-
-    &__top{
-        background-color: var(--background-surface-2);
-        max-height: 140px;
-        height: 100%;
-        border-radius: 8px;
-        overflow: hidden;
-    }
-
-    &__bottom {
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
-    }
-
-    &__details{
-        display: flex;
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    &__title {
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-    }
 }
