@@ -14,12 +14,17 @@
    --radius-inner: 10px;
 }
 
+* {
+    transition: all 0.2s ease-in;
+}
+
 button, .button {
     cursor: pointer;
     border: none;
 
     display: flex;
-    padding: 25px 30px;
+    padding: 0 30px;
+    height: 74px;
     justify-content: center;
     align-items: center;
     gap: 15px;
@@ -34,7 +39,8 @@ button, .button {
     text-transform: uppercase;
 }
 
-button:hover {
+button:hover,
+.button:hover {
     background-color: var(--black);
     color: var(--primary)
 }
@@ -90,6 +96,8 @@ ul, ol {
 
 body {
     font-family: 'Unbounded', sans-serif;
+    font-size: 18px;
+    font-weight: normal;
     color: var(--black);
     background-color: var(--neutral-50);
 }
@@ -151,6 +159,7 @@ p {
 }
 /* ============================= */
 
+/* UTILITIES */
 .section__title {
     display: flex;
     padding: 15px 25px;
@@ -159,6 +168,16 @@ p {
     border-radius: 20px;
     background: var(--white);
 }
+
+/* ============================= */
+
+/* HIDDEN ELEMENTS */
+
+.header .btn-group .button__outline {
+    display: none;
+}
+
+/* ============================= */
 
 /* HEADER */
 .header__inner {
@@ -171,6 +190,9 @@ p {
     background-color: var(--white);
     padding: 10px 10px 10px 25px;
     border-radius: var(--radius);
+}
+.header__logo{
+    flex-shrink: 0;
 }
 .header__nav {
     display: flex;
@@ -186,7 +208,6 @@ p {
     display: flex;
     gap: 20px;
 }
-
 
 /* ============================= */
 
@@ -209,7 +230,6 @@ p {
     display: flex;
     gap: 20px;
 }
-
 /* ============================= */
 
 /* CARD */
@@ -273,7 +293,7 @@ p {
     align-items: center;
 }
 .accordion__element .bottom{
-    display: flex;
+    display: none;
     flex-direction: column;
     gap: 28px;
     align-items: flex-start;

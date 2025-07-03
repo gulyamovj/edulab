@@ -1,0 +1,14 @@
+@media (max-width: 1030px) {
+    .header .nav {
+        display: none;
+    }
+
+    .header .btn-group .button {
+        display: none;
+    }
+
+    .header .btn-group .button__outline {
+        display: block;
+    }
+}
+
