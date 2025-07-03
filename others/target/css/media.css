@@ -12,3 +12,66 @@
     }
 }
 
+@media (max-width: 800px) {
+    /* LAYOUT */
+    .container {
+        padding: 0 10px;
+        min-width: 375px;
+    }
+    .wrapper {
+        gap: 60px;
+    }
+
+    /* TYPOGRAPHY */
+    h1 {
+        font-size: 48px;
+    }
+    h2 {
+        font-size: 30px;
+    }
+    h3 {
+        font-size: 25px;
+    }
+    h4 {
+        font-size: 22px;
+    }
+    h5 {
+        font-size: 20px;
+    }
+    p {
+        font-size: 24px;
+    }
+    .numeric{
+        font-size: 110px;
+    }
+
+    /* BUTTON */
+    button, .button {
+        font-size: 18px;
+    }
+
+    /* HERO */
+    .hero__bottom {
+        display: flex;
+    }
+    .hero__bottom .button {
+        width: 100%;
+    }
+
+    /* CARD */
+    .card__inner {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+    .card__inner .bottom .button__outline {
+        width: 100%;
+    }
+
+    /* ABOUT-US */
+    .about-us__info .bottom {
+        gap: 20px 40px;
+    }
+}
+
+

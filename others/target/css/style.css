@@ -151,7 +151,6 @@ p {
 }
 
 .numeric{
-    font-family: "Unbounded Variable";
     font-size: 138px;
     font-style: normal;
     font-weight: 250;
@@ -252,6 +251,11 @@ p {
     flex-direction: column;
     gap: 20px;
 }
+.card__info .top .badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
 .card__info .bottom {
     display: flex;
     flex-direction: column;
@@ -303,28 +307,34 @@ p {
 
 /* ABOUT US */
 .about-us__info {
-    color: var(--white);
-    padding: 30px;
-    background-image: url(../img/about_us.jpg);
-    background-repeat: round;
-    border-radius: var(--radius);
-
     display: flex;
     flex-direction: column;
     gap: 40px;
+    padding: 30px;
+    
+    border-radius: var(--radius);
+    overflow: hidden;
+    color: var(--white);
+
+    background-image: url(../img/about_us.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    background-color: var(--neutral-50);
 }
 .about-us__info .bottom {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 80px 40px;
 }
-.about-us__info .bottom .item{
-    flex: 1;
-}
+
 /* ============================= */
 
 
 /* FOOTER */
+footer {
+    width: 100%;
+}
 .footer__inner {
     display: flex;
     background-color: var(--white);
