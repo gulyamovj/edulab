@@ -170,7 +170,7 @@ p {
     
     background-color: var(--white);
     padding: 10px 10px 10px 25px;
-    border-radius: 20px;
+    border-radius: var(--radius);
 }
 .header__nav {
     display: flex;
@@ -182,6 +182,10 @@ p {
     letter-spacing: 0.72px;
     text-transform: uppercase;
 }
+.header .btn-group {
+    display: flex;
+    gap: 20px;
+}
 
 
 /* ============================= */
@@ -192,7 +196,7 @@ p {
     display: flex;
     flex-direction: column;
     gap: 40px;
-    padding: 40px;
+    padding: 30px;
     background-color: var(--white);
     border-radius: var(--radius);
 }
@@ -291,6 +295,7 @@ p {
 }
 .about-us__info .bottom {
     display: flex;
+    flex-wrap: wrap;
     gap: 40px;
 }
 .about-us__info .bottom .item{
@@ -298,7 +303,22 @@ p {
 }
 /* ============================= */
 
+
+/* FOOTER */
 .footer__inner {
     display: flex;
     background-color: var(--white);
+    padding: 32px 0;
 }
+
+.footer__inner .footer__navigation {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    gap: 50px;
+
+    font-size: 15px;
+    font-weight: 400;
+}
+/* ============================= */

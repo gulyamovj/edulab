@@ -1,4 +1,4 @@
-body{
+.wrapper {
     display: flex;
     flex-direction: column;
     gap: 80px;
@@ -29,4 +29,26 @@ body{
     flex-direction: column;
     gap: 10px;
     width: 100%
+}
+
+
+
+@media (max-width: 1030px) {
+    .header .nav {
+        display: none;
+    }
+
+    .header .btn-group .button {
+        display: none;
+    }
+
+    .header .btn-group .button__outline {
+        display: block;
+    }
+}
+
+@media (min-width: 1031px) {
+    .header .btn-group .button__outline {
+        display: none;
+    }
 }
