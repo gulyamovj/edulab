@@ -16,10 +16,10 @@
     /* LAYOUT */
     .container {
         padding: 0 10px;
-        min-width: 375px;
+        min-width: 340px;
     }
     .wrapper {
-        gap: 60px;
+        gap: 40px;
     }
 
     /* TYPOGRAPHY */
@@ -62,6 +62,9 @@
     .card__inner {
         display: flex;
         flex-direction: column-reverse;
+        gap: 10px;
+    }
+    .card__inner .top{
         gap: 10px;
     }
     .card__inner .bottom .button__outline {
