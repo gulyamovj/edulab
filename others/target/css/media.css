@@ -51,6 +51,9 @@
     }
 
     /* HERO */
+    .hero__inner {
+        padding: 20px;
+    }
     .hero__bottom {
         display: flex;
     }
@@ -74,6 +77,11 @@
     /* ABOUT-US */
     .about-us__info .bottom {
         gap: 20px 40px;
+    }
+
+    /* CASE PAGE */
+    .page-case .case__layout{
+        flex-direction: column;
     }
 }
 

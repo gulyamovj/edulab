@@ -6,6 +6,4 @@ function showMsg(name, status, callback){
     }
 }
 
-showMsg("John", "Admin", () => {
-    console.log(`Hello message not supported.`);
-})
+showMsg("John", "Admin", 22);
