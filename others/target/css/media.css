@@ -7,7 +7,7 @@
         display: none;
     }
 
-    .header .btn-group .button__outline {
+    .header .btn-group .menu_btn{
         display: block;
     }
 }
@@ -74,11 +74,17 @@
         width: 100%;
     }
 
+    /* SOLUTIONS */
+    .solution__bottom .right{
+        width: 100%;
+    }
+    .solution__bottom .right button {
+        width: 100%;
+    }
     /* ABOUT-US */
     .about-us__info .bottom {
         gap: 20px 40px;
     }
-
     /* CASE PAGE */
     .page-case .case__layout{
         flex-direction: column;
