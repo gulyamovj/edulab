@@ -68,7 +68,7 @@ form.addEventListener('submit', function(e) {
 
   const formData = new FormData(form);
 
-  fetch('send.php', {
+  fetch('/send.php', {
     method: 'POST',
     body: formData
   })
@@ -76,7 +76,7 @@ form.addEventListener('submit', function(e) {
   .then(result => {
     alert('✅ Заявка отправлена!');
     form.reset();
-    // modal.style.display = "none"; // если хочешь закрыть модалку
+    modal.style.display = "none";
   })
   .catch(error => {
     alert('❌ Ошибка при отправке');

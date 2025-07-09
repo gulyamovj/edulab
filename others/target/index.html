@@ -1,12 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/main.css">
-  <title>Target</title>
+
+  <!-- Мета -->
+  <title>Дизайн под ключ — Target Design</title>
+  <meta name="description" content="Разрабатываем сайты, брендинг и интерфейсы для бизнеса. От идеи до готового результата.">
+  <meta name="keywords" content="дизайн студия, создание сайта, брендинг, логотип, UX UI, веб-дизайн ташкент">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://target-design.uz/" />
+
+  <!-- Open Graph + Twitter -->
+  <meta property="og:title" content="Target Design — дизайн под ключ">
+  <meta property="og:description" content="Создаём сайты, брендинг, интерфейсы. Бизнесу под ключ.">
+  <meta property="og:image" content="https://target-design.uz/og/target.jpg">
+  <meta property="og:url" content="https://target-design.uz/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+
 </head>
 
 <body>
@@ -46,7 +62,7 @@
         <div class="container">
           <div class="hero__inner">
             <div class="hero__top">
-              <h1>Мы дизайн-студия</h1>
+              <h1>Дизайн студия в Ташкенте</h1>
               <p>Создаем запоминающиеся визуальные решения для бизнеса. От логотипов до сложных
                 digital-продуктов.</p>
             </div>
@@ -89,7 +105,7 @@
 
                     </div>
                     <div class="card__thumbnail">
-                      <img src="./img/projects/radius_web/radius-card-thumbnail.jpg" alt="radius">
+                      <img src="./img/projects/radius_web/radius-card-thumbnail.jpg" alt="Редизайн интернет магазина Radius" loading="lazy">
                     </div>
                   </div>
                 </a>
@@ -114,7 +130,7 @@
 
                     </div>
                     <div class="card__thumbnail">
-                      <img src="./img/projects/mfaktor/mfaktor-card-thumbnail.jpg" alt="radius">
+                      <img src="./img/projects/mfaktor/mfaktor-card-thumbnail.jpg" alt="Редизайн бизнес клуба Mfakror" loading="lazy">
                     </div>
                   </div>
                 </a>
@@ -140,11 +156,12 @@
 
                     </div>
                     <div class="card__thumbnail">
-                      <img src="./img/projects/radius_app/radius-app-thumbnail.jpg" alt="Radius Application">
+                      <img src="./img/projects/radius_app/radius-app-thumbnail.jpg" alt="Новый дизайн для приложения интернет магазина Radius" loading="lazy">
                     </div>
                   </div>
                 </a>
               </div>
+
             </div>
 
             <a href="./portfolio/index.html" class="button button__outline button__outline--secondary">Перейти в
@@ -273,10 +290,9 @@
     <footer class="footer">
       <div class="footer__inner">
         <ul class="footer__navigation">
-          <li><a href="#">inbox@target-design.uz</a></li>
-          <li><a href="#">+998 99 000-0000</a></li>
-          <li><a href="#">Instagram</a></li>
-          <li><a href="#">Behance</a></li>
+          <li><a href="tel:+998917084224">+998 (91) 708-4224</a></li>
+          <li><a href="https://www.instagram.com/target.design.studio/" target="_blank">Instagram</a></li>
+          <li><a href="mailto:vomaylug@gmail.com">Отправить email</a></li>
         </ul>
       </div>
     </footer>
@@ -296,12 +312,12 @@
           <form method="POST" id="contactForm">
             <div class="user-info user-name">
               <label for="user-name">Имя</label>
-              <input id="user-name" name="user_name" type="text" required>
+              <input id="user-name" name="user_name" type="text" maxlength="50" pattern="[A-Za-zА-Яа-яЁё\s\-']{2,50}" placeholder="Ваше имя" required>
             </div>
 
             <div class="user-info user-contact">
               <label for="user-contact">Номер телефона</label>
-              <input id="user-contact" name="user_contact" type="tel" required placeholder="+998 90 123 45 67">
+              <input id="user-contact" name="user_contact" type="tel" maxlength="15" pattern="\+?[0-9]{9,15}" inputmode="tel" placeholder="+998901234567" required  >
             </div>
 
             <button id="submitBtn" type="submit" class="button">Отправить</button>
