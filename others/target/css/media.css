@@ -10,6 +10,21 @@
     .header .btn-group .menu_btn{
         display: block;
     }
+
+    .page .seo-text .section__inner {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .page .seo-text .left{
+        max-width: 100%;
+        max-width: 100%;
+    }
+
+    .page .seo-text .right {
+        max-width: 100%;
+        width: 100%;
+    }
 }
 
 @media (max-width: 800px) {

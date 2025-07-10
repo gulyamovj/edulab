@@ -148,7 +148,7 @@ h3, .h3 {
     font-weight: 400;
 }
 
-h4 {
+h4, .h4 {
     font-size: 32px;
     font-weight: 400;
     line-height: 110%;
@@ -161,6 +161,7 @@ h5 {
 }
 
 p {
+    font-family: 'Inter', sans-serif;
     font-size: 40px;
     font-weight: 400;
     line-height: 110%;
@@ -174,6 +175,7 @@ p {
 }
 
 .paragraph-3 {
+    font-family: 'Inter', sans-serif;
     color: var(--black);
     font-size: 16px;
     font-weight: 400;
@@ -472,15 +474,35 @@ footer {
 
 /* SEO-TEXT */
 
-.page .seo-text .about-us__info{
-    background-image: none;
+.page .seo-text .section__inner {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 30px;
+    border-radius: var(--radius);
     background-color: var(--white);
-    color: var(--black);
 }
-.page .seo-text .about-us__info h4 {
-    font-size: 28px;
+.page .seo-text .left{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    max-width: 50%;
+    width: 100%;
 }
 
+.page .seo-text .right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    max-width: 50%;
+    width: 100%;
+}
+
+.page .seo-text .right h5:last-of-type {
+    color: var(--primary)
+}
 /* ============================= */
 
 /* CASE PAGE */
