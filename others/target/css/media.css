@@ -90,10 +90,10 @@
     }
 
     /* SOLUTIONS */
-    .solution__bottom .right{
+    .offer .offer--right{
         width: 100%;
     }
-    .solution__bottom .right button {
+    .offer .offer--right button {
         width: 100%;
     }
     /* ABOUT-US */
@@ -102,7 +102,7 @@
     }
     /* CASE PAGE */
     .page-case .case__layout{
-        flex-direction: column;
+        flex-direction: column-reverse;
     }
 }
 

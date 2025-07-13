@@ -14,8 +14,6 @@
     --radius-inner: 10px;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
 * {
     transition: all 0.2s ease-in;
 }
@@ -400,7 +398,9 @@ p {
     align-items: flex-start;
 }
 
-.solution__bottom{
+/* OFFER */
+
+.offer{
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -413,7 +413,7 @@ p {
     border-radius: var(--radius);
     /* background-color: var(--white); */
 }
-.solution__bottom .left {
+.offer .left {
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -567,7 +567,6 @@ footer {
 }
 
 /* MODAL */
-
 /* The Modal (background) */
 .modal {
   display: none; /* Hidden by default */
