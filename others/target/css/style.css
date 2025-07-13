@@ -413,7 +413,7 @@ p {
     border-radius: var(--radius);
     /* background-color: var(--white); */
 }
-.offer .left {
+.offer .offer--left {
     display: flex;
     flex-direction: column;
     gap: 8px;
