@@ -120,3 +120,87 @@ const movies = [
     },
   },
 ];
+
+
+//////////////// LESSON #6
+// const a = 3;
+// const b = 3;
+
+// // Function declatation
+// function calcDecl() {
+//   return a + b;
+// }
+
+// // Function expression. Такая функция не всплывает, нельзя вызвать до создания, будет ошибка.
+// const calcExp = function () {
+//   return a + b;
+// }
+
+// // Anonymous funciton (function(){})();
+// console.log(
+//   (function () {
+//     return a + b;
+//   })()
+// );
+
+// // Arrow function
+// const arrowFunction = () => a + b;
+// console.log(arrowFunction());
+
+//////////// LESSON #7
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
+
+// console.log(getFilm(2));
+
+// //////////// LESSON #8 - Desctructing Objects and Array
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
+
+// const film = getFilm(2);
+
+// console.log(film);
+
+// // const title = film.title;
+// // const releaseData = film.releaseDate;
+// // const director = film.director;
+
+// const { title: filmName, releaseDate, director } = film;
+// console.log(filmName, releaseDate, director);
+
+// const [sciFi, action, adventure] = film.genres;
+// console.log(sciFi, action, adventure);
+
+//////////// LESSON #9 - Rest & Spread
+
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
+
+// const film = getFilm(2);
+
+// // Rest
+// const [firstOne, ...others] = film.genres;
+// // console.log(others);
+
+// // Spread
+// movies[1].genres = [...film.genres, "humor", "Jasur"];
+// // console.log(film.genres);
+
+// // Object changing
+// movies[1] = { ...film, newKey: "Hello I'm New key", runtime: 10 }
+// console.log(movies[1]);
+
+// const jasur = 'jasur';
+// const newJasur = [...jasur]
+
+// console.log({ ...newJasur });
+
+//////////// LESSON #10 - Template Literals
+function getFilm(id) {
+  return movies.find(item => item.id === id);
+}
+
+const film = getFilm(2);
