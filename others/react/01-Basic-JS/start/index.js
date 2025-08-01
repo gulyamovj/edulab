@@ -199,8 +199,58 @@ const movies = [
 // console.log({ ...newJasur });
 
 //////////// LESSON #10 - Template Literals
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
+
+// const film = getFilm(2);
+
+// const { title: filmName, releaseDate, director } = film;
+
+// const [firstOne, ...others] = film.genres;
+// movies[1].genres = [...film.genres, "humor"];
+// movies[1] = { ...film, newKey: "Hello I'm New key", runtime: 10 }
+
+// console.log(`The cinema name: ${filmName}, director: ${director}, released date: ${releaseDate}, `);
+
+//////////// LESSON #11 - If Else, The ternary oprtator
+// const age = 15;
+// let canVote;
+
+// if (age >= 18) {
+//   canVote = 'You can vote'
+// } else {
+//   canVote = 'You are too young to vote!'
+// }
+
+// console.log(canVote);
+
+// const canVote2 = age >= 18 ? 'You can vote' : 'You are too young to vote!';
+// console.log(canVote2);
+
+//////////// LESSON #12 - Logical operators
+
 function getFilm(id) {
   return movies.find(item => item.id === id);
 }
 
 const film = getFilm(2);
+
+// && and 
+
+// const result = film.ratings.imdb.rating >= 8 && "Very nice 👍"; ЭТО КОРОТКОЕ ЗАМЫКАЕНИЕ
+
+// || or
+
+// const result = film.ratings.imdb.rating >= 8 || "Very nice 👍";
+
+// console.log(result);
+
+// ?? 
+
+const userAge = 0;
+const defaulAge = 18;
+
+const age = userAge ?? defaulAge;
+
+console.log(age);
