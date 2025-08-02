@@ -236,7 +236,7 @@ const movies = [
 
 // const film = getFilm(2);
 
-// && and 
+// && and
 
 // const result = film.ratings.imdb.rating >= 8 && "Very nice 👍"; ЭТО КОРОТКОЕ ЗАМЫКАЕНИЕ
 
@@ -246,7 +246,7 @@ const movies = [
 
 // console.log(result);
 
-// ?? 
+// ??
 
 // const userAge = 0;
 // const defaulAge = 18;
@@ -255,18 +255,96 @@ const movies = [
 
 // console.log(age);
 
-//////////// LESSON #13 - Optional chaining
-function getFilm(id) {
-  return movies.find(item => item.id === id);
-}
+// //////////// LESSON #13 - Optional chaining
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
 
-const film = getFilm(3);
+// const film = getFilm(3);
 
-function getRaitingVotes() {
-  const ibmRating = film.ratings.imdb.votes;
-  const rottenTomatoesRaiting = film.ratings.rottenTomatoes?.reviewsCount ?? 0;
+// function getRaitingVotes() {
+//   const ibmRating = film.ratings.imdb.votes;
+//   const rottenTomatoesRaiting = film.ratings.rottenTomatoes?.reviewsCount ?? 0;
 
-  return ibmRating + rottenTomatoesRaiting;
-}
+//   return ibmRating + rottenTomatoesRaiting;
+// }
 
-console.log(getRaitingVotes());
+// console.log(getRaitingVotes());
+
+//////////// LESSON #14 - Map method
+
+// const titles = movies.map(item => item.title)
+
+// console.log(titles);
+
+// //////////// LESSON #15 - filter method
+
+// const longMovies = movies.filter(item => item.runtime > 150);
+// console.log(longMovies.map(item => item.title));
+
+//////////// LESSON #16 Reduce method
+
+// const totalTime = movies.reduce((acc, film) => acc + film.runtime, 0);
+// console.log(totalTime);
+
+//////////// LESSON #17 Sort method
+// const arr = [1, 5, 8, 4, 2, 4, 9, 12, 0];
+// const sortedArr = arr.slice().sort((a, b) => b - a);
+
+// console.log(sortedArr);
+// console.log(arr);
+
+
+// const arr1 = ["d", "e", "b", "t", "r", "x", "s", "a", "g", "u"];
+// const sortedArr1 = [...arr1].sort();
+// console.log(sortedArr1); // (10) ['a', 'b', 'd', 'e', 'g', 'r', 's', 't', 'u', 'x']
+
+
+// ////////////////
+
+
+// //Сортировка по числам в объекте
+
+
+// const arr2 = [
+//   { name: "Dima", age: 30 },
+//   { name: "Ivan", age: 22 },
+//   { name: "Misha", age: 25 },
+//   { name: "Anton", age: 37 },
+// ];
+
+
+// const sortedArr2 = [...arr2].sort((a, b) => a.age - b.age);
+// console.log(sortedArr2);
+
+
+// /////////////////
+
+
+// //Сортировка по алфавиту в объекте
+
+
+// const arr3 = [
+//   { name: "Dima", age: 30 },
+//   { name: "Ivan", age: 22 },
+//   { name: "Misha", age: 25 },
+//   { name: "Anton", age: 37 },
+// ];
+
+
+// const sortedArr3 = [...arr3].sort((a, b) => a.name.localeCompare(b.name));
+// console.log(sortedArr3);
+
+//////////// LESSON #18 Асинхронность, Promises
+
+fetch('https://meowfacts.herokuapp.com/?count=10')
+  .then((response) => {
+    if (!response.ok) {
+      throw new Error('Response error message');
+    }
+    console.log(response)
+    return response.json()
+  })
+  .then((data) => console.log(data));
+
+console.log('Hello');
