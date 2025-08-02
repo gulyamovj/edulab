@@ -65,10 +65,10 @@ const movies = [
         rating: 9.2,
         votes: 1600000,
       },
-      rottenTomatoes: {
-        rating: 98,
-        reviewsCount: 150,
-      },
+      // rottenTomatoes: {
+      //   rating: 98,
+      //   reviewsCount: 150,
+      // },
     },
   },
   {
@@ -230,11 +230,11 @@ const movies = [
 
 //////////// LESSON #12 - Logical operators
 
-function getFilm(id) {
-  return movies.find(item => item.id === id);
-}
+// function getFilm(id) {
+//   return movies.find(item => item.id === id);
+// }
 
-const film = getFilm(2);
+// const film = getFilm(2);
 
 // && and 
 
@@ -248,9 +248,25 @@ const film = getFilm(2);
 
 // ?? 
 
-const userAge = 0;
-const defaulAge = 18;
+// const userAge = 0;
+// const defaulAge = 18;
 
-const age = userAge ?? defaulAge;
+// const age = userAge ?? defaulAge;
 
-console.log(age);
+// console.log(age);
+
+//////////// LESSON #13 - Optional chaining
+function getFilm(id) {
+  return movies.find(item => item.id === id);
+}
+
+const film = getFilm(3);
+
+function getRaitingVotes() {
+  const ibmRating = film.ratings.imdb.votes;
+  const rottenTomatoesRaiting = film.ratings.rottenTomatoes?.reviewsCount ?? 0;
+
+  return ibmRating + rottenTomatoesRaiting;
+}
+
+console.log(getRaitingVotes());
