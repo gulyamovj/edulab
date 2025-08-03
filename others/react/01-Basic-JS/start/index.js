@@ -337,14 +337,27 @@ const movies = [
 
 //////////// LESSON #18 Асинхронность, Promises
 
-fetch('https://meowfacts.herokuapp.com/?count=10')
-  .then((response) => {
-    if (!response.ok) {
-      throw new Error('Response error message');
-    }
-    console.log(response)
-    return response.json()
-  })
-  .then((data) => console.log(data));
+// fetch('https://meowfacts.herokuapp.com/')
+//   .then((response) => {
+//     if (!response.ok) {
+//       throw new Error('Response error message');
+//     }
+//     console.log(response)
+//     return response.json()
+//   })
+//   .then((data) => console.log(data))
+//   .catch(err => alert('Page 404'));
 
-console.log('Hello');
+// console.log('Hello');
+
+//////////// LESSON #19 Асинхронность в JS Async / Await
+
+const api = 'b09ce8a2';
+async function getFilm() {
+  const response = await fetch(`http://img.omdbapi.com/?apikey=[${api}]&`);
+  const data = await response.json();
+
+  console.log(data);
+}
+
+getFilm()
