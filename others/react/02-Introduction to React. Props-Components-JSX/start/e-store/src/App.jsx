@@ -44,3 +44,21 @@ const productData = [
     soldOut: false,
   },
 ];
+
+export default function App() {
+  return (
+    <div>
+      <h1>Product List</h1>
+      <ul>
+        {productData.map((product) => (
+          <li key={product.name}>
+            <h2>{product.name}</h2>
+            <p>{product.description}</p>
+            <p>${product.price}</p>
+            {product.soldOut && <span>Sold Out</span>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
