@@ -130,13 +130,13 @@ body {
 }
 
 /* TYPOGRAPHY */
-h1 {
+h1, .h1 {
     font-size: 72px;
     font-weight: 550;
     line-height: 90%;
 }
 
-h2 {
+h2, .h2 {
     font-size: 40px;
     font-weight: 550;
 }
@@ -152,7 +152,7 @@ h4, .h4 {
     line-height: 110%;
 }
 
-h5 {
+h5, .h5 {
     font-size: 28px;
     font-weight: 400;
     line-height: 110%;

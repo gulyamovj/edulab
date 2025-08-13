@@ -56,7 +56,8 @@ const cardData = [
   },
   {
     title: "Mindbox",
-    description: "Поддерживаем редизайн платформы автоматизированного маркетинга",
+    description:
+      "Поддерживаем редизайн платформы автоматизированного маркетинга",
     date: "21 сентября 2022",
     imageUrl: "/img-6.jpeg",
     tags: ["#маркетинг", "#редизайн", "#автоматизация"],
@@ -65,5 +66,37 @@ const cardData = [
 ];
 
 export default function CardContainer() {
-  return <div className="card-container"></div>;
+  return (
+    <div className="card-container">
+      <Card
+        img="/img-1.jpeg"
+        title="Мокка"
+        description="Развиваем финтех-продукт для международного рынка"
+        date="24 апреля 2024"
+        tag={["#финтех", "#международный", "#рынок"]}
+      />
+    </div>
+  );
+}
+
+function Card(props) {
+  return (
+    <div className="card">
+      <img className="card-image" src={props.img} alt="" />
+      <div className="card-content">
+        <h2 className="card-title">{props.title}</h2>
+        <p className="card-description">{props.description}</p>
+        <span className="card-date">{props.date}</span>
+        <div className="card-tags">
+          <Tag label={props.tag[0]} />
+          <Tag label={props.tag[1]} />
+          <Tag label={props.tag[2]} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Tag(props) {
+  return <span className="card-tag">{props.label}</span>;
 }

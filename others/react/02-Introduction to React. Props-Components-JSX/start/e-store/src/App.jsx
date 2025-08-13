@@ -1,4 +1,5 @@
 import React from "react";
+import "./index.css";
 
 const productData = [
   {
@@ -56,18 +57,16 @@ function App() {
 }
 
 function Header() {
-  const hour = 21; // new Date().getHours();
+  const hour = new Date().getHours();
   const openHours = 9;
   const closeHours = 21;
 
   const isOpen = hour >= openHours && hour < closeHours;
 
-  console.log(isOpen);
-
   return (
-    <header>
+    <header className="header">
       <h1>Electronic Store</h1>
-      <nav>
+      <nav className="nav">
         <ul>
           <li>
             <a href="#home">Home</a>
@@ -83,7 +82,7 @@ function Header() {
           </li>
         </ul>
       </nav>
-      <div>
+      <div className="working-hours">
         {isOpen ? (
           <p>
             We currently open. Hours: {openHours}:00 – {closeHours}:00
@@ -100,31 +99,43 @@ function Header() {
 
 function Catalog() {
   return (
-    <main>
-      <ul>
-        <Product />
+    <main className="catalog">
+      <ul className="products">
+        <Product
+          img="/smartphone.png"
+          name="Smartphone X"
+          description="Latest model with stunning display."
+          price="800"
+        />
+        <Product
+          img="/laptop.png"
+          name="Laptop Pro"
+          description="High-performance laptop for professionals."
+          price="1200"
+        />
       </ul>
     </main>
   );
 }
 
-function Product() {
+function Product(props) {
+  console.log(props);
   const products = [...productData];
 
   return (
-    <li>
-      <img src={products[0].photoName} alt={products[0].name} />
+    <li className="product">
+      <img src={props.img} alt={props.name} />
       <div>
-        <h3>{products[0].name}</h3>
-        <p>{products[0].description}</p>
-        <span>${products[0].price}</span>
+        <h3>{props.name}</h3>
+        <p>{props.description}</p>
+        <span>${props.price}</span>
       </div>
     </li>
   );
 }
 
 function Footer() {
-  return <footer>Footer</footer>;
+  return <footer className="footer">Footer</footer>;
 }
 
 export default App;
