@@ -101,18 +101,9 @@ function Catalog() {
   return (
     <main className="catalog">
       <ul className="products">
-        <Product
-          img="/smartphone.png"
-          name="Smartphone X"
-          description="Latest model with stunning display."
-          price="800"
-        />
-        <Product
-          img="/laptop.png"
-          name="Laptop Pro"
-          description="High-performance laptop for professionals."
-          price="1200"
-        />
+        {productData.map((item) => (
+          <Product productObject={item} />
+        ))}
       </ul>
     </main>
   );
@@ -124,11 +115,11 @@ function Product(props) {
 
   return (
     <li className="product">
-      <img src={props.img} alt={props.name} />
+      <img src={props.productObject.photoName} alt={props.productObject.name} />
       <div>
-        <h3>{props.name}</h3>
-        <p>{props.description}</p>
-        <span>${props.price}</span>
+        <h3>{props.productObject.name}</h3>
+        <p>{props.productObject.description}</p>
+        <span>${props.productObject.price}</span>
       </div>
     </li>
   );

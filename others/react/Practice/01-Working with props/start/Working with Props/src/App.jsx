@@ -69,11 +69,12 @@ export default function CardContainer() {
   return (
     <div className="card-container">
       <Card
-        img="/img-1.jpeg"
         title="Мокка"
         description="Развиваем финтех-продукт для международного рынка"
         date="24 апреля 2024"
+        img="/img-1.jpeg"
         tag={["#финтех", "#международный", "#рынок"]}
+        archived={false}
       />
     </div>
   );
