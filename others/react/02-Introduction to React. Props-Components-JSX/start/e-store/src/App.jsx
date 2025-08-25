@@ -1,4 +1,4 @@
-import React from "react";
+// // import React from "react";
 import "./index.css";
 
 const productData = [
@@ -48,11 +48,11 @@ const productData = [
 
 function App() {
   return (
-    <div>
+    <>
       <Header />
       <Catalog />
       <Footer />
-    </div>
+    </>
   );
 }
 
@@ -102,24 +102,23 @@ function Catalog() {
     <main className="catalog">
       <ul className="products">
         {productData.map((item) => (
-          <Product productObject={item} />
+          <Product product={item} />
         ))}
       </ul>
     </main>
   );
 }
 
-function Product(props) {
-  console.log(props);
-  const products = [...productData];
+function Product({ product }) {
+  // if (product.soldOut) return null;
 
   return (
-    <li className="product">
-      <img src={props.productObject.photoName} alt={props.productObject.name} />
+    <li className={`product ${product.soldOut ? "sold-out" : ""}`}>
+      <img src={product.photoName} alt={product.name} />
       <div>
-        <h3>{props.productObject.name}</h3>
-        <p>{props.productObject.description}</p>
-        <span>${props.productObject.price}</span>
+        <h3>{product.name}</h3>
+        <p>{product.description}</p>
+        <span>{`${product.soldOut ? "SOLD-OUT" : product.price}`}</span>
       </div>
     </li>
   );
