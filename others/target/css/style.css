@@ -4,7 +4,7 @@
     --primary-400: #EF553E;
 
     --secondary: #1C1C25;
-    --black: #181818;
+    --black: #161D2D;
     --gray: #9898A9;
     --white: #ffffff;
 
@@ -13,6 +13,8 @@
     --radius: 20px;
     --radius-inner: 10px;
 }
+
+
 
 * {
     transition: all 0.2s ease-in;
@@ -77,21 +79,21 @@ ol {
     margin: 0;
 }
 
-input{
-  width: 100%;
-  padding: 14px 16px;
-  font-size: 16px;
-  font-family: inherit;
-  color: var(--black);
-  background-color: var(--white);
-  border: 2px solid var(--gray);
-  border-radius: 12px;
-  outline: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-  box-sizing: border-box;
+input {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    font-family: inherit;
+    color: var(--black);
+    background-color: var(--white);
+    border: 2px solid var(--gray);
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
 }
 
-input::placeholder{
+input::placeholder {
     font-size: 16px;
     color: var(--gray)
 }
@@ -130,29 +132,34 @@ body {
 }
 
 /* TYPOGRAPHY */
-h1, .h1 {
+h1,
+.h1 {
     font-size: 72px;
     font-weight: 550;
-    line-height: 90%;
+    line-height: 110%;
 }
 
-h2, .h2 {
+h2,
+.h2 {
     font-size: 40px;
     font-weight: 550;
 }
 
-h3, .h3 {
+h3,
+.h3 {
     font-size: 32px;
     font-weight: 400;
 }
 
-h4, .h4 {
+h4,
+.h4 {
     font-size: 32px;
     font-weight: 400;
     line-height: 110%;
 }
 
-h5, .h5 {
+h5,
+.h5 {
     font-size: 28px;
     font-weight: 400;
     line-height: 110%;
@@ -197,7 +204,7 @@ p {
     color: var(--primary);
 }
 
-.tag-group{
+.tag-group {
     display: flex;
     gap: 15px;
 }
@@ -221,7 +228,8 @@ p {
 .breadcrumbs__inner {
     display: flex;
 }
-.breadcrumbs__list{
+
+.breadcrumbs__list {
     list-style: none;
     display: flex;
     gap: 8px;
@@ -231,20 +239,24 @@ p {
     background-color: var(--white);
     border-radius: var(--radius)
 }
+
 .breadcrumbs__item::after {
     content: "/";
     font-weight: 700;
     margin-left: 4px;
     color: var(--gray);
 }
+
 .breadcrumbs__item:last-child::after {
     content: "";
     margin: 0;
 }
+
 .breadcrumbs__link {
     text-decoration: none;
     color: var(--secondary);
 }
+
 .breadcrumbs__current {
     color: var(--primary);
     font-weight: bold;
@@ -287,7 +299,8 @@ p {
     letter-spacing: 0.72px;
     text-transform: uppercase;
 }
-.header__nav--active{
+
+.header__nav--active {
     color: var(--primary)
 }
 
@@ -400,7 +413,7 @@ p {
 
 /* OFFER */
 
-.offer{
+.offer {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -413,12 +426,14 @@ p {
     border-radius: var(--radius);
     /* background-color: var(--white); */
 }
+
 .offer .offer--left {
     display: flex;
     flex-direction: column;
     gap: 8px;
     padding-bottom: 5px;
 }
+
 /* ============================= */
 
 /* ABOUT US */
@@ -482,7 +497,8 @@ footer {
     border-radius: var(--radius);
     background-color: var(--white);
 }
-.page .seo-text .left{
+
+.page .seo-text .left {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -503,6 +519,7 @@ footer {
 .page .seo-text .right h5:last-of-type {
     color: var(--primary)
 }
+
 /* ============================= */
 
 /* CASE PAGE */
@@ -514,38 +531,45 @@ footer {
     display: flex;
     gap: 20px;
 }
+
 .page-case .case__layout .left {
-  flex: 0 1 65%;
+    flex: 0 1 65%;
 }
+
 .page-case .case__layout .right {
-  flex: 0 1 35%;
+    flex: 0 1 35%;
 }
+
 .page-case .case__images-list {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
-.page-case .case__images-list-item{
+
+.page-case .case__images-list-item {
     border-radius: var(--radius);
     background-color: var(--gray);
     overflow: hidden;
 }
-.page-case .case__info{
+
+.page-case .case__info {
     display: flex;
     flex-direction: column;
     gap: 20px;
     padding: 20px;
     margin-bottom: 20px;
-    
+
     background-color: var(--white);
     border-radius: var(--radius);
 }
-.page-case .case__info-head{
+
+.page-case .case__info-head {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
-.page-case .case__info-body{
+
+.page-case .case__info-body {
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -556,12 +580,14 @@ footer {
     flex-direction: column;
     gap: 18px;
 }
+
 .page-case .case__info-body .text ul {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-.page-case .case__info-body .text p > span {
+
+.page-case .case__info-body .text p>span {
     font-size: 16;
     font-weight: 700;
 }
@@ -569,60 +595,76 @@ footer {
 /* MODAL */
 /* The Modal (background) */
 .modal {
-  display: none; /* Hidden by default */
-  position: fixed; /* Stay in place */
-  z-index: 1; /* Sit on top */
-  left: 0;
-  top: 0;
-  width: 100%; /* Full width */
-  height: 100%; /* Full height */
-  overflow: auto; /* Enable scroll if needed */
-  background-color: rgb(0,0,0); /* Fallback color */
-  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
 }
+
 /* Modal Content/Box */
 .modal-content {
-  background-color: var(--white);
-  margin: 15% auto;
-  padding: 20px;
-  max-width: 600px;
-  border-radius: var(--radius);
-  overflow: hidden;
+    background-color: var(--white);
+    margin: 15% auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: var(--radius);
+    overflow: hidden;
 }
+
 /* The Close Button */
 .close {
-  color: var(--black);
-  float: right;
-  font-size: 32px;
-  font-weight: 400;
+    color: var(--black);
+    float: right;
+    font-size: 32px;
+    font-weight: 400;
 }
+
 .close:hover,
 .close:focus {
-  color: var(--primary);
-  text-decoration: none;
-  cursor: pointer;
+    color: var(--primary);
+    text-decoration: none;
+    cursor: pointer;
 }
+
 /* CUSTOM STYLES FOR MODAL */
-.modal-content__wrapper{
+.modal-content__wrapper {
     display: flex;
     flex-direction: column;
     gap: 30px;
 }
-.modal__head{
+
+.modal__head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
 }
+
 .modal__body form {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
+
 .modal-content .user-info {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
+
 .modal-content .modal__bottom button {
     width: 100%;
 }
