@@ -23,7 +23,7 @@ function App() {
       <div className="card">
         <p className="count-paragraph">count is {count} </p>
         <div className="increment-buttons">
-          <button onClick={() => setCount((prev) => prev + 1)}>+1</button>
+          <button onClick={() => alert("hello world")}>+1</button>
           <button>-1</button>
           <button>Reset</button>
         </div>
