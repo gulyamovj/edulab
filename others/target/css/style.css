@@ -516,6 +516,10 @@ footer {
     width: 100%;
 }
 
+.page .seo-text .right .seo-title {
+    margin-top: 20px;
+}
+
 .page .seo-text .right h5:last-of-type {
     color: var(--primary)
 }
