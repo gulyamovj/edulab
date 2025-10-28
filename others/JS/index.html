@@ -5,30 +5,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <a name="list">the list</a>
-  <ul>
-    <li><a href="http://google.com">http://google.com</a></li>
-    <li><a href="/tutorial">/tutorial.html</a></li>
-    <li><a href="local/path">local/path</a></li>
-    <li><a href="ftp://ftp.com/my.zip">ftp://ftp.com/my.zip</a></li>
-    <li><a href="http://nodejs.org">http://nodejs.org</a></li>
-    <li><a href="http://internal.com/test">http://internal.com/test</a></li>
-  </ul>
-  <script>
-    let elem = document.querySelectorAll('a');
-    for (let e of elem) {
-      let href = e.getAttribute('href');
-      if (!href) continue;
+  <div class="alert">
+    <strong>Всем привет!</strong> Вы прочитали важное сообщение.
+  </div>
 
-      if (href.includes('://')) continue;
 
-      if (href.startsWith('http://internal.com/test')) continue;
-      e.style.color = 'orange'
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 
 </html>
