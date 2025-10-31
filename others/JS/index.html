@@ -4,17 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Todo</title>
+
 </head>
 
 <body>
-  <div class="alert">
-    <strong>Всем привет!</strong> Вы прочитали важное сообщение.
-  </div>
+  <h3>ToDo list</h3>
+  <ul id="list"></ul>
+  <button id="btn">Add task</button>
+  <script>
+    btn.addEventListener('click', function () {
+      const userInput = prompt('Enter task: ');
+      if (!userInput) return;
 
-
-  <script src="script.js"></script>
+      let li = document.createElement('li');
+      li.innerHTML = userInput;
+      list.append(li);
+    });
+  </script>
 </body>
 
 </html>
