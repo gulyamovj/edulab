@@ -12,15 +12,13 @@ body {
 .container {
 	border: 10px solid #6c38cc;
 	display: flex;
-	height: 704px;
-	flex-direction: column;
-	flex-wrap: wrap;
+	flex-direction: row;
+	justify-content: space-evenly;
 }
 
 .item {
 	background: #232228;
 	border: 1px solid #6c38cc;
 	text-align: center;
-	width: calc(100% / 3);
 	padding: 10px;
 }
