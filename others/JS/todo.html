@@ -2,19 +2,25 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="script.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MinimalToDo</title>
 </head>
 
 <body>
-    <h1 class="heading1">My To Do app</h1>
-    <form action="" id="todo-form">
-        <input type="text" id="todo-input">
-        <button type="submit">Add</button>
-    </form>
+  <h3>ToDo list</h3>
+  <ul id="list"></ul>
+  <button id="btn">+ Add task</button>
+  <script>
+    btn.addEventListener('click', function () {
+      const userInput = prompt('Enter task: ');
+      if (!userInput) return;
 
+      let li = document.createElement('li');
+      li.innerHTML = userInput;
+      list.append(li);
+    });
+  </script>
 </body>
 
 </html>
