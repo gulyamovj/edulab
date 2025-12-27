@@ -1,69 +1,93 @@
 let teams = [
 	{
-		"name": "Team A",
-		"players": [
+		name: "Team 1",
+		players: [
 			{
-				"name": "Player 1",
-				"damage": 150,
-				"frags": 2
+				name: "Player 1",
+				inventory: [
+					{
+						name: "Аптечка",
+						rarity: 2
+					},
+					{
+						name: "Бинт",
+						rarity: 3
+					},
+					{
+						name: "Энергетик",
+						rarity: 4
+					},
+				],
 			},
 			{
-				"name": "Player 2",
-				"damage": 200,
-				"frags": 3
+				name: "Player 2",
+				inventory: [
+					{
+						name: "Бинт",
+						rarity: 3
+					},
+					{
+						name: "Аптечка",
+						rarity: 2
+					},
+				],
 			},
-			{
-				"name": "Player 3",
-				"damage": 100,
-				"frags": 1
-			}]
+		],
 	},
 	{
-		"name": "Team B",
-		"players": [
+		name: "Team 2",
+		players: [
 			{
-				"name": "Player 4",
-				"damage": 120,
-				"frags": 1
+				name: "Player 3",
+				inventory: [
+					{
+						name: "Аптечка",
+						rarity: 2
+					},
+					{
+						name: "Энергетик",
+						rarity: 4
+					},
+				],
 			},
 			{
-				"name": "Player 5",
-				"damage": 180,
-				"frags": 2
+				name: "Player 4",
+				inventory: [
+					{
+						name: "Большая аптечка",
+						rarity: 1
+					},
+					{
+						name: "Бинокль",
+						rarity: 5
+					},
+				],
 			},
-			{
-				"name": "Player 6",
-				"damage": 250,
-				"frags": 4
-			}]
-	}]
-
+		],
+	},
+]
 let result = []; // object
 
 function Game(teams) {
 	this.teams = teams;
 
-	this.calculateTeamStats = function () {
-		return this.teams.map(el => {
+	this.findRareItems = function () {
+		let result = [];
+		this.teams.forEach(team => {
+			team.players.forEach(player => {
+				player.inventory.forEach(inventory => {
+					console.log(inventory.rarity);
+					let res = 0;
+					if (res < inventory.rarity || res == 0) {
+						res = inventory.rarity;
+					}
+				})
+			});
 
-			const stats = el.players.reduce(
-				(acc, player) => {
-					acc.totalDamage += player.damage;
-					acc.totalfrags += player.frags;
-					return acc;
-				},
-				{ totalDamage: 0, totalfrags: 0 }
-			)
-
-			return {
-				name: el.name,
-				...stats
-			};
-		});
+			return result;
+		})
 	}
 }
 
 let pubg = new Game(teams);
-result = pubg.calculateTeamStats();
-
-console.log(result);
+result = pubg.findRareItems();
