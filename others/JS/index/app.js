@@ -71,23 +71,32 @@ let result = []; // object
 function Game(teams) {
 	this.teams = teams;
 
-	this.findRareItems = function () {
-		let result = [];
-		this.teams.forEach(team => {
-			team.players.forEach(player => {
-				player.inventory.forEach(inventory => {
-					console.log(inventory.rarity);
-					let res = 0;
-					if (res < inventory.rarity || res == 0) {
-						res = inventory.rarity;
-					}
-				})
-			});
+	this.findRarestItems = function () {
+		const result = [];
 
-			return result;
+		this.teams.forEach((team) => {
+			let rarestItem = null;
+
+			team.players.forEach(player => {
+				player.inventory.forEach(item => {
+					if (rarestItem === null || item.rarity < rarestItem.rarity) {
+						rarestItem = item;
+					}
+				});
+			})
+
+			result.push({
+				name: team.name,
+				rarestItem: rarestItem.name,
+				rarity: rarestItem.rarity
+			})
 		})
+
+		return result;
 	}
 }
 
 let pubg = new Game(teams);
-result = pubg.findRareItems();
+result = pubg.findRarestItems();
+
+console.log(result);
