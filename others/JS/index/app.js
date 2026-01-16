@@ -1,95 +1,85 @@
 let teams = [
 	{
-		name: "Team 1",
+		name: "Team1",
 		players: [
 			{
-				name: "Player 1",
-				inventory: [
-					{
-						name: "AKM",
-						quantity: 1
-					},
-					{
-						name: "Аптечка",
-						quantity: 2
-					},
-				],
+				name: "Player1",
+				damage: 3000,
+				frags: 5,
+				survivalTime: 20
 			},
 			{
-				name: "Player 2",
-				inventory: [
-					{
-						name: "M416",
-						quantity: 1
-					},
-					{
-						name: "Бинты",
-						quantity: 10
-					},
-				],
+				name: "Player2",
+				damage: 2500,
+				frags: 3,
+				survivalTime: 25
 			},
-		],
+			{
+				name: "Player3",
+				damage: 2000,
+				frags: 2,
+				survivalTime: 15
+			}
+		]
 	},
 	{
-		name: "Team 2",
+		name: "Team2",
 		players: [
 			{
-				name: "Player 3",
-				inventory: [
-					{
-						name: "AKM",
-						quantity: 2
-					},
-					{
-						name: "Энергетик",
-						quantity: 5
-					},
-				],
+				name: "Player4",
+				damage: 3500,
+				frags: 4,
+				survivalTime: 30
 			},
 			{
-				name: "Player 4",
-				inventory: [
-					{
-						name: "Kar98k",
-						quantity: 1
-					},
-					{
-						name: "Ракетница",
-						quantity: 1
-					},
-				],
+				name: "Player5",
+				damage: 2800,
+				frags: 6,
+				survivalTime: 18
 			},
-		],
-	},
+			{
+				name: "Player6",
+				damage: 2100,
+				frags: 1,
+				survivalTime: 22
+			}
+		]
+	}
 ]
 let result = []; // object
 
 function Game(teams) {
 	this.teams = teams;
+	let result = [];
 
-	this.filterTeamsByItem = function () {
-		const total = [];
-		let teamTotal = 0;
+	this.processTeams = function () {
 		this.teams.forEach(team => {
+			let totalDamage = 0;
+			let totalfrags = 0;
+			let averageSurvivalTime = 0;
 
-			team.players.forEach(player => {
-
-				teamTotal += player.inventory.reduce((acc, cur) => {
-					return acc + cur.quantity;
-				}, 0)
-
+			team.players.forEach(item => {
+				totalDamage += item.damage;
+				totalfrags += item.damage
+				averageSurvivalTime += item.survivalTime;
 			});
 
-			total.push({
-				[team.name]: teamTotal
-			})
+			averageSurvivalTime = Number((averageSurvivalTime / team.players.length).toFixed(2))
 
+			result.push({
+				name: team.name,
+				players: team.players,
+				"totalDamage": totalDamage,
+				"totalfrags": totalfrags,
+				"averageSurvivalTime": averageSurvivalTime
+			})
 		})
 
-		return total;
+		return result;
 	}
 }
 
 let pubg = new Game(teams);
-result = pubg.filterTeamsByItem();
+result = pubg.processTeams();
+
 console.log(result);
