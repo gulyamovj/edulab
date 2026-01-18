@@ -50,9 +50,11 @@ let result = []; // object
 
 function Game(teams) {
 	this.teams = teams;
-	let result = [];
+
 
 	this.processTeams = function () {
+		let result = [];
+
 		this.teams.forEach(team => {
 			let totalDamage = 0;
 			let totalfrags = 0;
@@ -60,7 +62,7 @@ function Game(teams) {
 
 			team.players.forEach(item => {
 				totalDamage += item.damage;
-				totalfrags += item.damage
+				totalfrags += item.frags
 				averageSurvivalTime += item.survivalTime;
 			});
 
@@ -73,6 +75,10 @@ function Game(teams) {
 				"totalfrags": totalfrags,
 				"averageSurvivalTime": averageSurvivalTime
 			})
+		})
+
+		result = result.sort((a, b) => {
+			return b.totalDamage - a.totalDamage;
 		})
 
 		return result;
