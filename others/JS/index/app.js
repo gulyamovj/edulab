@@ -1,118 +1,95 @@
-let teams = [
-	{
-		name: "Team A",
-		players: [
-			{
-				name: "Player 1",
-				damage: 1500,
-				frags: 8,
-				healing: 200,
-				revives: 2
-			},
-			{
-				name: "Player 2",
-				damage: 1200,
-				frags: 5,
-				healing: 150,
-				revives: 1
-			},
-			{
-				name: "Player 3",
-				damage: 1800,
-				frags: 6,
-				healing: 100,
-				revives: 3
-			}
-		]
-	},
-	{
-		name: "Team B",
-		players: [
-			{
-				name: "Player 4",
-				damage: 1000,
-				frags: 4,
-				healing: 300,
-				revives: 2
-			},
-			{
-				name: "Player 5",
-				damage: 2000,
-				frags: 7,
-				healing: 250,
-				revives: 1
-			}
-		]
-	}
-]
-let result = []; // object
+let data = {
+	"gameField": [
+		[0, 0, 0, 1],
+		[0, 1, 0, 0],
+		[0, 0, 0, 0],
+		[0, 0, 1, 0]],
+	"steps": [
+		"down",
+		"down",
+		"down",
+		"down",
+		"right",
+		"right",
+		"right",
+		"right",
+		"right"]
+}
+let gameField = data.gameField;
+let steps = data.steps;
+let result = {}; // object
 
-function Game(teams) {
-	this.teams = teams;
-	let playerWithMaxHealing;
-	let teamWithMaxStats;
+function Player(startX, startY, gameField) {
+	this.x = startX;
+	this.y = startY;
 
-	this.findPlayerWithMaxHealing = function () {
-		let maxHealing = 0;
-		let byTeam = []
-		this.teams.forEach(team => {
-			for (let max of team.players) {
-				if (maxHealing < max.healing) {
-					maxHealing = max.healing;
-				}
-			}
-			byTeam.push(maxHealing);
-		})
-
-		byTeam.sort((a, b) => b - a)
-
-		this.teams.forEach(team => {
-			for (let max of team.players) {
-				if (byTeam[0] === max.healing) {
-					playerWithMaxHealing = max;
-				}
-			}
-		})
-	}
-
-	this.findTeamWithMaxStats = function () {
-		let maxDamage = 0;
-		let maxFrags = 0;
-		let maxRevives = 0;
-		let teamResults = [];
-		let maxTeam = []
-
-		this.teams.forEach(team => {
-			team.players.forEach(player => {
-				// console.log(team.name, player);
-				maxDamage += player.damage;
-				maxFrags += player.frags;
-				maxRevives += player.revives;
-			})
-
-			teamResults.push({
-				team: team.name,
-				maxDamage,
-				maxFrags,
-				maxRevives
-			})
-		});
-	}
-
-	this.calculateTeamEfficiency = function () {
-
-	}
-
-	this.calculateTeamStats = function () {
-
-	}
-
-	// Общий метод для объединения результатов
-	this.calculateStats = function () {
-		this.findPlayerWithMaxHealing()
-		this.findTeamWithMaxStats()
+	this.getPosition = function () {
+		return {
+			x: this.x,
+			y: this.y,
+		}
 	}
 }
 
-let pubg = new Game(teams);
-result = pubg.calculateStats();
+Player.prototype.moveUp = function () {
+	let curRow = gameField[this.getPosition().x];
+	let curY = curRow[this.getPosition().y]
+
+	if (this.getPosition().y > 0 && curY != 1) {
+		this.y -= 1;
+	}
+};
+
+Player.prototype.moveDown = function () {
+	let curRow = gameField[this.getPosition().x];
+	let curY = curRow[this.getPosition().y];
+
+	if ((curRow.length - 1) > this.getPosition().x && curY != 1) {
+		this.y += 1;
+	}
+
+};
+
+Player.prototype.moveLeft = function () {
+	let curRow = gameField[this.getPosition().x];
+	let curX = curRow[this.getPosition().x]
+
+	if (curRow[curX - 1] != undefined && curX != 1) {
+		this.x -= 1;
+	}
+
+};
+
+Player.prototype.moveRight = function () {
+	let curRow = gameField[this.getPosition().x];
+	let curX = curRow[this.getPosition().x]
+
+	if (curRow[curX + 1] != undefined && curX != 1) {
+		this.x += 1;;
+	}
+
+};
+
+Player.prototype.processSteps = function (steps) {
+	steps.forEach(step => {
+		if (step === 'up') {
+			this.moveUp();
+		}
+		else if (step === 'down') {
+			this.moveDown();
+		}
+		else if (step === 'left') {
+			this.moveLeft();
+		}
+		else if (step === 'right') {
+			this.moveRight();
+		}
+	});
+
+};
+
+let player1 = new Player(0, 0, gameField);
+player1.processSteps(steps);
+result = player1.getPosition();
+
+console.log(result);
