@@ -1,95 +1,107 @@
-let data = {
-	"gameField": [
-		[0, 0, 0, 1],
-		[0, 1, 0, 0],
-		[0, 0, 0, 0],
-		[0, 0, 1, 0]],
-	"steps": [
-		"down",
-		"down",
-		"down",
-		"down",
-		"right",
-		"right",
-		"right",
-		"right",
-		"right"]
-}
-let gameField = data.gameField;
-let steps = data.steps;
-let result = {}; // object
+let tests = {
+	all: {
+		data: {
+			users: {
+				dastin: {
+					name: "Дастин",
+					level: 1
+				},
+				lukas: {
+					name: "Лукас",
+					level: 2
+				}
+			}
+		}
+	},
 
-function Player(startX, startY, gameField) {
-	this.x = startX;
-	this.y = startY;
+	set: {
+		data: {
+			users: {
+				dastin: {
+					name: "Дастин",
+					level: 1
+				},
+				lukas: {
+					name: "Лукас",
+					level: 2
+				}
+			}
+		},
+		items: {
+			item1: {
+				item: "users.dastin.health",
+				value: 100
+			},
+			item2: {
+				item: "users.dastin.power",
+				value: 100
+			}
+		}
+	},
 
-	this.getPosition = function () {
-		return {
-			x: this.x,
-			y: this.y,
+	get: {
+		data: {
+			users: {
+				dastin: {
+					name: "Дастин",
+					level: 10
+				},
+				lukas: {
+					name: "Лукас",
+					level: 20
+				}
+			}
+		},
+		item: "users.dastin.level"
+	},
+
+	delete: {
+		data: {
+			users: {
+				dastin: {
+					name: "Дастин",
+					level: 1
+				},
+				lukas: {
+					name: "Лукас",
+					level: 2
+				},
+				mike: {
+					name: "Майк",
+					level: 3
+				}
+			}
+		},
+		items: {
+			item1: {
+				item: "users.mike"
+			},
+			item2: {
+				item: "users.dastin"
+			}
 		}
 	}
 }
 
-Player.prototype.moveUp = function () {
-	let curRow = gameField[this.getPosition().x];
-	let curY = curRow[this.getPosition().y]
 
-	if (this.getPosition().y > 0 && curY != 1) {
-		this.y -= 1;
-	}
-};
 
-Player.prototype.moveDown = function () {
-	let curRow = gameField[this.getPosition().x];
-	let curY = curRow[this.getPosition().y];
-
-	if ((curRow.length - 1) > this.getPosition().x && curY != 1) {
-		this.y += 1;
+class DotCollection {
+	constructor(data) {
+		this._data = data;
 	}
 
-};
-
-Player.prototype.moveLeft = function () {
-	let curRow = gameField[this.getPosition().x];
-	let curX = curRow[this.getPosition().x]
-
-	if (curRow[curX - 1] != undefined && curX != 1) {
-		this.x -= 1;
+	all() {
+		return this._data;
 	}
 
-};
+	get(item) { }
 
-Player.prototype.moveRight = function () {
-	let curRow = gameField[this.getPosition().x];
-	let curX = curRow[this.getPosition().x]
+	set(item, value) { }
 
-	if (curRow[curX + 1] != undefined && curX != 1) {
-		this.x += 1;;
-	}
+	delete(item) { }
+}
 
-};
+let collect = new DotCollection(tests);
 
-Player.prototype.processSteps = function (steps) {
-	steps.forEach(step => {
-		if (step === 'up') {
-			this.moveUp();
-		}
-		else if (step === 'down') {
-			this.moveDown();
-		}
-		else if (step === 'left') {
-			this.moveLeft();
-		}
-		else if (step === 'right') {
-			this.moveRight();
-		}
-	});
+console.log(collect.all());
 
-};
-
-let player1 = new Player(0, 0, gameField);
-player1.processSteps(steps);
-result = player1.getPosition();
-
-console.log(result);
