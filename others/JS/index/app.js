@@ -83,7 +83,43 @@ let tests = {
 	}
 }
 
-
+let out = {
+	"all": {
+		"users": {
+			"dastin": {
+				"name": "Дастин",
+				"level": 1
+			},
+			"lukas": {
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	},
+	"set": {
+		"users": {
+			"dastin": {
+				"name": "Дастин",
+				"level": 1,
+				"health": 100,
+				"power": 100
+			},
+			"lukas": {
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	},
+	"get": 10,
+	"delete": {
+		"users": {
+			"lukas": {
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	}
+}
 
 class DotCollection {
 	constructor(data) {
@@ -94,7 +130,12 @@ class DotCollection {
 		return this._data;
 	}
 
-	get(item) { }
+	get(item) {
+		let path = item.split('.');
+
+		this._data.forEach(console.log())
+
+	}
 
 	set(item, value) { }
 
@@ -103,5 +144,6 @@ class DotCollection {
 
 let collect = new DotCollection(tests);
 
+console.log(collect.get("users.dastin.level"));
 console.log(collect.all());
 
