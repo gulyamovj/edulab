@@ -122,6 +122,7 @@ let out = {
 }
 
 class DotCollection {
+
 	constructor(data) {
 		this._data = data;
 	}
@@ -132,18 +133,31 @@ class DotCollection {
 
 	get(item) {
 		let path = item.split('.');
+		let current = this._data.get.data;
 
-		this._data.forEach(console.log())
+		for (let key of path) {
+			current = current[key];
+		}
 
+		return current
 	}
 
-	set(item, value) { }
+	set(item, value) {
+		let path = item.split('.');
+		let current = this._data.set.data;
+
+		for (let key of current) {
+			console.log(key);
+		}
+
+	}
 
 	delete(item) { }
 }
 
 let collect = new DotCollection(tests);
 
-console.log(collect.get("users.dastin.level"));
-console.log(collect.all());
+collect.get("users.dastin.level");
+collect.set("users.dastin.level", 1);
+// console.log(collect.all());
 
