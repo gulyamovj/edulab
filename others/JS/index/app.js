@@ -139,17 +139,16 @@ class DotCollection {
 			current = current[key];
 		}
 
-		return current
+		return current;
 	}
 
 	set(item, value) {
 		let path = item.split('.');
 		let current = this._data.set.data;
 
-		for (let key of current) {
-			console.log(key);
+		for (let key of path) {
+			current[key];
 		}
-
 	}
 
 	delete(item) { }
