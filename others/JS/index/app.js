@@ -92,6 +92,48 @@ let tests = {
 	}
 };
 
+let final = {
+	"all": {
+		"users": {
+			"dastin":
+			{
+				"name": "Дастин",
+				"level": 1
+			},
+			"lukas":
+			{
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	},
+	"set": {
+		"users": {
+			"dastin":
+			{
+				"name": "Дастин",
+				"level": 1,
+				"health": 100,
+				"power": 100
+			},
+			"lukas":
+			{
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	},
+	"get": 10,
+	"delete": {
+		"users": {
+			"lukas":
+			{
+				"name": "Лукас",
+				"level": 2
+			}
+		}
+	}
+
 class DotCollection {
 
-}
+	}
