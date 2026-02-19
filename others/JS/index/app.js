@@ -1,139 +1,58 @@
 let tests = {
-	"all": {
-		"data": {}
-	},
-	"insert": {
-		"data": {},
-		"input": { "key": "score", "data": 1000 }
-	},
-	"get": {
-		"data": { "score": 1000 },
-		"input": { "key": "score" }
-	},
-	"update": {
-		"data": { "score": 1000 },
-		"input": { "key": "score", "value": 2000 }
-	},
-	"delete": {
-		"data": { "level": 1, "scores": [100, 200, 300] },
-		"input": { "key": "level" }
-	},
-	"getAllKeys": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Джейн" }
-	},
-	"clear": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Лукас" }
-	},
-	"has": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Лукас" },
-		"input": { "key": "level" }
-	},
-	"size": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Лукас" }
-	},
-	"isEmpty": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Лукас" }
-	},
-	"getKeysByValue": {
-		"data": { "level": 1, "scores": [100, 200, 300], "name": "Лукас" },
-		"input": { "value": 1 }
-	}
-}
-
-let output = {
-	"all": {},
-	"insert": { "score": 1000 },
-	"get": 1000,
-	"update": { "score": 2000 },
-	"delete": { "scores": [100, 200, 300] },
-	"getAllKeys": ["level", "scores", "name"],
-	"clear": {},
-	"has": true,
-	"size": 3,
-	"isEmpty": false,
-	"getKeysByValue": ["level"]
+	"reverseString": { "str": "Привет" },
+	"countOccurrences": { "str": "Hello World", "target": "h" },
+	"truncateWords": { "str": "Привет Мир Привет Мир" },
+	"replace": { "str": "Привет Мир", "search": " Мир", "replacement": "!!!" },
+	"replaceAll": { "str": "Привет Мир", "search": "и", "replacement": "#" },
+	"isNumeric": { "str": "a100" }, "capitalizeWords": { "str": "привет мир Привет Мир" }
 }
 
 
-class MemoryStorage {
-	constructor(data) {
-		this._data = data;
-	}
 
-	all() {
-		return this._data;
-	}
-
-	insert(key, data) {
-		if (!(key in this._data.insert.data)) {
-			this._data.insert.data[key] = data;
-		}
-
-		return this;
-	}
-
-	get(key) {
-		return this._data.get.data[key];
-	}
-
-	update(key, data) {
-		if (key in this._data.update.data) {
-			this._data.update.data[key] = data;
-		}
-
-		return this;
-	}
-
-	delete(key) {
-		if (key in this._data.delete.data) {
-			delete this._data.delete.data[key];
-		}
-
-		return this;
-	}
-
-	getAllKeys() {
-		let current = this._data.getAllKeys.data;
-		return Object.keys(current);
-	}
-
-	getAllValues() {
-		let current = this._data.getAllValues.data;
-		return Object.values(current);
-	}
-
-	clear() {
-		this._data.clear.data = {};
-	}
-
-	has(key) {
-		return this._data.has.data.hasOwnProperty(key)
-	}
-
-	size() {
-		let current = this._data.size.data;
-		return Object.keys(current).length;
-	}
-
-	isEmpty() {
-		let current = this._data.isEmpty.data;
-		return Object.keys(current).length === 0;
-	}
-
-	getKeysByValue(value) {
-		let current = this._data.getKeysByValue.data;
-		let result = [];
-
-		for (const [key, val] of Object.entries(current)) {
-			if (val === value) {
-				result.push(key)
-			}
-		}
-
-		return result;
-	}
+let testOutput = {
+	"reverseString": { "str": "Привет" },
+	"countOccurrences": { "str": "Hello World", "target": "h" },
+	"truncateWords": { "str": "Привет Мир Привет Мир" },
+	"replace": { "str": "Привет Мир", "search": " Мир", "replacement": "!!!" },
+	"replaceAll": { "str": "Привет Мир", "search": "и", "replacement": "#" },
+	"isNumeric": { "str": "a100" }, "capitalizeWords": { "str": "привет мир Привет Мир" }
 }
 
-let stg = new MemoryStorage(tests)
-console.log(stg.getKeysByValue(1));
+class StringUtils {
+	static reverseString(str) {
+		return str.split("").reverse().join("");
+	};
 
+	static countOccurrences(str, target) {
+		const regexp = new RegExp(`${target}`, 'gi');
+		const matches = str.match(regexp);
+
+		return matches ? matches.length : 0;
+	};
+
+	static truncateWords(str) {
+		return str.split(' ').join("");
+	}
+
+	static replace(str, search, replacement) {
+		return str.replace(search, replacement);
+	};
+
+	static replaceAll(str, search, replacement) {
+		return str.replaceAll(search, replacement);
+	}
+
+	static isNumeric(str) {
+		return Number.isFinite(Number(str));
+	}
+
+	static capitalizeWords(str) {
+		return str.split(" ").map(x => x.slice(0, 1).toUpperCase() + x.slice(1)).join(" ");
+	}
+
+}
+
+
+let str = new StringUtils()
+
+console.log(str.reverseString("Привет"));
