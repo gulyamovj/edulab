@@ -1,0 +1,201 @@
+@layer components {
+  .base-accent-title-1 {
+    @apply font-heading text-[36px] font-medium leading-[44px] tracking-normal;
+  }
+
+  .base-accent-title-2 {
+    @apply font-heading text-[24px] font-medium leading-[32px] tracking-normal;
+  }
+
+  .base-title-1 {
+    @apply font-heading text-[24px] font-medium leading-[28px] tracking-[-0.0048em];
+  }
+
+  .base-title-2 {
+    @apply font-heading text-[20px] font-medium leading-[24px] tracking-[-0.002em];
+  }
+
+  .base-title-3 {
+    @apply font-heading text-[17px] font-medium leading-[22px] tracking-[-0.0017em];
+  }
+
+  .base-headline-1 {
+    @apply font-heading text-[16px] font-medium leading-[20px] tracking-[-0.0016em];
+  }
+
+  .base-headline-2 {
+    @apply font-heading text-[15px] font-medium leading-[20px] tracking-[-0.007em];
+  }
+
+  .base-text {
+    @apply font-body text-[16px] font-normal leading-[20px] tracking-normal;
+  }
+
+  .base-paragraph-1 {
+    @apply font-body text-[15px] font-normal leading-[20px] tracking-normal;
+  }
+
+  .base-paragraph-2 {
+    @apply font-body text-[14px] font-normal leading-[20px] tracking-normal;
+  }
+
+  .base-subhead {
+    @apply !font-body !text-[14px] !font-normal !leading-[18px] !tracking-normal;
+  }
+
+  .base-footnote {
+    @apply font-descriptor text-[13px] font-normal leading-[16px] tracking-normal;
+  }
+
+  .base-footnote-caps {
+    @apply font-descriptor text-[13px] font-medium uppercase leading-[16px] tracking-[0.002em];
+  }
+
+  .base-caption-1 {
+    @apply font-descriptor text-[12px] font-normal leading-[14px] tracking-[0.002em];
+  }
+
+  .base-caption-1-caps {
+    @apply font-descriptor text-[12px] font-medium uppercase leading-[14px] tracking-[0.002em];
+  }
+
+  .base-caption-2 {
+    @apply font-descriptor text-[11px] font-normal leading-[14px] tracking-[0.003em];
+  }
+
+  .base-caption-2-caps {
+    @apply font-descriptor text-[11px] font-medium uppercase leading-[14px] tracking-[0.003em];
+  }
+
+  .base-caption-3 {
+    @apply font-descriptor text-[10px] font-normal leading-[12px] tracking-normal;
+  }
+
+  .base-caption-3-caps {
+    @apply font-descriptor text-[10px] font-medium uppercase leading-[12px] tracking-[0.003em];
+  }
+
+  .custom-title-2 {
+    @apply font-heading text-[20px] font-semibold leading-[24px] tracking-[-0.002em];
+  }
+
+  .custom-headline-1 {
+    @apply font-heading text-[16px] font-light leading-[20px] tracking-[-0.0016em];
+  }
+
+  .custom-paragraph-1 {
+    @apply font-body text-[15px] font-medium leading-[20px] tracking-normal;
+  }
+}
+
+.simple-editor__custom-content,
+.simple-editor-content.simple-editor__custom-content.tiptap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.simple-editor__custom-content h1,
+.simple-editor-content.simple-editor__custom-content.tiptap h1 {
+  @apply base-title-1;
+  margin: 0;
+}
+
+.simple-editor__custom-content h2,
+.simple-editor-content.simple-editor__custom-content.tiptap h2 {
+  @apply base-title-2;
+  margin: 0;
+}
+
+.simple-editor__custom-content h3,
+.simple-editor-content.simple-editor__custom-content.tiptap h3 {
+  @apply base-title-3;
+  margin: 0;
+}
+
+.simple-editor__custom-content h4,
+.simple-editor-content.simple-editor__custom-content.tiptap h4 {
+  @apply base-headline-1;
+  margin: 0;
+}
+
+.simple-editor__custom-content h5,
+.simple-editor-content.simple-editor__custom-content.tiptap h5 {
+  @apply base-headline-2;
+  margin: 0;
+}
+
+.simple-editor__custom-content h6,
+.simple-editor-content.simple-editor__custom-content.tiptap h6 {
+  @apply base-headline-2;
+  margin: 0;
+}
+
+.simple-editor__custom-content p,
+.simple-editor-content.simple-editor__custom-content.tiptap p,
+.simple-editor__custom-content a,
+.simple-editor-content.simple-editor__custom-content.tiptap a,
+.simple-editor__custom-content li,
+.simple-editor-content.simple-editor__custom-content.tiptap li {
+  @apply base-paragraph-1;
+  margin: 0;
+}
+
+.simple-editor__custom-content strong,
+.simple-editor-content.simple-editor__custom-content.tiptap strong,
+.simple-editor__custom-content b,
+.simple-editor-content.simple-editor__custom-content.tiptap b {
+  @apply font-semibold;
+}
+
+.simple-editor__custom-content em,
+.simple-editor-content.simple-editor__custom-content.tiptap em,
+.simple-editor__custom-content i,
+.simple-editor-content.simple-editor__custom-content.tiptap i {
+  @apply italic;
+}
+
+.simple-editor__custom-content img,
+.simple-editor-content.simple-editor__custom-content.tiptap img {
+}
+
+.simple-editor__custom-content a,
+.simple-editor-content.simple-editor__custom-content.tiptap a {
+  position: relative;
+  display: inline-block;
+  color: var(--info-default);
+}
+
+.simple-editor__custom-content a:after,
+.simple-editor-content.simple-editor__custom-content.tiptap a:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--info-default);
+  transition: width 150ms ease-out;
+}
+
+.simple-editor__custom-content a:hover:after,
+.simple-editor-content.simple-editor__custom-content.tiptap a:hover:after {
+  width: 100%;
+}
+
+.simple-editor__custom-content ol,
+.simple-editor-content.simple-editor__custom-content.tiptap ol {
+  list-style-type: decimal;
+  padding-inline-start: 25px;
+}
+
+.simple-editor__custom-content ul,
+.simple-editor-content.simple-editor__custom-content.tiptap ul {
+  list-style-type: disc;
+  padding-inline-start: 25px;
+}
+
+.simple-editor-content.simple-editor__custom-content.tiptap a:after,
+.simple-editor-content.simple-editor__custom-content.tiptap a:hover:after {
+  display: none;
+}

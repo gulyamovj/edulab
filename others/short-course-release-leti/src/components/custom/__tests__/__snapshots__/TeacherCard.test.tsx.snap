@@ -1,0 +1,270 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`TeacherCard rendering > Snapshot teacher card 1`] = `
+{
+  "asFragment": [Function],
+  "baseElement": <body>
+    <div>
+      <div
+        class="flex min-w-[250px] items-start gap-3 rounded-lg border-2 border-[var(--border-muted)] bg-[var(--background-surface-1)] p-3"
+      >
+        <img
+          alt="Teacher Photo"
+          class="rounded object-cover"
+          data-nimg="1"
+          decoding="async"
+          height="80"
+          loading="lazy"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75"
+          srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=96&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75 2x"
+          style="color: transparent;"
+          width="80"
+        />
+        <div
+          class="flex min-h-full flex-1 flex-col gap-4"
+        >
+          <div
+            class="flex flex-col gap-1"
+          >
+            <h3
+              class="base-headline-1 text-[var(--foreground-default)]"
+            >
+              Leslie Alexander
+            </h3>
+            <span
+              class="base-footnote text-[var(--foreground-muted)]"
+            >
+              Project Manager
+            </span>
+          </div>
+          <div
+            class="mt-auto flex justify-between gap-4"
+          >
+            <span
+              class="base-footnote text-[var(--foreground-muted)]"
+            >
+              5 courses
+            </span>
+            <div
+              class="flex items-center gap-1"
+            >
+              <span
+                class="inline-flex items-center justify-center text-[var(--warning-default)]"
+              >
+                <svg
+                  fill="none"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  width="16"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.15327 2.34001L10.3266 4.68668C10.4866 5.01334 10.9133 5.32668 11.2733 5.38668L13.3999 5.74001C14.7599 5.96668 15.0799 6.95334 14.0999 7.92668L12.4466 9.58001C12.1666 9.86001 12.0133 10.4 12.0999 10.7867L12.5733 12.8333C12.9466 14.4533 12.0866 15.08 10.6533 14.2333L8.65994 13.0533C8.29994 12.84 7.70661 12.84 7.33994 13.0533L5.34661 14.2333C3.91994 15.08 3.05327 14.4467 3.42661 12.8333L3.89994 10.7867C3.98661 10.4 3.83327 9.86001 3.55327 9.58001L1.89994 7.92668C0.926606 6.95334 1.23994 5.96668 2.59994 5.74001L4.72661 5.38668C5.07994 5.32668 5.50661 5.01334 5.66661 4.68668L6.83994 2.34001C7.47994 1.06668 8.51994 1.06668 9.15327 2.34001Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <span
+                class="base-footnote text-[var(--foreground-muted)]"
+              >
+                4.8
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div
+        class="flex min-w-[250px] items-start gap-3 rounded-lg border-2 border-[var(--border-muted)] bg-[var(--background-surface-1)] p-3"
+      >
+        <img
+          alt="Teacher Photo"
+          class="rounded object-cover"
+          data-nimg="1"
+          decoding="async"
+          height="80"
+          loading="lazy"
+          src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75"
+          srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=96&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75 2x"
+          style="color: transparent;"
+          width="80"
+        />
+        <div
+          class="flex min-h-full flex-1 flex-col gap-4"
+        >
+          <div
+            class="flex flex-col gap-1"
+          >
+            <h3
+              class="base-headline-1 text-[var(--foreground-default)]"
+            >
+              Leslie Alexander
+            </h3>
+            <span
+              class="base-footnote text-[var(--foreground-muted)]"
+            >
+              Project Manager
+            </span>
+          </div>
+          <div
+            class="mt-auto flex justify-between gap-4"
+          >
+            <span
+              class="base-footnote text-[var(--foreground-muted)]"
+            >
+              5 courses
+            </span>
+            <div
+              class="flex items-center gap-1"
+            >
+              <span
+                class="inline-flex items-center justify-center text-[var(--warning-default)]"
+              >
+                <svg
+                  fill="none"
+                  height="16"
+                  viewBox="0 0 16 16"
+                  width="16"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9.15327 2.34001L10.3266 4.68668C10.4866 5.01334 10.9133 5.32668 11.2733 5.38668L13.3999 5.74001C14.7599 5.96668 15.0799 6.95334 14.0999 7.92668L12.4466 9.58001C12.1666 9.86001 12.0133 10.4 12.0999 10.7867L12.5733 12.8333C12.9466 14.4533 12.0866 15.08 10.6533 14.2333L8.65994 13.0533C8.29994 12.84 7.70661 12.84 7.33994 13.0533L5.34661 14.2333C3.91994 15.08 3.05327 14.4467 3.42661 12.8333L3.89994 10.7867C3.98661 10.4 3.83327 9.86001 3.55327 9.58001L1.89994 7.92668C0.926606 6.95334 1.23994 5.96668 2.59994 5.74001L4.72661 5.38668C5.07994 5.32668 5.50661 5.01334 5.66661 4.68668L6.83994 2.34001C7.47994 1.06668 8.51994 1.06668 9.15327 2.34001Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </span>
+              <span
+                class="base-footnote text-[var(--foreground-muted)]"
+              >
+                4.8
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>,
+  "container": <div>
+    <div
+      class="flex min-w-[250px] items-start gap-3 rounded-lg border-2 border-[var(--border-muted)] bg-[var(--background-surface-1)] p-3"
+    >
+      <img
+        alt="Teacher Photo"
+        class="rounded object-cover"
+        data-nimg="1"
+        decoding="async"
+        height="80"
+        loading="lazy"
+        src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75"
+        srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=96&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=256&q=75 2x"
+        style="color: transparent;"
+        width="80"
+      />
+      <div
+        class="flex min-h-full flex-1 flex-col gap-4"
+      >
+        <div
+          class="flex flex-col gap-1"
+        >
+          <h3
+            class="base-headline-1 text-[var(--foreground-default)]"
+          >
+            Leslie Alexander
+          </h3>
+          <span
+            class="base-footnote text-[var(--foreground-muted)]"
+          >
+            Project Manager
+          </span>
+        </div>
+        <div
+          class="mt-auto flex justify-between gap-4"
+        >
+          <span
+            class="base-footnote text-[var(--foreground-muted)]"
+          >
+            5 courses
+          </span>
+          <div
+            class="flex items-center gap-1"
+          >
+            <span
+              class="inline-flex items-center justify-center text-[var(--warning-default)]"
+            >
+              <svg
+                fill="none"
+                height="16"
+                viewBox="0 0 16 16"
+                width="16"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M9.15327 2.34001L10.3266 4.68668C10.4866 5.01334 10.9133 5.32668 11.2733 5.38668L13.3999 5.74001C14.7599 5.96668 15.0799 6.95334 14.0999 7.92668L12.4466 9.58001C12.1666 9.86001 12.0133 10.4 12.0999 10.7867L12.5733 12.8333C12.9466 14.4533 12.0866 15.08 10.6533 14.2333L8.65994 13.0533C8.29994 12.84 7.70661 12.84 7.33994 13.0533L5.34661 14.2333C3.91994 15.08 3.05327 14.4467 3.42661 12.8333L3.89994 10.7867C3.98661 10.4 3.83327 9.86001 3.55327 9.58001L1.89994 7.92668C0.926606 6.95334 1.23994 5.96668 2.59994 5.74001L4.72661 5.38668C5.07994 5.32668 5.50661 5.01334 5.66661 4.68668L6.83994 2.34001C7.47994 1.06668 8.51994 1.06668 9.15327 2.34001Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </span>
+            <span
+              class="base-footnote text-[var(--foreground-muted)]"
+            >
+              4.8
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>,
+  "debug": [Function],
+  "findAllByAltText": [Function],
+  "findAllByDisplayValue": [Function],
+  "findAllByLabelText": [Function],
+  "findAllByPlaceholderText": [Function],
+  "findAllByRole": [Function],
+  "findAllByTestId": [Function],
+  "findAllByText": [Function],
+  "findAllByTitle": [Function],
+  "findByAltText": [Function],
+  "findByDisplayValue": [Function],
+  "findByLabelText": [Function],
+  "findByPlaceholderText": [Function],
+  "findByRole": [Function],
+  "findByTestId": [Function],
+  "findByText": [Function],
+  "findByTitle": [Function],
+  "getAllByAltText": [Function],
+  "getAllByDisplayValue": [Function],
+  "getAllByLabelText": [Function],
+  "getAllByPlaceholderText": [Function],
+  "getAllByRole": [Function],
+  "getAllByTestId": [Function],
+  "getAllByText": [Function],
+  "getAllByTitle": [Function],
+  "getByAltText": [Function],
+  "getByDisplayValue": [Function],
+  "getByLabelText": [Function],
+  "getByPlaceholderText": [Function],
+  "getByRole": [Function],
+  "getByTestId": [Function],
+  "getByText": [Function],
+  "getByTitle": [Function],
+  "queryAllByAltText": [Function],
+  "queryAllByDisplayValue": [Function],
+  "queryAllByLabelText": [Function],
+  "queryAllByPlaceholderText": [Function],
+  "queryAllByRole": [Function],
+  "queryAllByTestId": [Function],
+  "queryAllByText": [Function],
+  "queryAllByTitle": [Function],
+  "queryByAltText": [Function],
+  "queryByDisplayValue": [Function],
+  "queryByLabelText": [Function],
+  "queryByPlaceholderText": [Function],
+  "queryByRole": [Function],
+  "queryByTestId": [Function],
+  "queryByText": [Function],
+  "queryByTitle": [Function],
+  "rerender": [Function],
+  "unmount": [Function],
+}
+`;

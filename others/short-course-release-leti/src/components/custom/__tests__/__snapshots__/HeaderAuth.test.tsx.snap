@@ -1,0 +1,723 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Testing HeaderAuth > HeaderAuth match snapshot 1`] = `
+{
+  "asFragment": [Function],
+  "baseElement": <body>
+    <div>
+      <header
+        class="header-shadow fixed top-0 z-20 flex w-full flex-col justify-center bg-[var(--background-surface-1)]"
+      >
+        <div
+          class="flex h-[var(--size-64)] items-center justify-between gap-8 px-8"
+        >
+          <div
+            class="flex flex-1 items-center gap-7"
+          >
+            <a
+              href="/"
+            >
+              <img
+                alt="Edulab Company Logotype"
+                data-nimg="1"
+                decoding="async"
+                height="28"
+                loading="lazy"
+                src="../assets/images/light-logo.svg"
+                style="color: transparent;"
+                width="98"
+              />
+            </a>
+            <div
+              class="flex flex-1 items-center gap-3"
+            >
+              <nav
+                aria-label="Main"
+                class="relative"
+                data-orientation="horizontal"
+                dir="ltr"
+              >
+                <div
+                  style="position: relative;"
+                >
+                  <ul
+                    data-orientation="horizontal"
+                    dir="ltr"
+                  >
+                    <li>
+                      <button
+                        aria-controls="radix-:r0:-content-radix-:r1:"
+                        aria-expanded="false"
+                        class="custom-focus-contrast inline-flex items-center justify-center gap-2 border-2 transition-colors disabled:pointer-events-none border-[var(--border-muted)] bg-transparent text-[var(--neutral-default)] hover:border-[var(--border-soft)] hover:bg-[var(--neutral-container-default)] disabled:border-[var(--border-muted)] disabled:text-[var(--foreground-disabled)] base-headline-1 h-[var(--size-48)] rounded-md px-4"
+                        data-radix-collection-item=""
+                        data-state="closed"
+                        id="radix-:r0:-trigger-radix-:r1:"
+                      >
+                        Courses
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </nav>
+              <div
+                class="flex flex-col"
+              >
+                <input
+                  aria-invalid="false"
+                  class="base-paragraph-2 flex h-[var(--size-48)] w-full rounded-md border-2 border-[var(--border-muted)] p-3 text-[var(--foreground-default)] placeholder:text-[var(--foreground-muted)]"
+                  placeholder="What do you want to learn?"
+                  type="text"
+                />
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex flex-1 items-center justify-end gap-8"
+          >
+            <div
+              class="flex items-center gap-8"
+            >
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru"
+              >
+                Main page
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/single-course"
+              >
+                Single Course
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/student/dashboard"
+              >
+                Student Dashboard
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/test"
+              >
+                Test Page
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/catalog"
+              >
+                Catalog
+              </a>
+            </div>
+            <div
+              class="h-6 w-0.5 bg-[var(--border-muted)]"
+            />
+            <div
+              class="flex items-center gap-3"
+            >
+              <button
+                class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-transparent hover:bg-[var(--neutral-container-default)] hover:text-[var(--neutral-hover)] focus-visible:bg-[var(--neutral-container-default)] focus-visible:text-[var(--neutral-hover)] disabled:text-[var(--foreground-disabled)] h-[var(--size-36)] w-[var(--size-36)] rounded-md text-[var(--foreground-disabled)]"
+              >
+                <svg
+                  fill="none"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m19.34 14.49-1-1.66c-.21-.37-.4-1.07-.4-1.48V8.82a5.91 5.91 0 0 0-3.37-5.33A2.926 2.926 0 0 0 11.99 2c-1.09 0-2.07.59-2.59 1.52-1.95.97-3.3 2.98-3.3 5.3v2.53c0 .41-.19 1.11-.4 1.47l-1.01 1.67c-.4.67-.49 1.41-.24 2.09.24.67.81 1.19 1.55 1.44 1.94.66 3.98.98 6.02.98 2.04 0 4.08-.32 6.02-.97.7-.23 1.24-.76 1.5-1.45s.19-1.45-.2-2.09ZM14.83 20.01A3.014 3.014 0 0 1 12 22c-.79 0-1.57-.32-2.12-.89-.32-.3-.56-.7-.7-1.11.13.02.26.03.4.05.23.03.47.06.71.08.57.05 1.15.08 1.73.08.57 0 1.14-.03 1.7-.08.21-.02.42-.03.62-.06l.49-.06Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex h-[var(--size-36)] w-[var(--size-36)] items-center justify-center"
+              >
+                <button
+                  class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-[var(--neutral-container-default)] text-[var(--neutral-on-container)] hover:bg-[var(--neutral-container-hover)] disabled:bg-[var(--background-disabled)] disabled:text-[var(--foreground-disabled)] h-[var(--size-24)] w-[var(--size-24)] rounded-full"
+                >
+                  <svg
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M21.529 15.93c-.16-.27-.61-.69-1.73-.49-.62.11-1.25.16-1.88.13a8.41 8.41 0 0 1-5.91-2.82c-1.3-1.45-2.1-3.34-2.11-5.38 0-1.14.22-2.24.67-3.28.44-1.01.13-1.54-.09-1.76-.23-.23-.77-.55-1.83-.11-4.09 1.72-6.62 5.82-6.32 10.21.3 4.13 3.2 7.66 7.04 8.99a10 10 0 0 0 2.89.55c.16.01.32.02.48.02 3.35 0 6.49-1.58 8.47-4.27.67-.93.49-1.52.32-1.79Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="h-6 w-0.5 bg-[var(--border-muted)]"
+            />
+            <button
+              aria-expanded="false"
+              aria-haspopup="menu"
+              data-state="closed"
+              id="radix-:r2:"
+              type="button"
+            >
+              <div
+                class="px-2 py-1 data-[state=open]:bg-black"
+              >
+                <div
+                  class="flex items-center gap-2"
+                >
+                  <div
+                    class="relative"
+                  >
+                    <div
+                      class="flex flex-shrink items-center justify-center overflow-hidden rounded-full backdrop-blur w-[var(--size-36)] h-[var(--size-36)]"
+                    >
+                      <div>
+                        <img
+                          alt="Avatar Text"
+                          class="aspect-square h-full w-full rounded-full"
+                          data-nimg="1"
+                          decoding="async"
+                          height="56"
+                          loading="lazy"
+                          src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75"
+                          srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=64&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75 2x"
+                          style="color: transparent;"
+                          width="56"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="flex flex-col items-start justify-center gap-px"
+                  >
+                    <h3
+                      class="text-[var(--foreground-default)] base-headline-2"
+                    >
+                       
+                    </h3>
+                  </div>
+                  <span
+                    class="inline-flex items-center justify-center text-[var(--foreground-default)]"
+                  >
+                    <svg
+                      class="lucide lucide-chevron-down"
+                      fill="none"
+                      height="20"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="m6 9 6 6 6-6"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+    <div>
+      <header
+        class="header-shadow fixed top-0 z-20 flex w-full flex-col justify-center bg-[var(--background-surface-1)]"
+      >
+        <div
+          class="flex h-[var(--size-64)] items-center justify-between gap-8 px-8"
+        >
+          <div
+            class="flex flex-1 items-center gap-7"
+          >
+            <a
+              href="/"
+            >
+              <img
+                alt="Edulab Company Logotype"
+                data-nimg="1"
+                decoding="async"
+                height="28"
+                loading="lazy"
+                src="../assets/images/light-logo.svg"
+                style="color: transparent;"
+                width="98"
+              />
+            </a>
+            <div
+              class="flex flex-1 items-center gap-3"
+            >
+              <nav
+                aria-label="Main"
+                class="relative"
+                data-orientation="horizontal"
+                dir="ltr"
+              >
+                <div
+                  style="position: relative;"
+                >
+                  <ul
+                    data-orientation="horizontal"
+                    dir="ltr"
+                  >
+                    <li>
+                      <button
+                        aria-controls="radix-:r4:-content-radix-:r5:"
+                        aria-expanded="false"
+                        class="custom-focus-contrast inline-flex items-center justify-center gap-2 border-2 transition-colors disabled:pointer-events-none border-[var(--border-muted)] bg-transparent text-[var(--neutral-default)] hover:border-[var(--border-soft)] hover:bg-[var(--neutral-container-default)] disabled:border-[var(--border-muted)] disabled:text-[var(--foreground-disabled)] base-headline-1 h-[var(--size-48)] rounded-md px-4"
+                        data-radix-collection-item=""
+                        data-state="closed"
+                        id="radix-:r4:-trigger-radix-:r5:"
+                      >
+                        Courses
+                      </button>
+                    </li>
+                  </ul>
+                </div>
+              </nav>
+              <div
+                class="flex flex-col"
+              >
+                <input
+                  aria-invalid="false"
+                  class="base-paragraph-2 flex h-[var(--size-48)] w-full rounded-md border-2 border-[var(--border-muted)] p-3 text-[var(--foreground-default)] placeholder:text-[var(--foreground-muted)]"
+                  placeholder="What do you want to learn?"
+                  type="text"
+                />
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex flex-1 items-center justify-end gap-8"
+          >
+            <div
+              class="flex items-center gap-8"
+            >
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru"
+              >
+                Main page
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/single-course"
+              >
+                Single Course
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/student/dashboard"
+              >
+                Student Dashboard
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/test"
+              >
+                Test Page
+              </a>
+              <a
+                class="base-headline text-[var(--foreground-muted)]"
+                href="/ru/catalog"
+              >
+                Catalog
+              </a>
+            </div>
+            <div
+              class="h-6 w-0.5 bg-[var(--border-muted)]"
+            />
+            <div
+              class="flex items-center gap-3"
+            >
+              <button
+                class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-transparent hover:bg-[var(--neutral-container-default)] hover:text-[var(--neutral-hover)] focus-visible:bg-[var(--neutral-container-default)] focus-visible:text-[var(--neutral-hover)] disabled:text-[var(--foreground-disabled)] h-[var(--size-36)] w-[var(--size-36)] rounded-md text-[var(--foreground-disabled)]"
+              >
+                <svg
+                  fill="none"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="m19.34 14.49-1-1.66c-.21-.37-.4-1.07-.4-1.48V8.82a5.91 5.91 0 0 0-3.37-5.33A2.926 2.926 0 0 0 11.99 2c-1.09 0-2.07.59-2.59 1.52-1.95.97-3.3 2.98-3.3 5.3v2.53c0 .41-.19 1.11-.4 1.47l-1.01 1.67c-.4.67-.49 1.41-.24 2.09.24.67.81 1.19 1.55 1.44 1.94.66 3.98.98 6.02.98 2.04 0 4.08-.32 6.02-.97.7-.23 1.24-.76 1.5-1.45s.19-1.45-.2-2.09ZM14.83 20.01A3.014 3.014 0 0 1 12 22c-.79 0-1.57-.32-2.12-.89-.32-.3-.56-.7-.7-1.11.13.02.26.03.4.05.23.03.47.06.71.08.57.05 1.15.08 1.73.08.57 0 1.14-.03 1.7-.08.21-.02.42-.03.62-.06l.49-.06Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+              <div
+                class="flex h-[var(--size-36)] w-[var(--size-36)] items-center justify-center"
+              >
+                <button
+                  class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-[var(--neutral-container-default)] text-[var(--neutral-on-container)] hover:bg-[var(--neutral-container-hover)] disabled:bg-[var(--background-disabled)] disabled:text-[var(--foreground-disabled)] h-[var(--size-24)] w-[var(--size-24)] rounded-full"
+                >
+                  <svg
+                    fill="none"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    width="16"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M21.529 15.93c-.16-.27-.61-.69-1.73-.49-.62.11-1.25.16-1.88.13a8.41 8.41 0 0 1-5.91-2.82c-1.3-1.45-2.1-3.34-2.11-5.38 0-1.14.22-2.24.67-3.28.44-1.01.13-1.54-.09-1.76-.23-.23-.77-.55-1.83-.11-4.09 1.72-6.62 5.82-6.32 10.21.3 4.13 3.2 7.66 7.04 8.99a10 10 0 0 0 2.89.55c.16.01.32.02.48.02 3.35 0 6.49-1.58 8.47-4.27.67-.93.49-1.52.32-1.79Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div
+              class="h-6 w-0.5 bg-[var(--border-muted)]"
+            />
+            <button
+              aria-expanded="false"
+              aria-haspopup="menu"
+              data-state="closed"
+              id="radix-:r6:"
+              type="button"
+            >
+              <div
+                class="px-2 py-1 data-[state=open]:bg-black"
+              >
+                <div
+                  class="flex items-center gap-2"
+                >
+                  <div
+                    class="relative"
+                  >
+                    <div
+                      class="flex flex-shrink items-center justify-center overflow-hidden rounded-full backdrop-blur w-[var(--size-36)] h-[var(--size-36)]"
+                    >
+                      <div>
+                        <img
+                          alt="Avatar Text"
+                          class="aspect-square h-full w-full rounded-full"
+                          data-nimg="1"
+                          decoding="async"
+                          height="56"
+                          loading="lazy"
+                          src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75"
+                          srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=64&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75 2x"
+                          style="color: transparent;"
+                          width="56"
+                        />
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    class="flex flex-col items-start justify-center gap-px"
+                  >
+                    <h3
+                      class="text-[var(--foreground-default)] base-headline-2"
+                    >
+                       
+                    </h3>
+                  </div>
+                  <span
+                    class="inline-flex items-center justify-center text-[var(--foreground-default)]"
+                  >
+                    <svg
+                      class="lucide lucide-chevron-down"
+                      fill="none"
+                      height="20"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      viewBox="0 0 24 24"
+                      width="20"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="m6 9 6 6 6-6"
+                      />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </button>
+          </div>
+        </div>
+      </header>
+    </div>
+  </body>,
+  "container": <div>
+    <header
+      class="header-shadow fixed top-0 z-20 flex w-full flex-col justify-center bg-[var(--background-surface-1)]"
+    >
+      <div
+        class="flex h-[var(--size-64)] items-center justify-between gap-8 px-8"
+      >
+        <div
+          class="flex flex-1 items-center gap-7"
+        >
+          <a
+            href="/"
+          >
+            <img
+              alt="Edulab Company Logotype"
+              data-nimg="1"
+              decoding="async"
+              height="28"
+              loading="lazy"
+              src="../assets/images/light-logo.svg"
+              style="color: transparent;"
+              width="98"
+            />
+          </a>
+          <div
+            class="flex flex-1 items-center gap-3"
+          >
+            <nav
+              aria-label="Main"
+              class="relative"
+              data-orientation="horizontal"
+              dir="ltr"
+            >
+              <div
+                style="position: relative;"
+              >
+                <ul
+                  data-orientation="horizontal"
+                  dir="ltr"
+                >
+                  <li>
+                    <button
+                      aria-controls="radix-:r4:-content-radix-:r5:"
+                      aria-expanded="false"
+                      class="custom-focus-contrast inline-flex items-center justify-center gap-2 border-2 transition-colors disabled:pointer-events-none border-[var(--border-muted)] bg-transparent text-[var(--neutral-default)] hover:border-[var(--border-soft)] hover:bg-[var(--neutral-container-default)] disabled:border-[var(--border-muted)] disabled:text-[var(--foreground-disabled)] base-headline-1 h-[var(--size-48)] rounded-md px-4"
+                      data-radix-collection-item=""
+                      data-state="closed"
+                      id="radix-:r4:-trigger-radix-:r5:"
+                    >
+                      Courses
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+            <div
+              class="flex flex-col"
+            >
+              <input
+                aria-invalid="false"
+                class="base-paragraph-2 flex h-[var(--size-48)] w-full rounded-md border-2 border-[var(--border-muted)] p-3 text-[var(--foreground-default)] placeholder:text-[var(--foreground-muted)]"
+                placeholder="What do you want to learn?"
+                type="text"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-1 items-center justify-end gap-8"
+        >
+          <div
+            class="flex items-center gap-8"
+          >
+            <a
+              class="base-headline text-[var(--foreground-muted)]"
+              href="/ru"
+            >
+              Main page
+            </a>
+            <a
+              class="base-headline text-[var(--foreground-muted)]"
+              href="/ru/single-course"
+            >
+              Single Course
+            </a>
+            <a
+              class="base-headline text-[var(--foreground-muted)]"
+              href="/ru/student/dashboard"
+            >
+              Student Dashboard
+            </a>
+            <a
+              class="base-headline text-[var(--foreground-muted)]"
+              href="/ru/test"
+            >
+              Test Page
+            </a>
+            <a
+              class="base-headline text-[var(--foreground-muted)]"
+              href="/ru/catalog"
+            >
+              Catalog
+            </a>
+          </div>
+          <div
+            class="h-6 w-0.5 bg-[var(--border-muted)]"
+          />
+          <div
+            class="flex items-center gap-3"
+          >
+            <button
+              class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-transparent hover:bg-[var(--neutral-container-default)] hover:text-[var(--neutral-hover)] focus-visible:bg-[var(--neutral-container-default)] focus-visible:text-[var(--neutral-hover)] disabled:text-[var(--foreground-disabled)] h-[var(--size-36)] w-[var(--size-36)] rounded-md text-[var(--foreground-disabled)]"
+            >
+              <svg
+                fill="none"
+                height="24"
+                viewBox="0 0 24 24"
+                width="24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="m19.34 14.49-1-1.66c-.21-.37-.4-1.07-.4-1.48V8.82a5.91 5.91 0 0 0-3.37-5.33A2.926 2.926 0 0 0 11.99 2c-1.09 0-2.07.59-2.59 1.52-1.95.97-3.3 2.98-3.3 5.3v2.53c0 .41-.19 1.11-.4 1.47l-1.01 1.67c-.4.67-.49 1.41-.24 2.09.24.67.81 1.19 1.55 1.44 1.94.66 3.98.98 6.02.98 2.04 0 4.08-.32 6.02-.97.7-.23 1.24-.76 1.5-1.45s.19-1.45-.2-2.09ZM14.83 20.01A3.014 3.014 0 0 1 12 22c-.79 0-1.57-.32-2.12-.89-.32-.3-.56-.7-.7-1.11.13.02.26.03.4.05.23.03.47.06.71.08.57.05 1.15.08 1.73.08.57 0 1.14-.03 1.7-.08.21-.02.42-.03.62-.06l.49-.06Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+            <div
+              class="flex h-[var(--size-36)] w-[var(--size-36)] items-center justify-center"
+            >
+              <button
+                class="custom-focus-contrast inline-flex items-center justify-center border-2 transition-colors disabled:pointer-events-none border-[var(--static-transparent)] bg-[var(--neutral-container-default)] text-[var(--neutral-on-container)] hover:bg-[var(--neutral-container-hover)] disabled:bg-[var(--background-disabled)] disabled:text-[var(--foreground-disabled)] h-[var(--size-24)] w-[var(--size-24)] rounded-full"
+              >
+                <svg
+                  fill="none"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  width="16"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M21.529 15.93c-.16-.27-.61-.69-1.73-.49-.62.11-1.25.16-1.88.13a8.41 8.41 0 0 1-5.91-2.82c-1.3-1.45-2.1-3.34-2.11-5.38 0-1.14.22-2.24.67-3.28.44-1.01.13-1.54-.09-1.76-.23-.23-.77-.55-1.83-.11-4.09 1.72-6.62 5.82-6.32 10.21.3 4.13 3.2 7.66 7.04 8.99a10 10 0 0 0 2.89.55c.16.01.32.02.48.02 3.35 0 6.49-1.58 8.47-4.27.67-.93.49-1.52.32-1.79Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div
+            class="h-6 w-0.5 bg-[var(--border-muted)]"
+          />
+          <button
+            aria-expanded="false"
+            aria-haspopup="menu"
+            data-state="closed"
+            id="radix-:r6:"
+            type="button"
+          >
+            <div
+              class="px-2 py-1 data-[state=open]:bg-black"
+            >
+              <div
+                class="flex items-center gap-2"
+              >
+                <div
+                  class="relative"
+                >
+                  <div
+                    class="flex flex-shrink items-center justify-center overflow-hidden rounded-full backdrop-blur w-[var(--size-36)] h-[var(--size-36)]"
+                  >
+                    <div>
+                      <img
+                        alt="Avatar Text"
+                        class="aspect-square h-full w-full rounded-full"
+                        data-nimg="1"
+                        decoding="async"
+                        height="56"
+                        loading="lazy"
+                        src="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75"
+                        srcset="/_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=64&q=75 1x, /_next/image?url=%2Fassets%2Fimages%2Fexamples%2Favatar-thumbnail.png&w=128&q=75 2x"
+                        style="color: transparent;"
+                        width="56"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class="flex flex-col items-start justify-center gap-px"
+                >
+                  <h3
+                    class="text-[var(--foreground-default)] base-headline-2"
+                  >
+                     
+                  </h3>
+                </div>
+                <span
+                  class="inline-flex items-center justify-center text-[var(--foreground-default)]"
+                >
+                  <svg
+                    class="lucide lucide-chevron-down"
+                    fill="none"
+                    height="20"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    viewBox="0 0 24 24"
+                    width="20"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="m6 9 6 6 6-6"
+                    />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>,
+  "debug": [Function],
+  "findAllByAltText": [Function],
+  "findAllByDisplayValue": [Function],
+  "findAllByLabelText": [Function],
+  "findAllByPlaceholderText": [Function],
+  "findAllByRole": [Function],
+  "findAllByTestId": [Function],
+  "findAllByText": [Function],
+  "findAllByTitle": [Function],
+  "findByAltText": [Function],
+  "findByDisplayValue": [Function],
+  "findByLabelText": [Function],
+  "findByPlaceholderText": [Function],
+  "findByRole": [Function],
+  "findByTestId": [Function],
+  "findByText": [Function],
+  "findByTitle": [Function],
+  "getAllByAltText": [Function],
+  "getAllByDisplayValue": [Function],
+  "getAllByLabelText": [Function],
+  "getAllByPlaceholderText": [Function],
+  "getAllByRole": [Function],
+  "getAllByTestId": [Function],
+  "getAllByText": [Function],
+  "getAllByTitle": [Function],
+  "getByAltText": [Function],
+  "getByDisplayValue": [Function],
+  "getByLabelText": [Function],
+  "getByPlaceholderText": [Function],
+  "getByRole": [Function],
+  "getByTestId": [Function],
+  "getByText": [Function],
+  "getByTitle": [Function],
+  "queryAllByAltText": [Function],
+  "queryAllByDisplayValue": [Function],
+  "queryAllByLabelText": [Function],
+  "queryAllByPlaceholderText": [Function],
+  "queryAllByRole": [Function],
+  "queryAllByTestId": [Function],
+  "queryAllByText": [Function],
+  "queryAllByTitle": [Function],
+  "queryByAltText": [Function],
+  "queryByDisplayValue": [Function],
+  "queryByLabelText": [Function],
+  "queryByPlaceholderText": [Function],
+  "queryByRole": [Function],
+  "queryByTestId": [Function],
+  "queryByText": [Function],
+  "queryByTitle": [Function],
+  "rerender": [Function],
+  "unmount": [Function],
+}
+`;

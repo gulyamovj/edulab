@@ -1,0 +1,69 @@
+before_script:
+  - "whoami"
+  - "echo \"Current location:\" `pwd`"
+
+stages:
+  - build
+  - deploy
+
+build:
+  stage: build
+  image: node:20-alpine
+  before_script:
+    - sudo -s
+    - whoami
+  script:
+    - npm install
+    - npm run build
+  cache:
+    paths:
+      - node_modules/
+  artifacts:
+    paths:
+      - build/
+  only:
+    - release/leti
+  tags:
+    - edulab-leti-edu-ui-runner
+
+deploy:
+  stage: deploy
+  script:
+    - "sudo rm -rf /var/www/leti/prod/edulab_corp_backups/*"
+    - "sudo cp -r /var/www/leti/prod/edulab_corp/ /var/www/leti/prod/edulab_corp_backups/"
+    - "sudo rm -rf /var/www/leti/prod/edulab_corp/*"
+    - "sudo cp -r build/. /var/www/leti/prod/edulab_corp/"
+  only:
+    - release/leti
+  tags:
+    - edulab-leti-edu-ui-runner
+
+#build:
+#  stage: build
+#  artifacts:
+#    paths:
+#      - node_modules/
+#    expire_in: 1 week
+#  before_script:
+#    - "export PATH=/root/.nvm/versions/node/v14.18.0/bin/:$PATH"
+#  script:
+#    - "sudo nvm use 14.18.0"
+#    - "sudo npm install --global yarn@1.22.22"
+#    - "echo \"sudo nvm version\" `nvm --version`"
+#    - "echo \"sudo node version\" `node --version`"
+#    - "echo \"sudo yarn version\" `yarn --version`"
+#    - "export API_ENV=production"
+#    - "export CI=npm run build"
+#    - "sudo rm -rf node_modules"
+#    - "sudo yarn install"
+#    - "sudo yarn build"
+#    - "sudo rm -rf /var/www/leti/prod/edulab_corp_backups/*"
+#    - "sudo cp -r /var/www/leti/prod/edulab_corp/ /var/www/leti/prod/edulab_corp_backups/"
+#    - "sudo rm -rf /var/www/leti/prod/edulab_corp/*"
+#    - "sudo cp -r build/. /var/www/leti/prod/edulab_corp/"
+#    - "sudo service nginx reload"
+#  only:
+#    - release/leti
+#  tags:
+#    - edulab-leti-edu-ui-runner
+

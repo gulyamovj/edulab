@@ -1,0 +1,35 @@
+{
+  "category": {
+    "id": 1,
+    "title": "string"
+  },
+  "cover_image": "MediaDTO",
+  "description": "string",
+  "id": 2,
+  "status": "ACTIVE",
+  "title": "string",
+  "short_description": "string",
+  "authors": [
+    {
+      "id": 23,
+      "avatar": "MediaDTO",
+      "first_name": "string",
+      "last_name": "string",
+      "position": "string",
+      "about": "string",
+      "course_count": 13
+    }
+  ],
+  "skill_level": "Beginner",
+  "completion_time": "string",
+  "certificate": {
+    "label": "Included with paid plans",
+    "value": "PAID"
+  },
+  "prerequisites": "string",
+  "language": "string",
+  "syllabus": {
+    "study_goals": ["string", "string"],
+    "course_content": []
+  }
+}

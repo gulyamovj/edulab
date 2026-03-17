@@ -1,0 +1,7 @@
+:root {
+  --chat-header: 56px;
+  --chat-input-min-height: 75px;
+  
+  --chat-window-max-width: 450px;
+  --chat-window-max-height: 600px;
+}
