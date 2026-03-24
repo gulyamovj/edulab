@@ -9,6 +9,7 @@ form.addEventListener('submit', (e) => {
 	list.appendChild(li);
 
 	input.value = "";
+
 	e.preventDefault();
 });
 
