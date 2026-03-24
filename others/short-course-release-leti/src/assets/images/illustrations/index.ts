@@ -1,5 +1,0 @@
-export { default as Illustration1 } from './Illustration1'
-export { default as Illustration2 } from './Illustration2'
-export { default as Illustration404 } from './Illustration404'
-export { default as Text404 } from './Text404'
-export { default as ComingSoon } from './ComingSoon'

@@ -1,1 +1,0 @@
-export { useCurrentIndices } from './useCurrentIndices'

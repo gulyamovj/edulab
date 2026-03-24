@@ -1,25 +1,15 @@
-let start = 20; // number
+let input = document.querySelector('input[type=text]');
+let list = document.querySelector('.task-list')
+let form = document.querySelector('.form');
+let todo = "";
 
-function* primeNumberGenerator(start) {
-	function isPrime(n) {
-		if (n < 2) return false;
+form.addEventListener('submit', (e) => {
+	const li = document.createElement('li');
+	li.textContent = input.value;
+	list.appendChild(li);
 
-		for (let i = 2; i <= Math.sqrt(n); i++) {
-			if (n % i === 0) {
-				return false;
-			}
-		}
+	input.value = "";
+	e.preventDefault();
+});
 
-		return true;
-	}
-
-	for (let i = start; true; i++) {
-		if (isPrime(i)) {
-			yield i;
-		}
-	}
-}
-
-let generator = primeNumberGenerator(start);
-let result = `${generator.next().value} ${generator.next().value} ${generator.next().value}`;
-console.log(result);
+console.log(list.childNodes);

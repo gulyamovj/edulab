@@ -24,6 +24,22 @@
 			gap: 8px;
 			padding: 12px;
 		}
+
+		form {
+			display: flex;
+			flex-direction: column;
+			gap: 8px;
+		}
+
+		input {
+			color: #fff;
+			padding: 8px;
+			background-color: transparent;
+		}
+
+		button {
+			padding: 8px 15px;
+		}
 	</style>
 </head>
 
@@ -31,6 +47,15 @@
 	<div class="headline">
 		<h3>Самый полный курс по JavaScript</h3>
 		<p>Для опытных программистов</p>
+		<form action="#" class="form">
+			<input class="text" type="text" name="name" placeholder="Add your task" id="task-input">
+			<button type="submit">+ Add</button>
+		</form>
+
+
+		<ul class="task-list">
+
+		</ul>
 	</div>
 
 	<script src="app.js"></script>
