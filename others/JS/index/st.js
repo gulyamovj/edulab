@@ -1,20 +1,20 @@
-let data = 'aaabbbbcccddddeeeff';
-let result = "";
-let counter = 1;
+let [A, B] = [[1, 2, 3, 4, 5], [8, 7, 3, 2, 1]];
+let result = [];
+let left = [];
+let right = [];
 
-for (let i = 0; i < data.length; i++) {
-	const current = data[i]
-	const next = data[i + 1];
-
-	if (current == next) {
-		counter += 1;
-	} else {
-		result += counter + current;
-		counter = 1;
+for (let num of A) {
+	if (!B.includes(num)) {
+		left.push(num)
 	}
 }
 
-result = result.length >= data.length ? data : result;
+for (let num of B) {
+	if (!A.includes(num)) {
+		right.push(num)
+	}
+}
+
+result = [...left, ...right]
 
 console.log(result);
-
