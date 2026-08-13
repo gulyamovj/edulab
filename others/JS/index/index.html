@@ -38,29 +38,114 @@
 		}
 
 		button {
-			padding: 8px 15px;
+			padding: 4px 8px;
+		}
+
+		.task-list {
+			display: flex;
+			flex-direction: column;
+			gap: 4px;
+		}
+
+		.todo-item {
+			display: flex;
+			flex-direction: row;
+			width: 100%;
+			justify-content: space-between;
+			align-items: center;
+
+			padding: 8px 12px 8px;
+			border: 2px solid #5a5858;
+			border-radius: 12px;
+		}
+
+		.left {
+			display: flex;
+			flex-direction: row;
+			gap: 12px;
+			justify-content: baseline;
 		}
 	</style>
 </head>
 
 <body>
 	<div class="headline">
-		<h3>Самый полный курс по JavaScript</h3>
-		<p>Для опытных программистов</p>
-
-		<ul class="task-list"></ul>
+		<h3>ToDo</h3>
+		<p>Task list</p>
 
 		<form action="#" class="form">
 			<input class="text" type="text" name="name" placeholder="Add your task" id="task-input">
 			<button type="submit">+ Add</button>
 		</form>
 
-
-
+		<ul class="task-list"></ul>
 	</div>
 
 	<!-- <script src="app.js"></script> -->
-	<script src="st.js"></script>
+	<!-- <script src="st.js"></script> -->
+
+	<script>
+		let input = document.querySelector('input[type=text]');
+		let list = document.querySelector('.task-list')
+		let form = document.querySelector('.form');
+		let todo = "";
+
+		function createItem(value) {
+			const div = document.createElement('div');
+			const leftSide = document.createElement('div');
+			const rightSide = document.createElement('div');
+			const input = document.createElement('input');
+			const button = document.createElement('button');
+			const text = document.createElement('span');
+
+			button.innerText = 'Delete';
+
+			div.classList = 'todo-item';
+			leftSide.classList = 'left';
+			rightSide.classList = 'right';
+
+			input.type = 'checkbox';
+
+			text.innerText = value;
+
+			div.appendChild(leftSide);
+			div.appendChild(rightSide);
+
+			leftSide.appendChild(input);
+			leftSide.appendChild(text);
+			rightSide.appendChild(button);
+
+			button.addEventListener('click', () => {
+				let deleteItem = button.parentElement.parentElement;
+				deleteItem.remove()
+			});
+
+			input.addEventListener('change', () => {
+				let text = input.nextElementSibling;
+
+				if (input.checked) {
+					text.style.textDecoration = 'line-through';
+					text.style.color = "#999"
+				} else {
+					text.style.textDecoration = 'none';
+					text.style.color = "#fff"
+				}
+			})
+
+			return div;
+		}
+
+		form.addEventListener('submit', (e) => {
+			e.preventDefault();
+
+			if (input.value.trim()) {
+				list.appendChild(createItem(input.value));
+				input.value = "";
+			}
+
+		});
+
+	</script>
 </body>
 
 </html>
