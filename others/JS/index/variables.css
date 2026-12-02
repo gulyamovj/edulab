@@ -272,6 +272,7 @@
   --fonts-font-family-descriptors: Gilroy;
   --fonts-font-family-headings: Gilroy;
 }
+
 [data-theme="light"] {
   /* color */
   --accent-active: hsl(210 96% 32%);
@@ -449,6 +450,7 @@
   --warning-on-warning: hsl(0 0 100%);
   --warning-soft: hsl(36 91% 58%);
 }
+
 [data-theme="dark"] {
   /* color */
   --accent-active: hsl(210 79% 95%);
@@ -626,3 +628,22 @@
   --warning-on-warning: hsl(36 100% 9%);
   --warning-soft: hsl(36 91% 66%);
 }
+
+
+color-base-bg: oklch(91.75% 0.001 284.14),
+color-base-text: oklch(12% 0.012 284.14),
+color-brand-primary: oklch(34.18% 0.068 281.33),
+color-brand-secondary: oklch(56.79% 0.180 312.42),
+color-nav: oklch(91% 0.05 283),
+color-surface: oklch(100% 0 0),
+color-accent: oklch(58% 0.23 327.56),
+color-success: oklch(60% 0.17 143.02),
+color-warning: oklch(76% 0.16 75),
+color-danger: oklch(58% 0.23 26),
+color-highlight: oklch(79% 0.16 95),
+color-additional0: oklch(55% 0.007 284.14),
+color-additional1: oklch(55% 0.125 178.68),
+color-additional2: oklch(55% 0.180 243.82),
+color-additional3: oklch(55% 0.165 48),
+color-additional4: oklch(55% 0.160 115),
+color-additional5: oklch(55% 0.140 215),

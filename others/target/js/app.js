@@ -52,7 +52,7 @@ window.addEventListener("click", event => {
 const form = document.getElementById('contactForm');
 const submitBtn = document.getElementById('submitBtn');
 
-form.addEventListener('submit', function(e) {
+form.addEventListener('submit', function (e) {
   e.preventDefault();
 
   const name = form['user_name'].value.trim();
@@ -72,18 +72,20 @@ form.addEventListener('submit', function(e) {
     method: 'POST',
     body: formData
   })
-  .then(response => response.text())
-  .then(result => {
-    alert('✅ Заявка отправлена!');
-    form.reset();
-    modal.style.display = "none";
-  })
-  .catch(error => {
-    alert('❌ Ошибка при отправке');
-    console.error(error);
-  })
-  .finally(() => {
-    submitBtn.disabled = false;
-    submitBtn.textContent = 'Отправить';
-  });
+    .then(response => response.text())
+    .then(result => {
+      alert('✅ Заявка отправлена!');
+      form.reset();
+      modal.style.display = "none";
+    })
+    .catch(error => {
+      alert('❌ Ошибка при отправке');
+      console.error(error);
+    })
+    .finally(() => {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Отправить';
+    });
 });
+
+
