@@ -1,0 +1,99 @@
+/* Блог третьего варианта: страница блога и статьи.
+   Цвета, шрифты, кнопки, шапка, подвал, карточки статей (.post) и синяя полоса (.cta) — в style.css. */
+
+/* ---------------------------------------------------------------- синий верх страницы */
+.page-hero { position: relative; isolation: isolate; padding: calc(var(--header-h) + 64px) 0 72px; color: #fff; }
+.page-hero .hero__bg { height: 100%; }
+.page-hero__inner { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.page-hero h1 { margin-top: 20px; max-width: 16em; font-size: clamp(34px, 4.6vw, 58px); line-height: 1.06; font-weight: 600; letter-spacing: -0.035em; text-wrap: balance; }
+.page-hero__lead { max-width: 620px; margin-top: 18px; font-size: 18px; line-height: 1.55; color: rgba(255, 255, 255, .86); text-wrap: balance; }
+
+/* рубрики */
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 32px; }
+.chip {
+  height: 40px; padding: 0 16px; border: 0; border-radius: 99px; cursor: pointer;
+  background: rgba(255, 255, 255, .14); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3); color: #fff;
+  font: 600 14px/1 var(--font); transition: background-color .25s, color .25s, transform .2s var(--ease);
+}
+.chip:hover { background: rgba(255, 255, 255, .24); }
+.chip:active { transform: scale(.96); }
+.chip[aria-pressed="true"] { background: #fff; color: var(--blue); box-shadow: 0 10px 24px -14px rgba(0, 30, 90, .6); }
+
+/* ---------------------------------------------------------------- список статей */
+.blog-list { padding: 72px 0 112px; }
+.post.is-hidden { display: none; }
+.post.is-entering { animation: card-in .55s var(--ease) both; animation-delay: var(--k, 0s); }
+@keyframes card-in { from { opacity: 0; transform: translateY(18px) scale(.98); } }
+.posts-empty { margin-top: 24px; text-align: center; color: var(--muted); }
+
+/* ---------------------------------------------------------------- статья */
+.read-progress { position: fixed; top: 0; left: 0; right: 0; z-index: 60; height: 3px; pointer-events: none; }
+.read-progress i { display: block; width: 100%; height: 100%; background: linear-gradient(90deg, var(--blue), var(--blue-3), var(--violet)); transform: scaleX(0); transform-origin: left; }
+.post-wrap { max-width: calc(780px + 2 * var(--pad)); }
+.post-wrap--wide { max-width: calc(1040px + 2 * var(--pad)); }
+.page-hero--post { padding-bottom: 170px; }
+.page-hero--post .post-wrap { display: flex; flex-direction: column; align-items: flex-start; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; font-size: 14px; color: rgba(255, 255, 255, .78); }
+.crumbs a { transition: color .2s; }
+.crumbs a:hover { color: #fff; }
+.page-hero--post h1 { max-width: none; margin-top: 18px; font-size: clamp(30px, 4vw, 50px); line-height: 1.1; text-align: left; }
+.post-lead { margin-top: 18px; font-size: 19px; line-height: 1.55; color: rgba(255, 255, 255, .88); }
+.post-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; font-size: 14px; color: rgba(255, 255, 255, .75); }
+.post-cover { position: relative; z-index: 1; margin-top: -120px; }
+.post-cover .post__cover { display: block; aspect-ratio: 16 / 8; border-radius: 26px; box-shadow: inset 0 0 0 6px rgba(255, 255, 255, .6), var(--shadow-lg); }
+.post-cover .post__shot { left: 7%; top: 11%; width: 100%; }
+.post-cover .post__shot--card { left: 50%; width: 40%; }
+.post-cover .post__phone { width: 21%; top: 10%; border-radius: 30px; padding: 6px; }
+.post-cover .post__phone img { border-radius: 24px; }
+
+/* текст статьи */
+.prose { margin-top: 56px; font-size: 18px; line-height: 1.75; color: var(--ink-2); }
+.prose > * + * { margin-top: 1.1em; }
+.prose h2 { margin-top: 2em; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
+.prose strong { color: var(--ink); font-weight: 600; }
+.prose a { color: var(--blue); text-decoration: underline; text-decoration-color: rgba(4, 115, 227, .35); text-underline-offset: 3px; transition: text-decoration-color .2s; }
+.prose a:hover { text-decoration-color: currentColor; }
+.prose ul, .prose ol { display: grid; gap: .55em; }
+.prose ul li { position: relative; padding-left: 28px; }
+.prose ul li::before { content: ""; position: absolute; left: 6px; top: .7em; width: 8px; height: 8px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px var(--blue-soft); }
+.prose ol { counter-reset: n; }
+.prose ol li { position: relative; padding-left: 42px; counter-increment: n; }
+.prose ol li::before { content: counter(n); position: absolute; left: 0; top: .2em; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 9px; background: var(--blue-soft); color: var(--blue); font: 700 14px/1 var(--font); }
+.table-wrap { overflow-x: auto; border-radius: 16px; background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+.prose table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.prose th, .prose td { padding: 12px 16px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.prose th { background: var(--soft); color: var(--ink); font-weight: 600; }
+.prose tr:last-child td { border-bottom: 0; }
+
+/* призыв в конце статьи */
+.post-cta { position: relative; isolation: isolate; overflow: hidden; margin: 64px 0 112px; padding: 40px; border-radius: 28px; background: var(--grad-blue); color: #fff; box-shadow: 0 40px 80px -50px rgba(4, 80, 200, .8); }
+.post-cta__glow { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.post-cta__glow i { position: absolute; border-radius: 50%; filter: blur(50px); }
+.post-cta__glow i:first-child { width: 360px; height: 360px; right: -120px; top: -160px; background: radial-gradient(circle, rgba(150, 130, 255, .65), rgba(150, 130, 255, 0) 68%); animation: drift-b 16s ease-in-out infinite alternate; }
+.post-cta__glow i:last-child { width: 380px; height: 380px; left: -160px; bottom: -200px; background: radial-gradient(circle, rgba(130, 210, 255, .7), rgba(130, 210, 255, 0) 68%); animation: drift-a 18s ease-in-out infinite alternate; }
+.post-cta__title { max-width: 22em; font-size: 26px; font-weight: 600; line-height: 1.25; letter-spacing: -0.02em; }
+.post-cta__sub { margin-top: 10px; color: rgba(255, 255, 255, .85); }
+.post-cta .btn { margin-top: 24px; }
+
+/* ---------------------------------------------------------------- планшет и телефон */
+@media (max-width: 639px) {
+  .page-hero { padding: calc(var(--header-h) + 40px) 0 56px; }
+  .page-hero__lead, .post-lead { font-size: 16px; }
+  .chips { gap: 6px; margin-top: 24px; }
+  .chip { height: 36px; padding: 0 13px; font-size: 13px; }
+  .blog-list { padding: 48px 0 80px; }
+  .page-hero--post { padding-bottom: 110px; }
+  .post-cover { margin-top: -80px; }
+  .post-cover .post__cover { aspect-ratio: 4 / 3; border-radius: 20px; box-shadow: inset 0 0 0 4px rgba(255, 255, 255, .6), var(--shadow-lg); }
+  .post-cover .post__shot { width: 120%; }
+  .post-cover .post__shot--card { width: 64%; }
+  .post-cover .post__phone { width: 38%; border-radius: 24px; padding: 5px; }
+  .post-cover .post__phone img { border-radius: 19px; }
+  .prose { margin-top: 40px; font-size: 17px; }
+  .post-cta { margin: 48px 0 80px; padding: 28px 22px; border-radius: 22px; }
+  .post-cta__title { font-size: 21px; }
+  .post-cta .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .post.is-entering { animation: none; }
+}

@@ -1,19 +1,20 @@
-let data = 'Пример с (123) различными !@# и ? знаками';
-// let data = ' Пример  текста с числом 123 и словом test. Еще  один пример с цифрами: 789xyz '
-let result = "";
+let [A, B] = [[1, 2, 3, 4, 5], [8, 7, 3, 2, 1]];
+let result = [];
+let left = [];
+let right = [];
 
+for (let num of A) {
+	if (!B.includes(num)) {
+		left.push(num)
+	}
+}
 
-let tokens = data.split(/(\s+|[^\w]+)/);
+for (let num of B) {
+	if (!A.includes(num)) {
+		right.push(num)
+	}
+}
 
-result = tokens
-	.filter(token => {
-		if (/^[a-zA-Zа-яА-Я0-9]+$/.test(token)) {
-			return !/\d/.test(token);
-		}
-		return true;
-	})
-	.join('')
-	.replace(/\s+/g, ' ')
-	.trim();
+result = [...left, ...right]
 
-console.log(result)
+console.log(result);
