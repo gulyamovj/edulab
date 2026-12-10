@@ -15,10 +15,19 @@ app.get("/", (req, res) => {
 app.get("/chush", (req, res) => {
     console.log("Get /chush");
     const luckyNumber = Math.round(Math.random() * 20);
-    res.send('Chush found luckyNumber: ' + luckyNumber);
+    res.send('<h1>Chush found luckyNumber: ' + luckyNumber + '</h1>');
 });
 
-// Third endpoint - "Get /*splat" -- star, asterisk, wildcard
+// Third endpoint - "Get - /per"
+app.get("/pet", (req, res) => {
+    const pet = {
+        name: "Tuzik",
+        age: "?"
+    };
+    res.send(pet);
+})
+
+// fallback endpoint - "Get /*splat" -- star, asterisk, wildcard
 app.get("/*splat", (req, res) => {
     res.send('404: Resource not found');
 });
