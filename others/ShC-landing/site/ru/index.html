@@ -8,18 +8,24 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Edulab — корпоративная LMS для обучения сотрудников">
 <meta property="og:description" content="Регистрация по номеру телефона, первый курс в тот же день, 7 дней бесплатно.">
-<meta property="og:image" content="img/learner-home.jpg">
+<meta property="og:image" content="../img/learner-home.jpg">
+<meta property="og:locale" content="ru_RU">
+<!-- языковые версии: узбекская основная (в корне сайта), русская в /ru/, английская в /en/; TODO: когда появится домен, сделать адреса полными -->
+<link rel="alternate" hreflang="uz" href="../index.html" data-lang-link="uz">
+<link rel="alternate" hreflang="ru" href="index.html" data-lang-link="ru">
+<link rel="alternate" hreflang="en" href="../en/index.html" data-lang-link="en">
+<link rel="alternate" hreflang="x-default" href="../index.html" data-lang-link="uz">
 <meta name="theme-color" content="#0473E3">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="css/style.css?v=16">
+<link rel="stylesheet" href="../css/style.css?v=21">
 <script>
   // ?shot — статичный режим для скриншотов: всё сразу в финальном состоянии
   if (!/[?&]shot\b/.test(location.search)) document.documentElement.classList.add('js');
 </script>
-<script type="module" src="js/main.js?v=9"></script>
+<script type="module" src="../js/main.js?v=12"></script>
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержанию</a>
@@ -36,8 +42,10 @@
       <a href="blog.html">Блог</a>
       <a href="#faq">Вопросы</a>
       <a class="header__nav-login" href="#login" data-link="login">Войти</a>
+      <div class="header__nav-lang" role="group" aria-label="Язык сайта"><a href="../index.html" hreflang="uz" lang="uz" data-lang-link="uz">Oʻzbekcha</a><a href="index.html" hreflang="ru" lang="ru" data-lang-link="ru" aria-current="true">Русский</a><a href="../en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></div>
     </nav>
     <div class="header__actions">
+      <div class="langdd header__lang" data-langdd><button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-header"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.7 5.5 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.5-3.7-9s1.3-6.5 3.7-9z"/></svg><span class="sr-only">Язык сайта</span><span data-lang-code>RU</span><svg class="langdd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="langdd__list" id="langdd-header"><li><a href="../index.html" hreflang="uz" lang="uz" data-lang-link="uz">Oʻzbekcha</a></li><li><a href="index.html" hreflang="ru" lang="ru" data-lang-link="ru" aria-current="true">Русский</a></li><li><a href="../en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></li></ul></div>
       <a class="header__login" href="#login" data-link="login">Войти</a>
       <a class="btn btn--dark btn--sm" href="#signup" data-link="signup"><span>Начать<span class="header__cta-more"> бесплатно</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <button class="header__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню"><i></i><i></i></button>
@@ -69,7 +77,7 @@
   <div class="wrap hero__stage" data-enter style="--d:.4s">
     <div class="shot" data-tilt>
       <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>corp.edulab.app</span></div>
-      <img src="img/learner-home.jpg" width="1440" height="950" alt="Главная сотрудника в Edulab: назначенные курсы с прогрессом и кнопкой «Продолжить», лента анонсов компании">
+      <img src="../img/learner-home.jpg" width="1440" height="950" alt="Главная сотрудника в Edulab: назначенные курсы с прогрессом и кнопкой «Продолжить», лента анонсов компании">
     </div>
 
     <!-- уведомления по очереди всплывают поверх экрана -->
@@ -108,7 +116,7 @@
   <div class="marquee" data-reveal style="--d:.16s">
     <p class="sr-only">Университеты, которые пользуются решениями Edulab: TEAM University, UDEA, ISFT, IDU</p>
     <div class="marquee__track" aria-hidden="true">
-      <div class="marquee__group"><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span></div><div class="marquee__group"><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span></div>
+      <div class="marquee__group"><span class="marquee__item"><img src="../img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/idu.png" alt="" loading="lazy"></span></div><div class="marquee__group"><span class="marquee__item"><img src="../img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="../img/logos/idu.png" alt="" loading="lazy"></span></div>
     </div>
   </div>
 </section>
@@ -126,7 +134,7 @@
       <!-- 1. Личная статистика — синяя карточка с живым графиком -->
       <article class="bento__card bento__card--blue bento__card--wide" data-reveal>
         <div class="bento__visual" aria-hidden="true">
-          <div class="chart" data-chart data-values="24,38,46,31,52,18,9" data-days="Пн,Вт,Ср,Чт,Пт,Сб,Вс">
+          <div class="chart" data-chart data-values="24,38,46,31,52,18,9" data-days="Пн,Вт,Ср,Чт,Пт,Сб,Вс" data-unit="мин">
             <div class="chart__head">
               <div><span class="chart__label">Время обучения</span><b class="chart__num" data-chart-total>3 ч 38 мин</b></div>
               <span class="chart__select">Эта неделя<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></span>
@@ -331,7 +339,7 @@
           <li>Сертификат после прохождения курса</li>
           <li>Анонсы компании и чаты</li>
         </ul>
-        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Моё обучение</span></div><img src="img/my-learning.jpg" width="1440" height="992" loading="lazy" alt="Страница «Моё обучение»: серия дней, график времени обучения, статистика и назначенные курсы"></div>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Моё обучение</span></div><img src="../img/my-learning.jpg" width="1440" height="992" loading="lazy" alt="Страница «Моё обучение»: серия дней, график времени обучения, статистика и назначенные курсы"></div>
       </article>
 
       <article class="role role--accent" data-reveal style="--d:.08s">
@@ -346,7 +354,7 @@
           <li>Делает курс обязательным и задаёт срок доступа</li>
           <li>Видит прогресс каждого ученика</li>
         </ul>
-        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки курса</span></div><img src="img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt="Настройки курса: тип записи, обязательное обучение, срок доступа и выбор аудитории"></div>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки курса</span></div><img src="../img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt="Настройки курса: тип записи, обязательное обучение, срок доступа и выбор аудитории"></div>
       </article>
 
       <article class="role" data-reveal style="--d:.16s">
@@ -361,7 +369,7 @@
           <li>Брендинг: цвет, логотип и шрифты компании</li>
           <li>Подписка, оплата и история платежей</li>
         </ul>
-        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки организации</span></div><img src="img/org-settings.jpg" width="1440" height="1343" loading="lazy" alt="Настройки организации: данные компании, фирменный цвет, логотипы и шрифты"></div>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки организации</span></div><img src="../img/org-settings.jpg" width="1440" height="1343" loading="lazy" alt="Настройки организации: данные компании, фирменный цвет, логотипы и шрифты"></div>
       </article>
     </div>
   </div>
@@ -387,9 +395,9 @@
         <p class="app-panel__note">Узбекский, русский и английский. Светлая и тёмная тема.</p>
       </div>
       <div class="phones" aria-hidden="true">
-        <div class="phone phone--l"><img src="img/app-chat.png" width="780" height="1690" loading="lazy" alt=""></div>
-        <div class="phone phone--c"><img src="img/app-home.jpg" width="780" height="3158" loading="lazy" alt=""></div>
-        <div class="phone phone--r"><img src="img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></div>
+        <div class="phone phone--l"><img src="../img/app-chat.png" width="780" height="1690" loading="lazy" alt=""></div>
+        <div class="phone phone--c"><img src="../img/app-home.jpg" width="780" height="3158" loading="lazy" alt=""></div>
+        <div class="phone phone--r"><img src="../img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></div>
       </div>
       <p class="sr-only">Экраны приложения: чат с инструктором, главная с курсами и статистикой, настройки загрузки видео для просмотра без интернета.</p>
     </div>
@@ -517,17 +525,17 @@
     </div>
     <div class="posts">
       <a class="post" href="blog/kak-zapustit-korporativnoe-obuchenie.html" data-reveal>
-        <span class="post__cover post__cover--c"><span class="post__shot post__shot--card"><img src="img/workspace-form.png" width="852" height="1124" loading="lazy" alt=""></span></span>
+        <span class="post__cover post__cover--c"><span class="post__shot post__shot--card"><img src="../img/workspace-form.png" width="852" height="1124" loading="lazy" alt=""></span></span>
         <span class="post__meta"><span class="post__tag">Корпоративное обучение</span><span>5 мин</span></span>
         <span class="post__title">Как запустить корпоративное обучение за один день: план для компании в Ташкенте</span>
       </a>
       <a class="post" href="blog/onboarding-novyh-sotrudnikov.html" data-reveal style="--d:.08s">
-        <span class="post__cover post__cover--b"><span class="post__shot"><img src="img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt=""></span></span>
+        <span class="post__cover post__cover--b"><span class="post__shot"><img src="../img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt=""></span></span>
         <span class="post__meta"><span class="post__tag">Адаптация</span><span>4 мин</span></span>
         <span class="post__title">Онбординг: как перестать учить каждого новичка заново</span>
       </a>
       <a class="post" href="blog/obuchenie-sotrudnikov-bez-interneta.html" data-reveal style="--d:.16s">
-        <span class="post__cover post__cover--c"><span class="post__phone"><img src="img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></span></span>
+        <span class="post__cover post__cover--c"><span class="post__phone"><img src="../img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></span></span>
         <span class="post__meta"><span class="post__tag">Форматы обучения</span><span>3 мин</span></span>
         <span class="post__title">Как обучать сотрудников без компьютера и интернета</span>
       </a>
@@ -611,6 +619,7 @@
   <div class="wrap footer__bottom">
     <span>© 2026 Edulab. Названия и логотипы университетов принадлежат их владельцам.</span>
     <span class="footer__legal"><a href="#privacy">Политика конфиденциальности</a><a href="#terms">Условия использования</a></span>
+    <div class="langdd langdd--up langdd--light footer__lang" data-langdd><button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-footer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.7 5.5 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.5-3.7-9s1.3-6.5 3.7-9z"/></svg><span class="sr-only">Язык сайта</span><span data-lang-code>RU</span><svg class="langdd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="langdd__list" id="langdd-footer"><li><a href="../index.html" hreflang="uz" lang="uz" data-lang-link="uz">Oʻzbekcha</a></li><li><a href="index.html" hreflang="ru" lang="ru" data-lang-link="ru" aria-current="true">Русский</a></li><li><a href="../en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></li></ul></div>
   </div>
 </footer>
 </body>

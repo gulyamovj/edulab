@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edulab — xodimlarni oʻqitish uchun korporativ LMS</title>
+<meta name="description" content="Murakkab joriy etishsiz korporativ taʼlim. Roʻyxatdan oʻting, xodimlarni qoʻshing va birinchi kursni bugunoq ishga tushiring. 7 kun bepul.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Edulab — xodimlarni oʻqitish uchun korporativ LMS">
+<meta property="og:description" content="Telefon raqami orqali roʻyxatdan oʻtish, birinchi kurs shu kunning oʻzida, 7 kun bepul.">
+<meta property="og:image" content="img/learner-home.jpg">
+<meta property="og:locale" content="uz_UZ">
+<!-- языковые версии: узбекская основная (в корне сайта), русская в /ru/, английская в /en/; TODO: когда появится домен, сделать адреса полными -->
+<link rel="alternate" hreflang="uz" href="index.html" data-lang-link="uz">
+<link rel="alternate" hreflang="ru" href="ru/index.html" data-lang-link="ru">
+<link rel="alternate" hreflang="en" href="en/index.html" data-lang-link="en">
+<link rel="alternate" hreflang="x-default" href="index.html" data-lang-link="uz">
+<meta name="theme-color" content="#0473E3">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=21">
+<script>
+  // ?shot — статичный режим для скриншотов: всё сразу в финальном состоянии
+  if (!/[?&]shot\b/.test(location.search)) document.documentElement.classList.add('js');
+</script>
+<script type="module" src="js/main.js?v=12"></script>
+</head>
+<body>
+<a class="skip" href="#main">Asosiy mazmunga oʻtish</a>
+
+<!-- ============================================================ шапка -->
+<header class="header" data-header>
+  <div class="wrap header__bar">
+    <a class="header__logo" href="#top" aria-label="Edulab Corp, sahifa boshiga"><svg aria-hidden="true" focusable="false" viewBox="0 0 98 28" fill="none" xmlns="http://www.w3.org/2000/svg"><g><path d="M12.8333 1.16667C10.2951 1.16667 7.81395 1.91933 5.70352 3.32947C3.59309 4.73962 1.94821 6.74391 0.976885 9.08889C0.00556059 11.4339 -0.248582 14.0142 0.246595 16.5037C0.741772 18.9931 1.96403 21.2798 3.7588 23.0745C5.55357 24.8693 7.84025 26.0916 10.3297 26.5867C12.8191 27.0819 15.3995 26.8278 17.7444 25.8564C20.0894 24.8851 22.0937 23.2402 23.5039 21.1298C24.914 19.0194 25.6667 16.5382 25.6667 14C25.6625 10.5977 24.3091 7.3359 21.9032 4.93009C19.4974 2.52428 16.2357 1.17086 12.8333 1.16667ZM19.2885 17.4222C19.2899 17.6054 19.2407 17.7854 19.1464 17.9424C19.052 18.0994 18.9162 18.2273 18.7538 18.312L13.6461 20.9856C13.5025 21.0594 13.3434 21.0979 13.182 21.0979C13.0205 21.0979 12.8614 21.0594 12.7178 20.9856L7.61445 18.312C7.45154 18.2275 7.31505 18.0998 7.21997 17.9428C7.12489 17.7859 7.07488 17.6057 7.07545 17.4222V14.077L12.4312 16.8875C12.6635 17.0066 12.9209 17.0688 13.182 17.0688C13.4431 17.0688 13.7004 17.0066 13.9327 16.8875L18.9634 14.2481L19.2885 14.077V17.4222ZM20.8499 12.5669L19.2885 13.3883C19.1003 13.4824 13.9841 16.1688 13.6461 16.3442C13.5032 16.4201 13.3438 16.4597 13.182 16.4597C13.0201 16.4597 12.8608 16.4201 12.7178 16.3442C11.2634 15.5828 6.85728 13.2685 5.58678 12.6054V15.8095C5.72813 15.8678 5.85073 15.9638 5.9412 16.0871C6.03166 16.2103 6.08652 16.3561 6.09976 16.5084C6.11301 16.6607 6.08413 16.8137 6.0163 16.9508C5.94846 17.0878 5.84427 17.2035 5.71512 17.2853L6.23273 18.8467C6.28227 18.9972 6.29538 19.1573 6.27097 19.3138C6.24657 19.4704 6.18534 19.6188 6.09233 19.7471C5.99931 19.8753 5.87718 19.9797 5.73597 20.0515C5.59476 20.1233 5.43852 20.1606 5.2801 20.1602C5.12167 20.1599 4.9656 20.1219 4.82472 20.0494C4.68383 19.977 4.56217 19.8721 4.46974 19.7434C4.37731 19.6148 4.31674 19.466 4.29304 19.3094C4.26934 19.1527 4.28317 18.9927 4.33339 18.8424L4.851 17.2853C4.72185 17.2035 4.61766 17.0878 4.54982 16.9508C4.48199 16.8137 4.45311 16.6607 4.46636 16.5084C4.4796 16.3561 4.53446 16.2103 4.62492 16.0871C4.71539 15.9638 4.838 15.8678 4.97934 15.8095V11.6814C4.97794 11.4983 5.02712 11.3183 5.12147 11.1613C5.21582 11.0043 5.35167 10.8764 5.51406 10.7917L12.7178 7.01439C12.8614 6.94061 13.0205 6.90212 13.182 6.90212C13.3434 6.90212 13.5025 6.94061 13.6461 7.01439L20.8499 10.7917C21.0123 10.8762 21.1484 11.0036 21.2434 11.1601C21.3384 11.3166 21.3887 11.4962 21.3887 11.6793C21.3887 11.8624 21.3384 12.042 21.2434 12.1985C21.1484 12.355 21.0123 12.4824 20.8499 12.5669Z" class="logo-mark" fill="#0473E3"/><g><path d="M34.106 4.38912V7.65213H38.2826V9.63792H34.106V12.9709H39.4734V15.0267H31.5V2.33333H39.4734V4.38912H34.106Z" fill="currentColor"/><path d="M52.6367 8.67564C52.6367 9.60293 52.4814 10.4573 52.1708 11.2388C51.8659 12.0145 51.4315 12.6822 50.8677 13.2421C50.3097 13.802 49.6366 14.2394 48.8485 14.5543C48.0604 14.8692 47.1859 15.0267 46.2252 15.0267H41.4101V2.33333H46.2252C47.1859 2.33333 48.0604 2.4908 48.8485 2.80573C49.6366 3.12065 50.3097 3.56097 50.8677 4.12668C51.4315 4.68655 51.8659 5.35431 52.1708 6.12997C52.4814 6.90563 52.6367 7.75419 52.6367 8.67564ZM49.9789 8.67564C49.9789 8.01079 49.8926 7.41301 49.7201 6.8823C49.5475 6.35159 49.3001 5.90252 48.9779 5.53511C48.6558 5.16769 48.2617 4.88484 47.7957 4.68655C47.3355 4.48826 46.812 4.38912 46.2252 4.38912H44.0161V12.9709H46.2252C46.812 12.9709 47.3355 12.8747 47.7957 12.6822C48.2617 12.4839 48.6558 12.2011 48.9779 11.8337C49.3001 11.4604 49.5475 11.0084 49.7201 10.4777C49.8926 9.94702 49.9789 9.34632 49.9789 8.67564Z" fill="currentColor"/><path d="M59.6651 12.9272C60.0851 12.9272 60.4619 12.8572 60.7955 12.7172C61.1292 12.5714 61.4111 12.3673 61.6412 12.1049C61.8713 11.8424 62.0468 11.5246 62.1676 11.1513C62.2884 10.7781 62.3488 10.3582 62.3488 9.89162V2.33333H64.9375V9.89162C64.9375 10.6614 64.8139 11.37 64.5665 12.0174C64.3249 12.6589 63.9768 13.2129 63.5224 13.6795C63.0679 14.1461 62.5156 14.5106 61.8655 14.773C61.2155 15.0354 60.482 15.1667 59.6651 15.1667C58.8482 15.1667 58.1118 15.0354 57.456 14.773C56.8059 14.5106 56.2537 14.1461 55.7992 13.6795C55.3447 13.2129 54.9938 12.6589 54.7464 12.0174C54.5048 11.37 54.384 10.6614 54.384 9.89162V2.33333H56.9728V9.89162C56.9728 10.3582 57.0332 10.7781 57.154 11.1513C57.2748 11.5246 57.4503 11.8424 57.6804 12.1049C57.9105 12.3673 58.1924 12.5714 58.526 12.7172C58.8597 12.8572 59.2394 12.9272 59.6651 12.9272Z" fill="currentColor"/><path d="M74.8287 12.8922V15.0267H67.3989V2.33333H69.9877V12.8922H74.8287Z" fill="currentColor"/><path d="M83.0257 10.2065L81.671 6.32243C81.5904 6.11831 81.5041 5.87919 81.4121 5.60509C81.3258 5.33099 81.2424 5.03355 81.1618 4.71279C81.0813 5.03939 80.995 5.34265 80.903 5.62259C80.8167 5.89669 80.7332 6.1358 80.6527 6.33992L79.3065 10.2065H83.0257ZM87.3749 15.0267H85.3643C85.1399 15.0267 84.9558 14.9742 84.812 14.8692C84.6739 14.7584 84.5704 14.6185 84.5013 14.4493L83.6557 12.0261H78.668L77.8223 14.4493C77.7648 14.5951 77.6641 14.7293 77.5203 14.8517C77.3765 14.9684 77.1953 15.0267 76.9767 15.0267H74.9488L79.8416 2.33333H82.4907L87.3749 15.0267Z" fill="currentColor"/><path d="M93.3402 13.0147C93.7544 13.0147 94.0938 12.9651 94.3585 12.8659C94.6288 12.761 94.8446 12.6239 95.0057 12.4548C95.1667 12.2857 95.2789 12.0932 95.3422 11.8774C95.4055 11.6558 95.4371 11.4284 95.4371 11.1951C95.4371 10.9385 95.3997 10.7081 95.3249 10.504C95.2502 10.2999 95.1293 10.1278 94.9625 9.98784C94.7957 9.84204 94.5771 9.73124 94.3067 9.65542C94.0421 9.5796 93.7141 9.5417 93.323 9.5417H91.1225V13.0147H93.3402ZM91.1225 4.32788V7.7571H92.8225C93.1849 7.7571 93.5071 7.72794 93.7889 7.66962C94.0708 7.60547 94.3067 7.50632 94.4965 7.37219C94.6864 7.23805 94.8302 7.06309 94.928 6.84731C95.0315 6.62569 95.0833 6.36034 95.0833 6.05124C95.0833 5.73631 95.0402 5.46804 94.9539 5.24642C94.8733 5.02481 94.7468 4.84693 94.5742 4.71279C94.4016 4.57866 94.183 4.48243 93.9184 4.42411C93.6537 4.35996 93.3402 4.32788 92.9778 4.32788H91.1225ZM92.9778 2.33333C93.8177 2.33333 94.5339 2.41498 95.1265 2.57828C95.7248 2.73574 96.2109 2.96319 96.5848 3.26062C96.9645 3.55222 97.2406 3.90798 97.4132 4.32788C97.5858 4.74779 97.6721 5.21726 97.6721 5.73631C97.6721 6.02791 97.6289 6.30785 97.5426 6.57612C97.4621 6.84439 97.3327 7.09808 97.1543 7.3372C96.9818 7.57048 96.7574 7.78335 96.4813 7.9758C96.2051 8.16826 95.8772 8.33155 95.4975 8.46569C96.3489 8.66981 96.9789 9.00223 97.3873 9.46296C97.7958 9.92369 98 10.5215 98 11.2563C98 11.7929 97.8964 12.2915 97.6893 12.7522C97.488 13.2129 97.1917 13.6124 96.8005 13.9507C96.4093 14.289 95.9261 14.5543 95.3508 14.7468C94.7813 14.9334 94.1255 15.0267 93.3834 15.0267H88.5337V2.33333H92.9778Z" fill="currentColor"/></g><g><path d="M33.8034 24.6167C33.9379 24.6167 34.054 24.6063 34.1519 24.5854C34.2521 24.5619 34.3377 24.5332 34.4086 24.4992C34.4795 24.4653 34.5394 24.4287 34.5883 24.3895C34.6372 24.3477 34.6812 24.3099 34.7204 24.2759C34.7595 24.242 34.7962 24.2145 34.8304 24.1936C34.8646 24.1701 34.9013 24.1584 34.9404 24.1584C34.9796 24.1584 35.0114 24.1662 35.0358 24.1819C35.0627 24.1949 35.0823 24.2106 35.0945 24.2289L35.5126 24.7656C35.2803 25.0607 35.004 25.2853 34.6837 25.4394C34.3658 25.5909 34.0039 25.6667 33.598 25.6667C33.2606 25.6667 32.961 25.604 32.6994 25.4786C32.4402 25.3506 32.2213 25.1757 32.0428 24.9537C31.8643 24.7317 31.7286 24.4692 31.6357 24.1662C31.5452 23.8606 31.5 23.5316 31.5 23.179C31.5 22.8525 31.5342 22.543 31.6027 22.2505C31.6712 21.958 31.7678 21.6877 31.8925 21.4396C32.0172 21.1914 32.1663 20.9681 32.3399 20.7696C32.516 20.5711 32.7104 20.4027 32.9231 20.2643C33.1359 20.1258 33.3645 20.0201 33.609 19.9469C33.8535 19.8712 34.1091 19.8333 34.3756 19.8333C34.5761 19.8333 34.7583 19.8542 34.9221 19.896C35.0884 19.9352 35.2375 19.9913 35.3696 20.0645C35.5041 20.135 35.6239 20.2199 35.729 20.3191C35.8342 20.4184 35.9259 20.5281 36.0041 20.6482L35.586 21.1653C35.5566 21.2019 35.5224 21.2345 35.4833 21.2633C35.4442 21.292 35.3928 21.3064 35.3292 21.3064C35.2877 21.3064 35.2498 21.2959 35.2155 21.275C35.1813 21.2541 35.1458 21.2293 35.1092 21.2006C35.0749 21.1692 35.0358 21.1353 34.9918 21.0987C34.9478 21.0622 34.8952 21.0295 34.8341 21.0008C34.7729 20.9694 34.6996 20.9433 34.614 20.9224C34.5309 20.9015 34.4318 20.8911 34.3169 20.8911C34.0919 20.8911 33.8817 20.942 33.686 21.0439C33.4929 21.1457 33.3241 21.292 33.1799 21.4826C33.0381 21.6707 32.9268 21.9005 32.8461 22.1721C32.7654 22.4412 32.7251 22.7428 32.7251 23.0771C32.7251 23.32 32.752 23.5368 32.8058 23.7274C32.862 23.9181 32.9378 24.08 33.0332 24.2132C33.1285 24.3438 33.2422 24.4444 33.3743 24.5149C33.5063 24.5828 33.6494 24.6167 33.8034 24.6167Z" fill="currentColor"/><path d="M41.0996 22.3837C41.0996 22.6919 41.0653 22.987 40.9969 23.2691C40.9308 23.5512 40.8355 23.8136 40.7108 24.0565C40.5885 24.2994 40.4394 24.5201 40.2633 24.7186C40.0897 24.9171 39.8941 25.0869 39.6764 25.2279C39.4588 25.3663 39.2229 25.4747 38.9685 25.5531C38.7142 25.6288 38.4465 25.6667 38.1653 25.6667C37.8132 25.6667 37.4965 25.6014 37.2153 25.4708C36.9366 25.3376 36.6994 25.1574 36.5038 24.9302C36.3081 24.7003 36.1578 24.4313 36.0526 24.1231C35.9499 23.8123 35.8986 23.478 35.8986 23.1202C35.8986 22.812 35.9316 22.5169 35.9976 22.2348C36.0661 21.9502 36.1614 21.6864 36.2837 21.4435C36.4084 21.2006 36.5588 20.9799 36.7348 20.7814C36.9109 20.5829 37.1077 20.4144 37.3253 20.276C37.543 20.135 37.7789 20.0266 38.0332 19.9509C38.2875 19.8725 38.5565 19.8333 38.8402 19.8333C39.1898 19.8333 39.5041 19.8999 39.7828 20.0331C40.064 20.1637 40.3012 20.3439 40.4944 20.5738C40.69 20.8036 40.8392 21.0739 40.9418 21.3847C41.047 21.6955 41.0996 22.0285 41.0996 22.3837ZM39.8745 22.415C39.8745 22.18 39.8476 21.9671 39.7938 21.7765C39.7425 21.5832 39.6654 21.4187 39.5627 21.2829C39.4625 21.1444 39.339 21.0387 39.1923 20.9655C39.0456 20.8898 38.8793 20.8519 38.6935 20.8519C38.4489 20.8519 38.2301 20.9068 38.0369 21.0165C37.8437 21.1235 37.6787 21.275 37.5418 21.4709C37.4073 21.6668 37.3033 21.9031 37.23 22.18C37.1591 22.4542 37.1236 22.7585 37.1236 23.0928C37.1236 23.3278 37.1493 23.5407 37.2006 23.7314C37.252 23.922 37.3266 24.0853 37.4244 24.2211C37.5246 24.3569 37.6481 24.4626 37.7948 24.5384C37.9415 24.6115 38.109 24.6481 38.2973 24.6481C38.5419 24.6481 38.7607 24.5945 38.9539 24.4875C39.1495 24.3804 39.3145 24.2289 39.449 24.033C39.586 23.8371 39.6911 23.6021 39.7645 23.3278C39.8378 23.0536 39.8745 22.7493 39.8745 22.415Z" fill="currentColor"/><path d="M43.4159 22.5913C43.5871 22.5913 43.7326 22.5639 43.8524 22.5091C43.9722 22.4516 44.0688 22.3759 44.1422 22.2818C44.218 22.1878 44.2718 22.0781 44.3035 21.9528C44.3378 21.8274 44.3549 21.6955 44.3549 21.5571C44.3549 21.45 44.3402 21.3534 44.3109 21.2672C44.2815 21.1784 44.2351 21.1039 44.1715 21.0439C44.1104 20.9812 44.0321 20.9329 43.9368 20.8989C43.8438 20.865 43.7338 20.848 43.6067 20.848H43.1812L42.9795 22.5913H43.4159ZM43.7167 19.896C44.0444 19.896 44.3231 19.9339 44.553 20.0096C44.7853 20.0828 44.9748 20.1846 45.1215 20.3152C45.2682 20.4458 45.3746 20.6012 45.4406 20.7814C45.5091 20.959 45.5433 21.1523 45.5433 21.3612C45.5433 21.5701 45.5164 21.7699 45.4626 21.9606C45.4112 22.1486 45.3354 22.3223 45.2352 22.4816C45.1349 22.6383 45.0127 22.7781 44.8684 22.9008C44.7241 23.021 44.5591 23.1202 44.3732 23.1986C44.4466 23.243 44.5138 23.2978 44.575 23.3631C44.6361 23.4258 44.6875 23.5028 44.729 23.5942L45.5066 25.604H44.4283C44.328 25.604 44.2436 25.5831 44.1752 25.5413C44.1092 25.4969 44.0615 25.4368 44.0321 25.3611L43.4526 23.6726C43.4233 23.6021 43.3866 23.5512 43.3426 23.5198C43.2986 23.4885 43.2325 23.4728 43.1445 23.4728H42.8768L42.631 25.604H41.4426L42.0955 19.896H43.7167Z" fill="currentColor"/><path d="M48.0466 22.7206C48.2178 22.7206 48.3609 22.6945 48.4758 22.6423C48.5932 22.5874 48.6873 22.5117 48.7582 22.415C48.8316 22.3158 48.8841 22.1983 48.9159 22.0625C48.9477 21.9266 48.9636 21.7778 48.9636 21.6158C48.9636 21.5035 48.9489 21.4004 48.9196 21.3064C48.8927 21.2123 48.8499 21.1314 48.7912 21.0635C48.7325 20.9956 48.658 20.9433 48.5675 20.9068C48.4795 20.8676 48.3743 20.848 48.252 20.848H47.6872L47.4708 22.7206H48.0466ZM48.3694 19.896C48.6873 19.896 48.9587 19.9378 49.1837 20.0214C49.4111 20.1023 49.5969 20.216 49.7412 20.3622C49.8879 20.5059 49.9955 20.6769 50.064 20.8754C50.1324 21.0713 50.1667 21.2829 50.1667 21.5101C50.1667 21.8209 50.1214 22.1095 50.031 22.3759C49.9429 22.6397 49.8072 22.8682 49.6238 23.0614C49.4404 23.2547 49.2081 23.4062 48.9269 23.5159C48.6457 23.6256 48.3132 23.6804 47.9293 23.6804H47.3608L47.137 25.604H45.9486L46.6015 19.896H48.3694Z" fill="currentColor"/></g></g></svg></a>
+    <nav class="header__nav" id="site-nav" aria-label="Asosiy menyu">
+      <a href="#features">Imkoniyatlar</a>
+      <a href="#start">Ishga tushirish</a>
+      <a href="#roles">Rollar</a>
+      <a href="#pricing">Tariflar</a>
+      <a href="blog.html">Blog</a>
+      <a href="#faq">Savollar</a>
+      <a class="header__nav-login" href="#login" data-link="login">Kirish</a>
+      <div class="header__nav-lang" role="group" aria-label="Sayt tili"><a href="index.html" hreflang="uz" lang="uz" data-lang-link="uz" aria-current="true">Oʻzbekcha</a><a href="ru/index.html" hreflang="ru" lang="ru" data-lang-link="ru">Русский</a><a href="en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></div>
+    </nav>
+    <div class="header__actions">
+      <div class="langdd header__lang" data-langdd><button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-header"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.7 5.5 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.5-3.7-9s1.3-6.5 3.7-9z"/></svg><span class="sr-only">Sayt tili</span><span data-lang-code>UZ</span><svg class="langdd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="langdd__list" id="langdd-header"><li><a href="index.html" hreflang="uz" lang="uz" data-lang-link="uz" aria-current="true">Oʻzbekcha</a></li><li><a href="ru/index.html" hreflang="ru" lang="ru" data-lang-link="ru">Русский</a></li><li><a href="en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></li></ul></div>
+      <a class="header__login" href="#login" data-link="login">Kirish</a>
+      <a class="btn btn--dark btn--sm" href="#signup" data-link="signup"><span>Bepul<span class="header__cta-more"> boshlash</span></span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="header__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menyu"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================ первый экран -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="hero__bg" aria-hidden="true"><i></i><i></i><i></i><span class="hero__grid"></span></div>
+  <div class="wrap hero__inner">
+    <span class="pill pill--glass" data-enter><i></i>Korporativ LMS platforma</span>
+    <h1 id="hero-h" data-enter style="--d:.08s">Korporativ taʼlim<br> murakkab joriy etishsiz</h1>
+    <p class="hero__lead" data-enter style="--d:.16s">Roʻyxatdan oʻting, xodimlarni qoʻshing va birinchi kursni bugunoq ishga tushiring. Oʻz serverlaringiz, IT boʻlimi va demo uchun arizalarsiz.</p>
+    <form class="hero-form" action="#signup" data-signup-form data-enter style="--d:.24s">
+      <label class="sr-only" for="hero-phone">Telefon raqami</label>
+      <span class="hero-form__field"><span class="hero-form__code" aria-hidden="true">+998</span><input id="hero-phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="__ ___ __ __"></span>
+      <button class="btn btn--blue" type="submit"><span>Bepul boshlash</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+    <ul class="hero__checks" data-enter style="--d:.32s">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>7 kun bepul</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Telefon raqami orqali roʻyxatdan oʻtish</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Roʻyxatdan oʻtgach darhol kirish</li>
+    </ul>
+  </div>
+
+  <div class="wrap hero__stage" data-enter style="--d:.4s">
+    <div class="shot" data-tilt>
+      <div class="shot__bar" aria-hidden="true"><i></i><i></i><i></i><span>corp.edulab.app</span></div>
+      <img src="img/learner-home.jpg" width="1440" height="950" alt="Edulabda xodimning bosh sahifasi: progressli tayinlangan kurslar, «Davom etish» tugmasi va kompaniya eʼlonlari lentasi">
+    </div>
+
+    <!-- уведомления по очереди всплывают поверх экрана -->
+    <div class="float float--notes" aria-hidden="true">
+      <ul class="notes" data-notes>
+        <li class="note"><span class="note__ico note__ico--blue"><svg viewBox="0 0 24 24"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2V11"/></svg></span><span class="note__text"><b>Kurs savdo boʻlimiga tayinlandi</b><span>12 nafar xodim «Eʼtirozlar bilan ishlash» kursini oldi</span></span><time>hozir</time></li>
+        <li class="note"><span class="note__ico note__ico--av">DK</span><span class="note__text"><b>Dilnoza Karimova kursni tamomladi</b><span>«Yangi xodimlar adaptatsiyasi», test: 20 dan 18</span></span><time>4 daq</time></li>
+        <li class="note"><span class="note__ico note__ico--green"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span class="note__text"><b>Sertifikat berildi</b><span>Sardor Rahimov, «Kiberxavfsizlik»</span></span><time>12 daq</time></li>
+      </ul>
+      <template data-notes-more>
+        <li class="note"><span class="note__ico note__ico--av note__ico--violet">AA</span><span class="note__text"><b>Savdo boʻlimida yangi xodim</b><span>Aziz Azizov majburiy kursni darhol oldi</span></span><time>hozir</time></li>
+        <li class="note"><span class="note__ico note__ico--blue"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg></span><span class="note__text"><b>Kompaniyaning yangi eʼloni</b><span>«Savdo reglamenti yangilandi», 45 ta belgi</span></span><time>hozir</time></li>
+        <li class="note"><span class="note__ico note__ico--av">MY</span><span class="note__text"><b>Malika Yusupova testdan oʻtdi</b><span>«Xizmat koʻrsatish standartlari», 20 dan 19</span></span><time>hozir</time></li>
+      </template>
+    </div>
+
+    <div class="float float--stat" aria-hidden="true">
+      <span class="stat-card__label">Savdo boʻlimi kursni oʻtdi</span>
+      <b class="stat-card__num"><span data-count="38">38</span><small> / 48</small></b>
+      <span class="stat-card__bar"><i data-bar style="--w:79%"></i></span>
+      <span class="stat-card__meta">Yangi xodimlar adaptatsiyasi</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ команда и вузы -->
+<section class="trust" aria-labelledby="trust-h">
+  <div class="wrap">
+    <p class="trust__title" id="trust-h" data-reveal>Yetti yildan beri universitetlar uchun, endi esa kompaniyalar uchun ham taʼlim tizimlarini yaratamiz</p>
+    <ul class="trust__stats" data-reveal style="--d:.08s">
+      <li><b><span data-count="7">7</span> yillik</b> tajriba</li>
+      <li><b><span data-count="20">20</span></b> mutaxassis</li>
+      <li><b><span data-count="10">10</span>+</b> loyiha</li>
+    </ul>
+  </div>
+  <div class="marquee" data-reveal style="--d:.16s">
+    <p class="sr-only">Edulab yechimlaridan foydalanadigan universitetlar: TEAM University, UDEA, ISFT, IDU</p>
+    <div class="marquee__track" aria-hidden="true">
+      <div class="marquee__group"><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span></div><div class="marquee__group"><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/team.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/udea.svg" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/isft.png" alt="" loading="lazy"></span><span class="marquee__item"><img src="img/logos/idu.png" alt="" loading="lazy"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ возможности -->
+<section class="section" id="features" aria-labelledby="features-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Imkoniyatlar</span>
+      <h2 id="features-h">Xodimlarni oʻqitish<br> uchun hamma narsa</h2>
+      <p>Kurslar, tayinlashlar, statistika va instruktor bilan muloqot birinchi sozlashdan keyin oʻzi ishlaydi.</p>
+    </div>
+
+    <div class="bento">
+      <!-- 1. Личная статистика — синяя карточка с живым графиком -->
+      <article class="bento__card bento__card--blue bento__card--wide" data-reveal>
+        <div class="bento__visual" aria-hidden="true">
+          <div class="chart" data-chart data-values="24,38,46,31,52,18,9" data-days="Du,Se,Ch,Pa,Ju,Sh,Ya" data-unit="daq">
+            <div class="chart__head">
+              <div><span class="chart__label">Oʻqish vaqti</span><b class="chart__num" data-chart-total>3 soat 38 daq</b></div>
+              <span class="chart__select">Shu hafta<svg viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></svg></span>
+            </div>
+            <div class="chart__plot">
+              <svg class="chart__svg" viewBox="0 0 320 120" data-chart-svg></svg>
+              <span class="chart__tip" data-chart-tip>Ju · 52 daq</span>
+            </div>
+            <div class="chart__x" data-chart-x></div>
+            <div class="chart__foot">
+              <span><b data-count="34">34</b> ta dars oʻtildi</span>
+              <span><b data-count="80">80</b> oʻrtacha ball</span>
+              <span><b data-count="14">14</b> kun ketma-ket</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento__text">
+          <h3>Shaxsiy statistika</h3>
+          <p>Har bir xodimning oʻqish vaqti, oʻtilgan darslari, test ballari va kunlar seriyasi.</p>
+        </div>
+      </article>
+
+      <!-- 2. Курсы новичкам автоматически -->
+      <article class="bento__card" data-reveal style="--d:.08s">
+        <div class="bento__visual" aria-hidden="true">
+          <div class="auto" data-auto>
+            <div class="auto__course">
+              <span class="auto__badge">Majburiy kurs</span>
+              <b>Yangi xodimlar adaptatsiyasi</b>
+              <span class="auto__meta">Savdo boʻlimi · avtomatik tayinlanadi</span>
+            </div>
+            <div class="auto__ring">
+              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/><circle class="auto__ring-fg" cx="32" cy="32" r="26" pathLength="100" data-ring style="--p:79"/></svg>
+              <span><b data-count="79">79</b>%</span>
+            </div>
+            <ul class="auto__feed" data-feed>
+              <li><span class="av av--violet">AA</span><span><b>Aziz Azizov</b> boʻlimga qoʻshildi</span><em>kurs tayinlandi</em></li>
+              <li><span class="av av--green">BA</span><span><b>Bobur Alimov</b> boʻlimga qoʻshildi</span><em>kurs tayinlandi</em></li>
+            </ul>
+            <template data-feed-more>
+              <li><span class="av av--orange">ON</span><span><b>Otabek Nurmatov</b> boʻlimga qoʻshildi</span><em>kurs tayinlandi</em></li>
+              <li><span class="av av--blue">SK</span><span><b>Shahzod Karimov</b> boʻlimga qoʻshildi</span><em>kurs tayinlandi</em></li>
+              <li><span class="av av--pink">NA</span><span><b>Nilufar Ahmedova</b> boʻlimga qoʻshildi</span><em>kurs tayinlandi</em></li>
+            </template>
+          </div>
+        </div>
+        <div class="bento__text">
+          <h3>Yangi xodimlarga kurslar avtomatik</h3>
+          <p>Kursni boʻlimga tayinlang — har bir yangi xodim uni oʻzi oladi.</p>
+        </div>
+      </article>
+
+      <!-- 3. Всё в одном месте — схема с импульсами -->
+      <article class="bento__card" data-reveal>
+        <div class="bento__visual" aria-hidden="true">
+          <div class="hub" data-hub>
+            <svg class="hub__svg" viewBox="0 0 400 240">
+              <path id="hub-l1" class="hub__line" d="M200 120 L80 40.8"/>
+              <path id="hub-l2" class="hub__line" d="M200 120 L320 40.8"/>
+              <path id="hub-l3" class="hub__line" d="M200 120 L44 124.8"/>
+              <path id="hub-l4" class="hub__line" d="M200 120 L356 124.8"/>
+              <path id="hub-l5" class="hub__line" d="M200 120 L96 206.4"/>
+              <path id="hub-l6" class="hub__line" d="M200 120 L304 206.4"/>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l1"/></animateMotion></circle>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="0.42s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l2"/></animateMotion></circle>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="0.84s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l3"/></animateMotion></circle>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="1.26s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l4"/></animateMotion></circle>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="1.68s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l5"/></animateMotion></circle>
+              <circle class="hub__pulse" r="3.2"><animateMotion dur="2.6s" begin="2.10s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#hub-l6"/></animateMotion></circle>
+            </svg>
+            <span class="hub__center"><svg viewBox="0 0 25.7 28" aria-hidden="true"><path d="M12.8333 1.16667C10.2951 1.16667 7.81395 1.91933 5.70352 3.32947C3.59309 4.73962 1.94821 6.74391 0.976885 9.08889C0.00556059 11.4339 -0.248582 14.0142 0.246595 16.5037C0.741772 18.9931 1.96403 21.2798 3.7588 23.0745C5.55357 24.8693 7.84025 26.0916 10.3297 26.5867C12.8191 27.0819 15.3995 26.8278 17.7444 25.8564C20.0894 24.8851 22.0937 23.2402 23.5039 21.1298C24.914 19.0194 25.6667 16.5382 25.6667 14C25.6625 10.5977 24.3091 7.3359 21.9032 4.93009C19.4974 2.52428 16.2357 1.17086 12.8333 1.16667ZM19.2885 17.4222C19.2899 17.6054 19.2407 17.7854 19.1464 17.9424C19.052 18.0994 18.9162 18.2273 18.7538 18.312L13.6461 20.9856C13.5025 21.0594 13.3434 21.0979 13.182 21.0979C13.0205 21.0979 12.8614 21.0594 12.7178 20.9856L7.61445 18.312C7.45154 18.2275 7.31505 18.0998 7.21997 17.9428C7.12489 17.7859 7.07488 17.6057 7.07545 17.4222V14.077L12.4312 16.8875C12.6635 17.0066 12.9209 17.0688 13.182 17.0688C13.4431 17.0688 13.7004 17.0066 13.9327 16.8875L18.9634 14.2481L19.2885 14.077V17.4222ZM20.8499 12.5669L19.2885 13.3883C19.1003 13.4824 13.9841 16.1688 13.6461 16.3442C13.5032 16.4201 13.3438 16.4597 13.182 16.4597C13.0201 16.4597 12.8608 16.4201 12.7178 16.3442C11.2634 15.5828 6.85728 13.2685 5.58678 12.6054V15.8095C5.72813 15.8678 5.85073 15.9638 5.9412 16.0871C6.03166 16.2103 6.08652 16.3561 6.09976 16.5084C6.11301 16.6607 6.08413 16.8137 6.0163 16.9508C5.94846 17.0878 5.84427 17.2035 5.71512 17.2853L6.23273 18.8467C6.28227 18.9972 6.29538 19.1573 6.27097 19.3138C6.24657 19.4704 6.18534 19.6188 6.09233 19.7471C5.99931 19.8753 5.87718 19.9797 5.73597 20.0515C5.59476 20.1233 5.43852 20.1606 5.2801 20.1602C5.12167 20.1599 4.9656 20.1219 4.82472 20.0494C4.68383 19.977 4.56217 19.8721 4.46974 19.7434C4.37731 19.6148 4.31674 19.466 4.29304 19.3094C4.26934 19.1527 4.28317 18.9927 4.33339 18.8424L4.851 17.2853C4.72185 17.2035 4.61766 17.0878 4.54982 16.9508C4.48199 16.8137 4.45311 16.6607 4.46636 16.5084C4.4796 16.3561 4.53446 16.2103 4.62492 16.0871C4.71539 15.9638 4.838 15.8678 4.97934 15.8095V11.6814C4.97794 11.4983 5.02712 11.3183 5.12147 11.1613C5.21582 11.0043 5.35167 10.8764 5.51406 10.7917L12.7178 7.01439C12.8614 6.94061 13.0205 6.90212 13.182 6.90212C13.3434 6.90212 13.5025 6.94061 13.6461 7.01439L20.8499 10.7917C21.0123 10.8762 21.1484 11.0036 21.2434 11.1601C21.3384 11.3166 21.3887 11.4962 21.3887 11.6793C21.3887 11.8624 21.3384 12.042 21.2434 12.1985C21.1484 12.355 21.0123 12.4824 20.8499 12.5669Z" fill="currentColor"/></svg></span>
+            <span class="hub__node" style="--x:20%;--y:17%">Kurslar</span>
+            <span class="hub__node" style="--x:80%;--y:17%">Testlar</span>
+            <span class="hub__node" style="--x:11%;--y:52%">Chatlar</span>
+            <span class="hub__node" style="--x:89%;--y:52%">Eʼlonlar</span>
+            <span class="hub__node" style="--x:24%;--y:86%">Sertifikatlar</span>
+            <span class="hub__node" style="--x:76%;--y:86%">Oflayn video</span>
+          </div>
+        </div>
+        <div class="bento__text">
+          <h3>Oʻqish va muloqot bir joyda</h3>
+          <p>Kurslar, testlar, chatlar va kompaniya eʼlonlari. LMS, messenjer va xabarnomalar oʻrtasida almashinishsiz.</p>
+        </div>
+      </article>
+
+      <!-- 4. Гибкое назначение — форма заполняется сама -->
+      <article class="bento__card" data-reveal style="--d:.08s">
+        <div class="bento__visual" aria-hidden="true">
+          <div class="assign" data-assign>
+            <div class="assign__title">Kursni tayinlash</div>
+            <div class="assign__row"><span>Kurs</span><b class="field">Eʼtirozlar bilan ishlash</b></div>
+            <div class="assign__row"><span>Kimga</span>
+              <span class="seg" data-seg><i class="seg__thumb"></i><em>Butun kompaniya</em><em>Boʻlim</em><em>Odamlar</em></span>
+            </div>
+            <div class="assign__row"><span>Boʻlim</span><b class="field field--type" data-type="Savdo · 12 xodim">Savdo · 12 xodim</b></div>
+            <div class="assign__row"><span>Majburiy</span><span class="switch" data-switch><i></i></span></div>
+            <div class="assign__row"><span>Kirish muddati</span><b class="field">30 kun</b></div>
+            <div class="assign__foot"><span class="assign__ghost">Bekor qilish</span><span class="assign__btn" data-assign-btn>Tayinlash</span></div>
+            <div class="assign__toast" data-toast><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kurs 12 xodimga tayinlandi</div>
+          </div>
+        </div>
+        <div class="bento__text">
+          <h3>Moslashuvchan tayinlash</h3>
+          <p>Butun kompaniya, boʻlim yoki aniq odamlarga. «Majburiy kurs» belgisi va kirish muddati — Medium va undan yuqori tariflarda.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ запуск -->
+<section class="section section--soft" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Ishga tushirish</span>
+      <h2 id="start-h">4 qadamda ishga tushirish</h2>
+      <p>Hammasini oʻzingiz, maxsus bilimlarsiz sozlashingiz mumkin. Savollar tugʻilsa, biz aloqadamiz va telefon orqali yordam beramiz.</p>
+    </div>
+
+    <div class="steps" data-steps>
+      <div class="steps__track" aria-hidden="true"><i data-steps-fill></i></div>
+      <ol class="steps__list">
+        <li class="step" data-reveal>
+          <span class="step__num">01</span>
+          <div class="step__ui" aria-hidden="true">
+            <div class="mini" data-mini="sms">
+              <span class="mini__label">Telefon raqami</span>
+              <span class="mini__input">+998 90 ••• •• ••</span>
+              <span class="mini__label">SMS kod</span>
+              <span class="otp"><i data-d="4">4</i><i data-d="8">8</i><i data-d="1">1</i><i data-d="5">5</i></span>
+              <span class="mini__ok"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Kod tasdiqlandi</span>
+            </div>
+          </div>
+          <h3>Roʻyxatdan oʻtish</h3>
+          <p>Telefon raqamingiz va SMS kodni kiritasiz. Parol va elektron pochtaga xatlarsiz.</p>
+        </li>
+        <li class="step" data-reveal style="--d:.08s">
+          <span class="step__num">02</span>
+          <div class="step__ui" aria-hidden="true">
+            <div class="mini" data-mini="form">
+              <span class="mini__row"><em>Kompaniya</em><b data-type="Kompaniyangiz">Kompaniyangiz</b></span>
+              <span class="mini__row"><em>Soha</em><b data-type="Chakana savdo">Chakana savdo</b></span>
+              <span class="mini__row"><em>Jamoa hajmi</em><b data-type="11–50">11–50</b></span>
+              <span class="mini__btn">Yaratish</span>
+            </div>
+          </div>
+          <h3>Ish maydoni</h3>
+          <p>Bitta qisqa shakl: kompaniya nomi, soha, jamoa hajmi va ismingiz. Boʻlim va lavozimlarni darhol yoki keyinroq qoʻshish mumkin.</p>
+        </li>
+        <li class="step" data-reveal style="--d:.16s">
+          <span class="step__num">03</span>
+          <div class="step__ui" aria-hidden="true">
+            <div class="mini" data-mini="team">
+              <span class="mini__person"><span class="av av--violet">AA</span><span class="mini__who"><b>Aziz Azizov</b><em>Xodim</em></span></span>
+              <span class="mini__person"><span class="av av--orange">DK</span><span class="mini__who"><b>Dilnoza Karimova</b><em class="is-blue">Instruktor</em></span></span>
+              <span class="mini__person"><span class="av av--green">#</span><span class="mini__who"><b>«Ombor» boʻlimi</b><em>15 kishi</em></span></span>
+            </div>
+          </div>
+          <h3>Jamoani qoʻshish</h3>
+          <p>Xodimlar va instruktorlarni qoʻshasiz, rollarni belgilaysiz.</p>
+        </li>
+        <li class="step" data-reveal style="--d:.24s">
+          <span class="step__num">04</span>
+          <div class="step__ui" aria-hidden="true">
+            <div class="mini" data-mini="learn">
+              <span class="mini__course"><b>Yangi xodimlar adaptatsiyasi</b><em>Tayinlangan: «Ombor» boʻlimi</em></span>
+              <span class="mini__progress"><i data-bar style="--w:64%"></i></span>
+              <span class="mini__meta"><span class="avs"><i class="av av--violet">AA</i><i class="av av--orange">DK</i><i class="av av--green">BA</i></span><b><span data-count="64">64</span>% oʻtdi</b></span>
+            </div>
+          </div>
+          <h3>Oʻqitishni boshlash</h3>
+          <p>Kurslar yaratasiz, ularni xodimlarga tayinlaysiz va progressni kuzatasiz.</p>
+        </li>
+      </ol>
+    </div>
+    <div class="center" data-reveal>
+      <a class="btn btn--blue" href="#signup" data-link="signup"><span>Bepul boshlash</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ роли -->
+<section class="section" id="roles" aria-labelledby="roles-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Rollar</span>
+      <h2 id="roles-h">Har kimning oʻz kabineti<br> va oʻz vazifalari</h2>
+      <p>Xodim oʻqiydi, instruktor tajriba ulashadi, administrator kompaniyani boshqaradi.</p>
+    </div>
+
+    <div class="roles">
+      <article class="role" data-reveal>
+        <div class="role__top">
+          <span class="role__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.5c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2V11"/></svg></span>
+          <div><h3>Xodim</h3><p>Qulay vaqtda, kompyuter yoki telefondan oʻqiydi.</p></div>
+        </div>
+        <ul class="role__list">
+          <li>Bosh sahifada tayinlangan va majburiy kurslar, toʻxtagan joydan davom ettiradigan «Davom etish» tugmasi</li>
+          <li>Kompaniya kurslari katalogi: ochiq kurslarga oʻzi yozilishi mumkin</li>
+          <li>Shaxsiy statistika: oʻqish vaqti, oʻtilgan darslar va testlar, oʻrtacha ball</li>
+          <li>Muntazam shugʻullanishga undaydigan oʻqish kunlari seriyasi</li>
+          <li>Kursni tamomlagach sertifikat</li>
+          <li>Kompaniya eʼlonlari va chatlar</li>
+        </ul>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Mening oʻqishim</span></div><img src="img/my-learning.jpg" width="1440" height="992" loading="lazy" alt="«Mening oʻqishim» sahifasi: kunlar seriyasi, oʻqish vaqti grafigi, statistika va tayinlangan kurslar"></div>
+      </article>
+
+      <article class="role role--accent" data-reveal style="--d:.08s">
+        <div class="role__top">
+          <span class="role__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20l4-4 4 4M7.5 8.5h6M7.5 11.5h9"/></svg></span>
+          <div><h3>Instruktor</h3><p>Tajriba ulashadi va hamkasblarni oʻqitadi.</p></div>
+        </div>
+        <ul class="role__list">
+          <li>Kursni boblar va darslardan yigʻadi: video, matn, fayllar, testlar</li>
+          <li>Nashr qilishdan oldin kursda nima toʻldirilmaganini koʻradi</li>
+          <li>Kurs kim uchun ekanini tanlaydi: butun kompaniya, boʻlimlar yoki aniq xodimlar</li>
+          <li>Kursni majburiy qiladi va kirish muddatini belgilaydi</li>
+          <li>Har bir oʻquvchining progressini koʻradi</li>
+        </ul>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Kurs sozlamalari</span></div><img src="img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt="Kurs sozlamalari: yozilish turi, majburiy oʻqish, kirish muddati va auditoriyani tanlash"></div>
+      </article>
+
+      <article class="role" data-reveal style="--d:.16s">
+        <div class="role__top">
+          <span class="role__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V8l8-4 8 4v12"/><path d="M9 20v-5h6v5M8.5 10h.01M12 10h.01M15.5 10h.01"/></svg></span>
+          <div><h3>Administrator</h3><p>Platformada kompaniyani boshqaradi.</p></div>
+        </div>
+        <ul class="role__list">
+          <li>Xodimlar, boʻlimlar va lavozimlar</li>
+          <li>Rollar va kirish huquqlari</li>
+          <li>Butun kompaniya yoki alohida guruhlar uchun eʼlonlar</li>
+          <li>Brending: kompaniya rangi, logotipi va shriftlari</li>
+          <li>Obuna, toʻlov va toʻlovlar tarixi</li>
+        </ul>
+        <div class="role__shot"><div class="role__bar" aria-hidden="true"><i></i><i></i><i></i><span>Tashkilot sozlamalari</span></div><img src="img/org-settings.jpg" width="1440" height="1343" loading="lazy" alt="Tashkilot sozlamalari: kompaniya maʼlumotlari, korporativ rang, logotiplar va shriftlar"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ приложение -->
+<section class="section section--tight" id="app" aria-labelledby="app-h">
+  <div class="wrap">
+    <div class="app-panel" data-reveal>
+      <div class="app-panel__glow" aria-hidden="true"><i></i><i></i></div>
+      <div class="app-panel__text">
+        <span class="pill pill--glass"><i></i>Ilova</span>
+        <h2 id="app-h">Taʼlim doimo<br> qoʻl ostida</h2>
+        <p>Ofisda, yoʻlda va hatto internetsiz ham oʻqish mumkin.</p>
+        <ul class="app-list">
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><span><b>Bir daqiqada kirish</b>Telefon yoki pochta va SMS kod, parolsiz.</span></li>
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-5h4v5"/></svg></span><span><b>Hammasi bosh sahifada</b>Kurslar, progress va «Davom etish» tugmasi. Kunlar seriyasi va sertifikatlar.</span></li>
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l7 4V6L7 10z"/><path d="M18 9a4 4 0 0 1 0 6"/></svg></span><span><b>Kompaniya yangiliklari</b>Ilovada izohlar bilan eʼlonlar.</span></li>
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span><span><b>Video, matnlar va testlar</b>Test natijasi darhol koʻrinadi.</span></li>
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span><span><b>Instruktor bilan chat</b>Savol toʻgʻridan-toʻgʻri darsdan.</span></li>
+          <li><span class="app-list__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg></span><span><b>Internetsiz</b>Videoni oldindan yuklab olib, oflayn koʻrish mumkin.</span></li>
+        </ul>
+        <p class="app-panel__note">Oʻzbek, rus va ingliz tillari. Yorugʻ va qorongʻi mavzu.</p>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <div class="phone phone--l"><img src="img/app-chat.png" width="780" height="1690" loading="lazy" alt=""></div>
+        <div class="phone phone--c"><img src="img/app-home.jpg" width="780" height="3158" loading="lazy" alt=""></div>
+        <div class="phone phone--r"><img src="img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></div>
+      </div>
+      <p class="sr-only">Ilova ekranlari: instruktor bilan chat, kurslar va statistika bilan bosh sahifa, internetsiz koʻrish uchun video yuklash sozlamalari.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ преимущества -->
+<section class="section" id="benefits" aria-labelledby="benefits-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Afzalliklar</span>
+      <h2 id="benefits-h">Jamoangiz<br> nimaga ega boʻladi</h2>
+      <p>Texnik tomoni Edulab zimmasida, hamkasblarni oʻqitish esa mutaxassislaringiz zimmasida.</p>
+    </div>
+    <div class="benefits">
+      <article class="benefit" data-reveal>
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.1 9.5 4.25 4.25 0 0 0 7 18z"/></svg></span>
+        <h3>Texnik ishlarni oʻz zimmamizga olamiz</h3>
+        <p>Server, oʻrnatish va xizmat koʻrsatish kerak emas. Yangilanishlar, xavfsizlik va qoʻllab-quvvatlash tarifga kiradi.</p>
+      </article>
+      <article class="benefit" data-reveal style="--d:.06s">
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 4.2-2.6M9.8 5.2A15 15 0 0 1 22 8.8M5 12.4a10 10 0 0 1 3.5-2.1M15.5 10.3A10 10 0 0 1 19 12.4M8.5 15.9a5 5 0 0 1 7 0M12 19.5h.01M3 3l18 18"/></svg></span>
+        <h3>Internetsiz oʻqish</h3>
+        <p>Videolarni ilovada oldindan yuklab olib, oflayn koʻrish mumkin: omborda, yoʻlda, safarda.</p>
+      </article>
+      <article class="benefit" data-reveal style="--d:.12s">
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="m18 8.5.9 1.9 2.1.3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.4 2.1-.3z"/></svg></span>
+        <h3>Ekspertlar instruktorga aylanadi</h3>
+        <p>Kurslarni ishni ichidan biladiganlar yozadi. Xodim ketganda ham tajriba kompaniyada qoladi.</p>
+      </article>
+      <article class="benefit" data-reveal>
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span>
+        <h3>Eʼlonlar va chatlar</h3>
+        <p>Butun kompaniya yoki alohida guruhlar uchun izohli yangiliklar. Instruktorga savol — toʻgʻridan-toʻgʻri darsdan.</p>
+      </article>
+      <article class="benefit" data-reveal style="--d:.06s">
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.5-.8 1.5-1.6 0-1.3-1-1.6-1-2.9 0-1 .8-1.5 1.8-1.5H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/></svg></span>
+        <h3>Oʻz brendingingiz</h3>
+        <p>Platformada sizning rangingiz, logotipingiz va shriftlaringiz. Large va undan yuqori tariflarda.</p>
+      </article>
+      <article class="benefit" data-reveal style="--d:.12s">
+        <span class="benefit__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+        <h3>Uch til va qorongʻi mavzu</h3>
+        <p>Oʻzbek, rus va ingliz tillari. Har bir xodim qulay tilni tanlaydi.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ тарифы -->
+<section class="section section--soft" id="pricing" aria-labelledby="pricing-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Tariflar</span>
+      <h2 id="pricing-h">Jamoa hajmiga mos<br> tarifni tanlang</h2>
+      <p>Istalgan tarifda 7 kun bepul. Tarifni demo davridan keyin tanlaysiz.</p>
+      <div class="price-switch" role="radiogroup" aria-label="Narxni qanday koʻrsatish" data-price-switch>
+        <i class="price-switch__thumb" aria-hidden="true"></i>
+        <button type="button" role="radio" aria-checked="true" data-mode="per">Xodim uchun</button>
+        <button type="button" role="radio" aria-checked="false" data-mode="pack">Oylik paket</button>
+      </div>
+    </div>
+
+    <div class="plans">
+      <article class="plan" data-reveal>
+        <div class="plan__head"><h3>Small</h3><p>10 nafargacha xodim</p></div>
+        <div class="plan__row">
+          <a class="btn btn--outline" href="#signup" data-link="signup"><span>Bepul boshlash</span></a>
+          <div class="plan__price"><b data-per="59 999" data-pack="599 990">59 999</b><span class="plan__cur">soʻm</span><small data-per="bir xodim uchun oyiga" data-pack="10 nafar xodim uchun oyiga">bir xodim uchun oyiga</small></div>
+        </div>
+        <p class="plan__alt" data-per="Paket: 10 nafar xodim uchun oyiga 599 990 soʻm" data-pack="Bu bir xodim uchun oyiga 59 999 soʻm">Paket: 10 nafar xodim uchun oyiga 599 990 soʻm</p>
+        <div class="plan__feat"><span>Nimalar kiradi</span>
+          <ul><li>5 tagacha faol kurs</li><li>Foydalanuvchilarni boshqarish</li><li>Email orqali qoʻllab-quvvatlash</li></ul>
+        </div>
+      </article>
+
+      <article class="plan" data-reveal style="--d:.08s">
+        <div class="plan__head"><h3>Medium</h3><p>11–50 nafar xodim</p></div>
+        <div class="plan__row">
+          <a class="btn btn--outline" href="#signup" data-link="signup"><span>Bepul boshlash</span></a>
+          <div class="plan__price"><b data-per="119 999" data-pack="5 999 950">119 999</b><span class="plan__cur">soʻm</span><small data-per="bir xodim uchun oyiga" data-pack="50 nafar xodim uchun oyiga">bir xodim uchun oyiga</small></div>
+        </div>
+        <p class="plan__alt" data-per="Paket: 50 nafar xodim uchun oyiga 5 999 950 soʻm" data-pack="Bu bir xodim uchun oyiga 119 999 soʻm">Paket: 50 nafar xodim uchun oyiga 5 999 950 soʻm</p>
+        <div class="plan__feat"><span>Nimalar kiradi</span>
+          <ul><li>Small tarifidagi hamma narsa</li><li>Majburiy oʻqish</li><li>Kurslar boʻyicha bilimlarni baholash</li><li>Sertifikatlar</li></ul>
+        </div>
+      </article>
+
+      <article class="plan plan--accent" data-reveal>
+        <div class="plan__head"><h3>Large</h3><p>51–100 nafar xodim</p><span class="plan__badge">Ommabop</span></div>
+        <div class="plan__row">
+          <a class="btn btn--white" href="#signup" data-link="signup"><span>Bepul boshlash</span></a>
+          <div class="plan__price"><b data-per="89 999" data-pack="8 999 900">89 999</b><span class="plan__cur">soʻm</span><small data-per="bir xodim uchun oyiga" data-pack="100 nafar xodim uchun oyiga">bir xodim uchun oyiga</small></div>
+        </div>
+        <p class="plan__alt" data-per="Paket: 100 nafar xodim uchun oyiga 8 999 900 soʻm" data-pack="Bu bir xodim uchun oyiga 89 999 soʻm">Paket: 100 nafar xodim uchun oyiga 8 999 900 soʻm</p>
+        <p class="plan__best">Bir xodim uchun eng qulay narx</p>
+        <div class="plan__feat"><span>Nimalar kiradi</span>
+          <ul><li>Medium tarifidagi hamma narsa</li><li>Kengaytirilgan hisobotlar</li><li>Bir nechta instruktor</li><li>Departamentlar boʻyicha tahlil</li><li>Oʻz brendingingiz</li></ul>
+        </div>
+      </article>
+
+      <article class="plan" data-reveal style="--d:.08s">
+        <div class="plan__head"><h3>Enterprise</h3><p>100 nafardan ortiq xodim</p></div>
+        <div class="plan__row">
+          <a class="btn btn--outline" href="tel:+998909727214"><span>Biz bilan bogʻlanish</span></a>
+          <div class="plan__price plan__price--text"><b>Soʻrov boʻyicha</b><small>individual shartlar</small></div>
+        </div>
+        <p class="plan__alt">Savdo boʻlimiga qoʻngʻiroq qiling: +998 (90) 972 72 14</p>
+        <div class="plan__feat"><span>Nimalar kiradi</span>
+          <ul><li>Large tarifidagi hamma narsa</li><li>Xodimlar soni cheklanmagan</li><li>Shaxsiy menejer</li><li>Individual ulash</li><li>Kengaytirilgan xavfsizlik</li></ul>
+        </div>
+      </article>
+    </div>
+    <p class="plans__note" data-reveal>Paket tarifning yuqori chegarasi boʻyicha toʻliq toʻlanadi.</p>
+  </div>
+</section>
+
+<!-- ============================================================ блог -->
+<section class="section" id="blog" aria-labelledby="blog-h">
+  <div class="wrap">
+    <div class="head" data-reveal>
+      <span class="pill"><i></i>Blog</span>
+      <h2 id="blog-h">Korporativ taʼlim<br> haqida maqolalar</h2>
+      <p>Oʻqitishni qanday boshlash, yangi xodimlarni moslashtirish va kompyuteri yoʻqlarni oʻqitish haqida.</p>
+    </div>
+    <div class="posts">
+      <a class="post" href="blog/korporativ-talimni-bir-kunda-boshlash.html" data-reveal>
+        <span class="post__cover post__cover--c"><span class="post__shot post__shot--card"><img src="img/workspace-form.png" width="852" height="1124" loading="lazy" alt=""></span></span>
+        <span class="post__meta"><span class="post__tag">Korporativ taʼlim</span><span>5 daq</span></span>
+        <span class="post__title">Korporativ taʼlimni bir kunda qanday boshlash mumkin: Toshkentdagi kompaniya uchun reja</span>
+      </a>
+      <a class="post" href="blog/yangi-xodimlar-onbordingi.html" data-reveal style="--d:.08s">
+        <span class="post__cover post__cover--b"><span class="post__shot"><img src="img/course-audience.jpg" width="1440" height="1000" loading="lazy" alt=""></span></span>
+        <span class="post__meta"><span class="post__tag">Adaptatsiya</span><span>4 daq</span></span>
+        <span class="post__title">Onboarding: har bir yangi xodimni qaytadan oʻqitishni qanday toʻxtatish mumkin</span>
+      </a>
+      <a class="post" href="blog/xodimlarni-internetsiz-oqitish.html" data-reveal style="--d:.16s">
+        <span class="post__cover post__cover--c"><span class="post__phone"><img src="img/app-downloads.png" width="780" height="1704" loading="lazy" alt=""></span></span>
+        <span class="post__meta"><span class="post__tag">Oʻqitish formatlari</span><span>3 daq</span></span>
+        <span class="post__title">Xodimlarni kompyuter va internetsiz qanday oʻqitish kerak</span>
+      </a>
+    </div>
+    <div class="center" data-reveal>
+      <a class="btn btn--outline" href="blog.html"><span>Barcha maqolalar</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ вопросы -->
+<section class="section section--soft" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq">
+    <div class="faq__intro" data-reveal>
+      <span class="pill"><i></i>Savollar</span>
+      <h2 id="faq-h">Koʻp beriladigan savollar</h2>
+      <p>Javob topmadingizmi? Biz bilan bogʻlaning.</p>
+      <a class="btn btn--outline" href="tel:+998909727214"><span>+998 (90) 972 72 14</span></a>
+    </div>
+    <div class="faq__list" data-reveal style="--d:.08s">
+      <details class="qa" open><summary>Boshlash uchun nima kerak?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Faqat telefon raqami. Roʻyxatdan oʻtasiz va darhol platformaga kirasiz. Hech narsa oʻrnatish shart emas.</p></div></details>
+      <details class="qa"><summary>Qancha turadi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Bir xodim uchun oyiga 59 999 soʻmdan. Paket tarifning yuqori chegarasi boʻyicha toʻlanadi: masalan, Medium 50 nafar xodim uchun oyiga 5 999 950 soʻm turadi. Dastlabki 7 kun bepul.</p></div></details>
+      <details class="qa"><summary>Demo davridan keyin nima boʻladi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Demo davri tugagach, mutaxassisimiz siz bilan bogʻlanadi: hammasi qanday oʻtganini soʻraydi va savollaringizga javob beradi. Davom ettirishga qaror qilsangiz, mos tarifga obunani rasmiylashtiramiz, barcha kurslar, xodimlar va progress saqlanib qoladi. Aks holda kompaniyangiz maʼlumotlari oʻchiriladi.</p></div></details>
+      <details class="qa"><summary>IT mutaxassis kerakmi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Yoʻq. Platforma bizning serverlarimizda ishlaydi, kompaniya, xodimlar va kurslarni esa administrator oddiy interfeys orqali sozlaydi.</p></div></details>
+      <details class="qa"><summary>Xodim platformaga qanday kiradi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Administrator uni kompaniyaga qoʻshadi. Shundan soʻng xodim telefon raqami yoki pochta orqali SMS kod bilan kiradi, parol kerak emas.</p></div></details>
+      <details class="qa"><summary>Kurslarni kim yaratadi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Instruktorlar, yaʼni «Instruktor» roli berilgan xodimlaringiz. Ular kurslar yaratadi, ularni boshqaradi va oʻquvchilar progressini koʻradi.</p></div></details>
+      <details class="qa"><summary>Kurslarga qanday materiallar qoʻshish mumkin?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Video, matn va fayllar. Bilimlarni tekshirish uchun testlar bor.</p></div></details>
+      <details class="qa"><summary>Xodimlar kurslar haqida qanday bilib oladi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Instruktor kurs kim uchun ekanini tanlaydi: butun kompaniya, boʻlimlar yoki aniq xodimlar. Kurs darhol ularning bosh sahifasida va bildirishnomalarda paydo boʻladi. Agar kurs butun kompaniya yoki boʻlimga tayinlangan boʻlsa, yangi xodimlar uni avtomatik oladi.</p></div></details>
+      <details class="qa"><summary>Telefondan oʻqish mumkinmi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Ha. Edulab ilovasida xodim kurslarni oʻtadi, test topshiradi, sertifikat oladi, instruktorga yozadi, kompaniya eʼlonlarini oʻqiydi va internetsiz koʻrish uchun videolarni yuklab oladi. Instruktorlar va administratorlar veb-versiyada ishlaydi.</p></div></details>
+      <details class="qa"><summary>Platforma qaysi tillarda ishlaydi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Oʻzbek, rus va ingliz tillarida. Har bir xodim oʻziga qulay tilni tanlashi mumkin.</p></div></details>
+      <details class="qa"><summary>Platformani kompaniya uslubida bezash mumkinmi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Ha. Large tarifi va undan yuqorida korporativ rangni tanlash, logotip yuklash va shriftlarni belgilash mumkin.</p></div></details>
+      <details class="qa"><summary>Maʼlumotlar qayerda saqlanadi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Platforma Edulab serverlarida ishlaydi, kompaniyaga oʻz uskunasi kerak emas. Maʼlumotlarga kirish rollar boʻyicha ajratilgan: xodim, instruktor va administrator faqat oʻz ishiga tegishli narsalarni koʻradi.</p></div></details>
+      <details class="qa"><summary>Edulab boshqa LMS tizimlaridan nimasi bilan farq qiladi?<i aria-hidden="true"></i></summary><div class="qa__a"><p>Joriy etish, ariza va demoni kutish kerak emas: roʻyxatdan oʻtasiz va darhol foydalanasiz. Bundan tashqari, bitta ilovada taʼlim, instruktor bilan chat va kompaniya eʼlonlari bor, videoni esa internetsiz koʻrish mumkin.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ финальный призыв -->
+<section class="cta" aria-labelledby="cta-h">
+  <div class="cta__bg" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap cta__inner" data-reveal>
+    <span class="pill pill--glass"><i></i>7 kun bepul</span>
+    <h2 id="cta-h">Kompaniyangizda<br> taʼlimni tashkil qilishga tayyormisiz?</h2>
+    <p>Edulabda roʻyxatdan oʻting, ish maydonini sozlang va jamoani bugunoq rivojlantirishni boshlang.</p>
+    <a class="btn btn--dark" href="#signup" data-link="signup"><span>Bepul boshlash: 7 kun</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="cta__sub">Savollar qoldimi? Savdo boʻlimi: <a href="tel:+998909727214">+998 (90) 972 72 14</a></p>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================ подвал -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__about">
+      <a class="footer__logo" href="#top" aria-label="Edulab Corp, sahifa boshiga"><svg aria-hidden="true" focusable="false" viewBox="0 0 98 28" fill="none" xmlns="http://www.w3.org/2000/svg"><g><path d="M12.8333 1.16667C10.2951 1.16667 7.81395 1.91933 5.70352 3.32947C3.59309 4.73962 1.94821 6.74391 0.976885 9.08889C0.00556059 11.4339 -0.248582 14.0142 0.246595 16.5037C0.741772 18.9931 1.96403 21.2798 3.7588 23.0745C5.55357 24.8693 7.84025 26.0916 10.3297 26.5867C12.8191 27.0819 15.3995 26.8278 17.7444 25.8564C20.0894 24.8851 22.0937 23.2402 23.5039 21.1298C24.914 19.0194 25.6667 16.5382 25.6667 14C25.6625 10.5977 24.3091 7.3359 21.9032 4.93009C19.4974 2.52428 16.2357 1.17086 12.8333 1.16667ZM19.2885 17.4222C19.2899 17.6054 19.2407 17.7854 19.1464 17.9424C19.052 18.0994 18.9162 18.2273 18.7538 18.312L13.6461 20.9856C13.5025 21.0594 13.3434 21.0979 13.182 21.0979C13.0205 21.0979 12.8614 21.0594 12.7178 20.9856L7.61445 18.312C7.45154 18.2275 7.31505 18.0998 7.21997 17.9428C7.12489 17.7859 7.07488 17.6057 7.07545 17.4222V14.077L12.4312 16.8875C12.6635 17.0066 12.9209 17.0688 13.182 17.0688C13.4431 17.0688 13.7004 17.0066 13.9327 16.8875L18.9634 14.2481L19.2885 14.077V17.4222ZM20.8499 12.5669L19.2885 13.3883C19.1003 13.4824 13.9841 16.1688 13.6461 16.3442C13.5032 16.4201 13.3438 16.4597 13.182 16.4597C13.0201 16.4597 12.8608 16.4201 12.7178 16.3442C11.2634 15.5828 6.85728 13.2685 5.58678 12.6054V15.8095C5.72813 15.8678 5.85073 15.9638 5.9412 16.0871C6.03166 16.2103 6.08652 16.3561 6.09976 16.5084C6.11301 16.6607 6.08413 16.8137 6.0163 16.9508C5.94846 17.0878 5.84427 17.2035 5.71512 17.2853L6.23273 18.8467C6.28227 18.9972 6.29538 19.1573 6.27097 19.3138C6.24657 19.4704 6.18534 19.6188 6.09233 19.7471C5.99931 19.8753 5.87718 19.9797 5.73597 20.0515C5.59476 20.1233 5.43852 20.1606 5.2801 20.1602C5.12167 20.1599 4.9656 20.1219 4.82472 20.0494C4.68383 19.977 4.56217 19.8721 4.46974 19.7434C4.37731 19.6148 4.31674 19.466 4.29304 19.3094C4.26934 19.1527 4.28317 18.9927 4.33339 18.8424L4.851 17.2853C4.72185 17.2035 4.61766 17.0878 4.54982 16.9508C4.48199 16.8137 4.45311 16.6607 4.46636 16.5084C4.4796 16.3561 4.53446 16.2103 4.62492 16.0871C4.71539 15.9638 4.838 15.8678 4.97934 15.8095V11.6814C4.97794 11.4983 5.02712 11.3183 5.12147 11.1613C5.21582 11.0043 5.35167 10.8764 5.51406 10.7917L12.7178 7.01439C12.8614 6.94061 13.0205 6.90212 13.182 6.90212C13.3434 6.90212 13.5025 6.94061 13.6461 7.01439L20.8499 10.7917C21.0123 10.8762 21.1484 11.0036 21.2434 11.1601C21.3384 11.3166 21.3887 11.4962 21.3887 11.6793C21.3887 11.8624 21.3384 12.042 21.2434 12.1985C21.1484 12.355 21.0123 12.4824 20.8499 12.5669Z" class="logo-mark" fill="#0473E3"/><g><path d="M34.106 4.38912V7.65213H38.2826V9.63792H34.106V12.9709H39.4734V15.0267H31.5V2.33333H39.4734V4.38912H34.106Z" fill="currentColor"/><path d="M52.6367 8.67564C52.6367 9.60293 52.4814 10.4573 52.1708 11.2388C51.8659 12.0145 51.4315 12.6822 50.8677 13.2421C50.3097 13.802 49.6366 14.2394 48.8485 14.5543C48.0604 14.8692 47.1859 15.0267 46.2252 15.0267H41.4101V2.33333H46.2252C47.1859 2.33333 48.0604 2.4908 48.8485 2.80573C49.6366 3.12065 50.3097 3.56097 50.8677 4.12668C51.4315 4.68655 51.8659 5.35431 52.1708 6.12997C52.4814 6.90563 52.6367 7.75419 52.6367 8.67564ZM49.9789 8.67564C49.9789 8.01079 49.8926 7.41301 49.7201 6.8823C49.5475 6.35159 49.3001 5.90252 48.9779 5.53511C48.6558 5.16769 48.2617 4.88484 47.7957 4.68655C47.3355 4.48826 46.812 4.38912 46.2252 4.38912H44.0161V12.9709H46.2252C46.812 12.9709 47.3355 12.8747 47.7957 12.6822C48.2617 12.4839 48.6558 12.2011 48.9779 11.8337C49.3001 11.4604 49.5475 11.0084 49.7201 10.4777C49.8926 9.94702 49.9789 9.34632 49.9789 8.67564Z" fill="currentColor"/><path d="M59.6651 12.9272C60.0851 12.9272 60.4619 12.8572 60.7955 12.7172C61.1292 12.5714 61.4111 12.3673 61.6412 12.1049C61.8713 11.8424 62.0468 11.5246 62.1676 11.1513C62.2884 10.7781 62.3488 10.3582 62.3488 9.89162V2.33333H64.9375V9.89162C64.9375 10.6614 64.8139 11.37 64.5665 12.0174C64.3249 12.6589 63.9768 13.2129 63.5224 13.6795C63.0679 14.1461 62.5156 14.5106 61.8655 14.773C61.2155 15.0354 60.482 15.1667 59.6651 15.1667C58.8482 15.1667 58.1118 15.0354 57.456 14.773C56.8059 14.5106 56.2537 14.1461 55.7992 13.6795C55.3447 13.2129 54.9938 12.6589 54.7464 12.0174C54.5048 11.37 54.384 10.6614 54.384 9.89162V2.33333H56.9728V9.89162C56.9728 10.3582 57.0332 10.7781 57.154 11.1513C57.2748 11.5246 57.4503 11.8424 57.6804 12.1049C57.9105 12.3673 58.1924 12.5714 58.526 12.7172C58.8597 12.8572 59.2394 12.9272 59.6651 12.9272Z" fill="currentColor"/><path d="M74.8287 12.8922V15.0267H67.3989V2.33333H69.9877V12.8922H74.8287Z" fill="currentColor"/><path d="M83.0257 10.2065L81.671 6.32243C81.5904 6.11831 81.5041 5.87919 81.4121 5.60509C81.3258 5.33099 81.2424 5.03355 81.1618 4.71279C81.0813 5.03939 80.995 5.34265 80.903 5.62259C80.8167 5.89669 80.7332 6.1358 80.6527 6.33992L79.3065 10.2065H83.0257ZM87.3749 15.0267H85.3643C85.1399 15.0267 84.9558 14.9742 84.812 14.8692C84.6739 14.7584 84.5704 14.6185 84.5013 14.4493L83.6557 12.0261H78.668L77.8223 14.4493C77.7648 14.5951 77.6641 14.7293 77.5203 14.8517C77.3765 14.9684 77.1953 15.0267 76.9767 15.0267H74.9488L79.8416 2.33333H82.4907L87.3749 15.0267Z" fill="currentColor"/><path d="M93.3402 13.0147C93.7544 13.0147 94.0938 12.9651 94.3585 12.8659C94.6288 12.761 94.8446 12.6239 95.0057 12.4548C95.1667 12.2857 95.2789 12.0932 95.3422 11.8774C95.4055 11.6558 95.4371 11.4284 95.4371 11.1951C95.4371 10.9385 95.3997 10.7081 95.3249 10.504C95.2502 10.2999 95.1293 10.1278 94.9625 9.98784C94.7957 9.84204 94.5771 9.73124 94.3067 9.65542C94.0421 9.5796 93.7141 9.5417 93.323 9.5417H91.1225V13.0147H93.3402ZM91.1225 4.32788V7.7571H92.8225C93.1849 7.7571 93.5071 7.72794 93.7889 7.66962C94.0708 7.60547 94.3067 7.50632 94.4965 7.37219C94.6864 7.23805 94.8302 7.06309 94.928 6.84731C95.0315 6.62569 95.0833 6.36034 95.0833 6.05124C95.0833 5.73631 95.0402 5.46804 94.9539 5.24642C94.8733 5.02481 94.7468 4.84693 94.5742 4.71279C94.4016 4.57866 94.183 4.48243 93.9184 4.42411C93.6537 4.35996 93.3402 4.32788 92.9778 4.32788H91.1225ZM92.9778 2.33333C93.8177 2.33333 94.5339 2.41498 95.1265 2.57828C95.7248 2.73574 96.2109 2.96319 96.5848 3.26062C96.9645 3.55222 97.2406 3.90798 97.4132 4.32788C97.5858 4.74779 97.6721 5.21726 97.6721 5.73631C97.6721 6.02791 97.6289 6.30785 97.5426 6.57612C97.4621 6.84439 97.3327 7.09808 97.1543 7.3372C96.9818 7.57048 96.7574 7.78335 96.4813 7.9758C96.2051 8.16826 95.8772 8.33155 95.4975 8.46569C96.3489 8.66981 96.9789 9.00223 97.3873 9.46296C97.7958 9.92369 98 10.5215 98 11.2563C98 11.7929 97.8964 12.2915 97.6893 12.7522C97.488 13.2129 97.1917 13.6124 96.8005 13.9507C96.4093 14.289 95.9261 14.5543 95.3508 14.7468C94.7813 14.9334 94.1255 15.0267 93.3834 15.0267H88.5337V2.33333H92.9778Z" fill="currentColor"/></g><g><path d="M33.8034 24.6167C33.9379 24.6167 34.054 24.6063 34.1519 24.5854C34.2521 24.5619 34.3377 24.5332 34.4086 24.4992C34.4795 24.4653 34.5394 24.4287 34.5883 24.3895C34.6372 24.3477 34.6812 24.3099 34.7204 24.2759C34.7595 24.242 34.7962 24.2145 34.8304 24.1936C34.8646 24.1701 34.9013 24.1584 34.9404 24.1584C34.9796 24.1584 35.0114 24.1662 35.0358 24.1819C35.0627 24.1949 35.0823 24.2106 35.0945 24.2289L35.5126 24.7656C35.2803 25.0607 35.004 25.2853 34.6837 25.4394C34.3658 25.5909 34.0039 25.6667 33.598 25.6667C33.2606 25.6667 32.961 25.604 32.6994 25.4786C32.4402 25.3506 32.2213 25.1757 32.0428 24.9537C31.8643 24.7317 31.7286 24.4692 31.6357 24.1662C31.5452 23.8606 31.5 23.5316 31.5 23.179C31.5 22.8525 31.5342 22.543 31.6027 22.2505C31.6712 21.958 31.7678 21.6877 31.8925 21.4396C32.0172 21.1914 32.1663 20.9681 32.3399 20.7696C32.516 20.5711 32.7104 20.4027 32.9231 20.2643C33.1359 20.1258 33.3645 20.0201 33.609 19.9469C33.8535 19.8712 34.1091 19.8333 34.3756 19.8333C34.5761 19.8333 34.7583 19.8542 34.9221 19.896C35.0884 19.9352 35.2375 19.9913 35.3696 20.0645C35.5041 20.135 35.6239 20.2199 35.729 20.3191C35.8342 20.4184 35.9259 20.5281 36.0041 20.6482L35.586 21.1653C35.5566 21.2019 35.5224 21.2345 35.4833 21.2633C35.4442 21.292 35.3928 21.3064 35.3292 21.3064C35.2877 21.3064 35.2498 21.2959 35.2155 21.275C35.1813 21.2541 35.1458 21.2293 35.1092 21.2006C35.0749 21.1692 35.0358 21.1353 34.9918 21.0987C34.9478 21.0622 34.8952 21.0295 34.8341 21.0008C34.7729 20.9694 34.6996 20.9433 34.614 20.9224C34.5309 20.9015 34.4318 20.8911 34.3169 20.8911C34.0919 20.8911 33.8817 20.942 33.686 21.0439C33.4929 21.1457 33.3241 21.292 33.1799 21.4826C33.0381 21.6707 32.9268 21.9005 32.8461 22.1721C32.7654 22.4412 32.7251 22.7428 32.7251 23.0771C32.7251 23.32 32.752 23.5368 32.8058 23.7274C32.862 23.9181 32.9378 24.08 33.0332 24.2132C33.1285 24.3438 33.2422 24.4444 33.3743 24.5149C33.5063 24.5828 33.6494 24.6167 33.8034 24.6167Z" fill="currentColor"/><path d="M41.0996 22.3837C41.0996 22.6919 41.0653 22.987 40.9969 23.2691C40.9308 23.5512 40.8355 23.8136 40.7108 24.0565C40.5885 24.2994 40.4394 24.5201 40.2633 24.7186C40.0897 24.9171 39.8941 25.0869 39.6764 25.2279C39.4588 25.3663 39.2229 25.4747 38.9685 25.5531C38.7142 25.6288 38.4465 25.6667 38.1653 25.6667C37.8132 25.6667 37.4965 25.6014 37.2153 25.4708C36.9366 25.3376 36.6994 25.1574 36.5038 24.9302C36.3081 24.7003 36.1578 24.4313 36.0526 24.1231C35.9499 23.8123 35.8986 23.478 35.8986 23.1202C35.8986 22.812 35.9316 22.5169 35.9976 22.2348C36.0661 21.9502 36.1614 21.6864 36.2837 21.4435C36.4084 21.2006 36.5588 20.9799 36.7348 20.7814C36.9109 20.5829 37.1077 20.4144 37.3253 20.276C37.543 20.135 37.7789 20.0266 38.0332 19.9509C38.2875 19.8725 38.5565 19.8333 38.8402 19.8333C39.1898 19.8333 39.5041 19.8999 39.7828 20.0331C40.064 20.1637 40.3012 20.3439 40.4944 20.5738C40.69 20.8036 40.8392 21.0739 40.9418 21.3847C41.047 21.6955 41.0996 22.0285 41.0996 22.3837ZM39.8745 22.415C39.8745 22.18 39.8476 21.9671 39.7938 21.7765C39.7425 21.5832 39.6654 21.4187 39.5627 21.2829C39.4625 21.1444 39.339 21.0387 39.1923 20.9655C39.0456 20.8898 38.8793 20.8519 38.6935 20.8519C38.4489 20.8519 38.2301 20.9068 38.0369 21.0165C37.8437 21.1235 37.6787 21.275 37.5418 21.4709C37.4073 21.6668 37.3033 21.9031 37.23 22.18C37.1591 22.4542 37.1236 22.7585 37.1236 23.0928C37.1236 23.3278 37.1493 23.5407 37.2006 23.7314C37.252 23.922 37.3266 24.0853 37.4244 24.2211C37.5246 24.3569 37.6481 24.4626 37.7948 24.5384C37.9415 24.6115 38.109 24.6481 38.2973 24.6481C38.5419 24.6481 38.7607 24.5945 38.9539 24.4875C39.1495 24.3804 39.3145 24.2289 39.449 24.033C39.586 23.8371 39.6911 23.6021 39.7645 23.3278C39.8378 23.0536 39.8745 22.7493 39.8745 22.415Z" fill="currentColor"/><path d="M43.4159 22.5913C43.5871 22.5913 43.7326 22.5639 43.8524 22.5091C43.9722 22.4516 44.0688 22.3759 44.1422 22.2818C44.218 22.1878 44.2718 22.0781 44.3035 21.9528C44.3378 21.8274 44.3549 21.6955 44.3549 21.5571C44.3549 21.45 44.3402 21.3534 44.3109 21.2672C44.2815 21.1784 44.2351 21.1039 44.1715 21.0439C44.1104 20.9812 44.0321 20.9329 43.9368 20.8989C43.8438 20.865 43.7338 20.848 43.6067 20.848H43.1812L42.9795 22.5913H43.4159ZM43.7167 19.896C44.0444 19.896 44.3231 19.9339 44.553 20.0096C44.7853 20.0828 44.9748 20.1846 45.1215 20.3152C45.2682 20.4458 45.3746 20.6012 45.4406 20.7814C45.5091 20.959 45.5433 21.1523 45.5433 21.3612C45.5433 21.5701 45.5164 21.7699 45.4626 21.9606C45.4112 22.1486 45.3354 22.3223 45.2352 22.4816C45.1349 22.6383 45.0127 22.7781 44.8684 22.9008C44.7241 23.021 44.5591 23.1202 44.3732 23.1986C44.4466 23.243 44.5138 23.2978 44.575 23.3631C44.6361 23.4258 44.6875 23.5028 44.729 23.5942L45.5066 25.604H44.4283C44.328 25.604 44.2436 25.5831 44.1752 25.5413C44.1092 25.4969 44.0615 25.4368 44.0321 25.3611L43.4526 23.6726C43.4233 23.6021 43.3866 23.5512 43.3426 23.5198C43.2986 23.4885 43.2325 23.4728 43.1445 23.4728H42.8768L42.631 25.604H41.4426L42.0955 19.896H43.7167Z" fill="currentColor"/><path d="M48.0466 22.7206C48.2178 22.7206 48.3609 22.6945 48.4758 22.6423C48.5932 22.5874 48.6873 22.5117 48.7582 22.415C48.8316 22.3158 48.8841 22.1983 48.9159 22.0625C48.9477 21.9266 48.9636 21.7778 48.9636 21.6158C48.9636 21.5035 48.9489 21.4004 48.9196 21.3064C48.8927 21.2123 48.8499 21.1314 48.7912 21.0635C48.7325 20.9956 48.658 20.9433 48.5675 20.9068C48.4795 20.8676 48.3743 20.848 48.252 20.848H47.6872L47.4708 22.7206H48.0466ZM48.3694 19.896C48.6873 19.896 48.9587 19.9378 49.1837 20.0214C49.4111 20.1023 49.5969 20.216 49.7412 20.3622C49.8879 20.5059 49.9955 20.6769 50.064 20.8754C50.1324 21.0713 50.1667 21.2829 50.1667 21.5101C50.1667 21.8209 50.1214 22.1095 50.031 22.3759C49.9429 22.6397 49.8072 22.8682 49.6238 23.0614C49.4404 23.2547 49.2081 23.4062 48.9269 23.5159C48.6457 23.6256 48.3132 23.6804 47.9293 23.6804H47.3608L47.137 25.604H45.9486L46.6015 19.896H48.3694Z" fill="currentColor"/></g></g></svg></a>
+      <p>Xodimlarni oʻqitish uchun korporativ LMS platforma.</p>
+      <a class="btn btn--blue btn--sm" href="#signup" data-link="signup"><span>Bepul boshlash</span><svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <nav class="footer__col" aria-label="Mahsulot">
+      <h3>Mahsulot</h3>
+      <a href="#features">Imkoniyatlar</a>
+      <a href="#start">Ishga tushirish</a>
+      <a href="#roles">Rollar</a>
+      <a href="#app">Ilova</a>
+      <a href="#pricing">Tariflar</a>
+    </nav>
+    <nav class="footer__col" aria-label="Resurslar">
+      <h3>Resurslar</h3>
+      <a href="blog.html">Blog</a>
+      <a href="#faq">Koʻp beriladigan savollar</a>
+      <a href="#signup" data-link="signup">Roʻyxatdan oʻtish</a>
+      <a href="#login" data-link="login">Kirish</a>
+    </nav>
+    <div class="footer__col">
+      <h3>Kontaktlar</h3>
+      <a href="tel:+998909727214">+998 (90) 972 72 14</a>
+      <span>Savdo boʻlimi</span>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© 2026 Edulab. Universitetlar nomlari va logotiplari ularning egalariga tegishli.</span>
+    <span class="footer__legal"><a href="#privacy">Maxfiylik siyosati</a><a href="#terms">Foydalanish shartlari</a></span>
+    <div class="langdd langdd--up langdd--light footer__lang" data-langdd><button class="langdd__btn" type="button" aria-expanded="false" aria-controls="langdd-footer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.7 5.5 3.7 9s-1.3 6.5-3.7 9c-2.4-2.5-3.7-5.5-3.7-9s1.3-6.5 3.7-9z"/></svg><span class="sr-only">Sayt tili</span><span data-lang-code>UZ</span><svg class="langdd__chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="langdd__list" id="langdd-footer"><li><a href="index.html" hreflang="uz" lang="uz" data-lang-link="uz" aria-current="true">Oʻzbekcha</a></li><li><a href="ru/index.html" hreflang="ru" lang="ru" data-lang-link="ru">Русский</a></li><li><a href="en/index.html" hreflang="en" lang="en" data-lang-link="en">English</a></li></ul></div>
+  </div>
+</footer>
+</body>
+</html>

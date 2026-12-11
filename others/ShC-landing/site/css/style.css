@@ -312,9 +312,9 @@ button { font: inherit; color: inherit; }
 /* гибкое назначение: форма */
 .assign { position: relative; width: 100%; max-width: 400px; padding: 14px 16px 16px; border-radius: 16px; background: #fff; box-shadow: var(--shadow); font-size: 12.5px; }
 .assign__title { margin-bottom: 6px; font-size: 14px; font-weight: 600; }
-.assign__row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid #f0f2f6; }
+.assign__row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; padding: 8px 0; border-bottom: 1px solid #f0f2f6; }
 .assign__row > span:first-child { color: var(--muted); }
-.field { padding: 5px 10px; border-radius: 8px; background: var(--soft); font-weight: 600; color: var(--ink); white-space: nowrap; }
+.field { max-width: 100%; padding: 5px 10px; border-radius: 8px; background: var(--soft); font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .field--type.is-typing::after, [data-type].is-typing::after { content: ""; display: inline-block; width: 1.5px; height: 1em; margin-left: 2px; vertical-align: -2px; background: var(--blue); animation: caret .8s steps(1) infinite; }
 @keyframes caret { 50% { opacity: 0; } }
 .seg { position: relative; display: inline-flex; padding: 3px; border-radius: 9px; background: #eef2f8; }
@@ -580,7 +580,8 @@ html:not(.js) .price-switch button[aria-checked="true"] { color: var(--ink); }
   .float--notes { left: 8px; width: 310px; }
   .float--stat { right: 8px; }
 }
-@media (max-width: 1099px) {
+/* меню в одну строку помещается с языками только от 1280px, уже — бургер */
+@media (max-width: 1279px) {
   .header__nav { display: none; }
   .header__nav + .header__actions { margin-left: auto; }
   .header__toggle { display: block; }
@@ -639,6 +640,8 @@ html:not(.js) .price-switch button[aria-checked="true"] { color: var(--ink); }
   .hub__node { padding: 6px 9px; font-size: 11px; }
   .hub__center { width: 54px; height: 54px; margin: -27px 0 0 -27px; border-radius: 16px; }
   .hub__center svg { width: 24px; height: 24px; }
+  .seg { flex: 1 1 100%; }
+  .seg em { flex: 1; padding: 5px 4px; text-align: center; }
   .steps__list { grid-template-columns: minmax(0, 1fr); }
   .role { padding: 22px 20px 0; }
   .app-panel { padding: 44px 22px 0; border-radius: 26px; }
@@ -675,6 +678,8 @@ html:not(.js) .price-switch button[aria-checked="true"] { color: var(--ink); }
 }
 @media (max-width: 359px) {
   .header__cta-more { display: none; }
+  .assign { padding: 12px 12px 14px; }
+  .seg em { padding: 5px 2px; font-size: 11px; }
   .pill { padding: 0 11px; font-size: 10.5px; letter-spacing: .05em; }
   .hero h1 { font-size: 31px; }
 }
@@ -709,3 +714,64 @@ html:not(.js) .hub__pulse { display: none; }
 .header__actions .btn--dark:hover { background: #eef5ff; }
 .header.is-scrolled .header__actions .btn--dark, .header.is-open .header__actions .btn--dark { background: var(--blue); color: #fff; box-shadow: 0 10px 22px -12px rgba(4, 115, 227, .75); }
 .header.is-scrolled .header__actions .btn--dark:hover, .header.is-open .header__actions .btn--dark:hover { background: var(--blue-hover); }
+
+/* ---------------------------------------------------------------- переключатель языков: кнопка с глобусом и выпадающий список */
+.langdd { position: relative; flex: none; }
+.langdd__btn {
+  display: inline-flex; align-items: center; gap: 6px; height: 38px; padding: 0 10px 0 9px; border: 0; border-radius: 99px;
+  background: transparent; color: rgba(255, 255, 255, .92); font: 600 14px/1 var(--font); letter-spacing: .02em; cursor: pointer;
+  transition: background-color .2s, color .2s;
+}
+.langdd__btn:hover, .langdd.is-open .langdd__btn { background: rgba(255, 255, 255, .14); color: #fff; }
+.langdd__btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.langdd__btn .langdd__chev { width: 14px; height: 14px; stroke-width: 2.2; opacity: .8; transition: transform .25s var(--ease); }
+.langdd.is-open .langdd__chev { transform: rotate(180deg); }
+.langdd__list {
+  position: absolute; top: calc(100% + 10px); right: 0; z-index: 5; min-width: 184px; margin: 0; padding: 6px; list-style: none;
+  background: #fff; border-radius: 16px; box-shadow: 0 0 0 1px var(--line), 0 24px 48px -20px rgba(11, 18, 32, .35);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(.98); transform-origin: top right;
+  transition: opacity .18s, transform .2s var(--ease), visibility .18s;
+}
+.langdd.is-open .langdd__list { opacity: 1; visibility: visible; transform: none; }
+.langdd__list a {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 12px; border-radius: 10px;
+  font: 500 14.5px/1 var(--font); color: var(--ink-2); transition: background-color .15s, color .15s;
+}
+.langdd__list a:hover { background: var(--soft); color: var(--ink); }
+.langdd__list a[aria-current="true"] { color: var(--blue); font-weight: 600; }
+.langdd__list a[aria-current="true"]::after {
+  content: ""; flex: none; width: 16px; height: 16px; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.header.is-scrolled .langdd__btn, .header.is-open .langdd__btn { color: var(--ink-2); }
+.header.is-scrolled .langdd__btn:hover, .header.is-scrolled .langdd.is-open .langdd__btn,
+.header.is-open .langdd__btn:hover { background: rgba(4, 115, 227, .08); color: var(--blue); }
+
+/* если список не помещается слева (подвал на узком экране), он прижимается к левому краю кнопки */
+.langdd--start .langdd__list { left: 0; right: auto; transform-origin: top left; }
+/* подвал: светлая кнопка поменьше, список открывается вверх */
+.langdd--light .langdd__btn { height: 34px; padding: 0 8px 0 7px; font-size: 13px; color: var(--muted); }
+.langdd--light .langdd__btn svg { width: 16px; height: 16px; }
+.langdd--light .langdd__btn:hover, .langdd--light.is-open .langdd__btn { background: var(--soft); color: var(--ink); }
+.langdd--up .langdd__list { top: auto; bottom: calc(100% + 8px); transform: translateY(6px) scale(.98); transform-origin: bottom right; }
+.langdd--up.langdd--start .langdd__list { transform-origin: bottom left; }
+.langdd--up.is-open .langdd__list { transform: none; }
+.footer__bottom { align-items: center; }
+
+/* меню на телефоне: языки полными названиями, текущий — синий с галочкой */
+.header__nav .header__nav-lang { display: none; }
+@media (max-width: 639px) {
+  .header__lang { display: none; }
+  .header.is-open .header__nav .header__nav-lang { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+  .header.is-open .header__nav .header__nav-lang a {
+    display: inline-flex; align-items: center; gap: 6px; padding: 10px 14px; border-radius: 99px;
+    font: 500 15px/1 var(--font); color: var(--ink-2); background: var(--soft);
+  }
+  .header.is-open .header__nav .header__nav-lang a[aria-current="true"] { color: var(--blue); background: rgba(4, 115, 227, .08); font-weight: 600; }
+  .header.is-open .header__nav .header__nav-lang a[aria-current="true"]::after {
+    content: ""; flex: none; width: 15px; height: 15px; background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}

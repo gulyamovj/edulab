@@ -28,7 +28,7 @@ toggle.addEventListener('click', () => {
 });
 $$('.header__nav a', header).forEach(a => a.addEventListener('click', closeMenu));
 addEventListener('keydown', e => { if (e.key === 'Escape' && header.classList.contains('is-open')) { closeMenu(); toggle.focus(); } });
-matchMedia('(min-width: 1100px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+matchMedia('(min-width: 1280px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
 
 // текущий раздел подсвечивается в меню
 const navLinks = $$('.header__nav a[href^="#"]');
@@ -179,7 +179,7 @@ if (chart) {
   const show = i => {
     const [x, y] = pts[i];
     for (const el of [dot, tip]) { el.style.left = `${(x / W) * 100}%`; el.style.top = `${(y / H) * 100}%`; }
-    tip.textContent = `${days[i]} · ${vals[i]} мин`;
+    tip.textContent = `${days[i]} · ${vals[i]} ${chart.dataset.unit || 'мин'}`;
   };
   const peak = vals.indexOf(Math.max(...vals));
   show(peak);
@@ -439,3 +439,21 @@ if (readBar && prose) {
   addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
   addEventListener('resize', update);
 }
+
+/* ------------------------------------------------ переключатель языков: кнопка с глобусом и выпадающий список */
+$$('[data-langdd]').forEach(dd => {
+  const btn = $('.langdd__btn', dd);
+  const list = $('.langdd__list', dd);
+  const set = open => {
+    if (open) {   // список не должен уходить за левый край экрана (подвал на узком экране)
+      dd.classList.remove('langdd--start');
+      if (list.getBoundingClientRect().left < 8) dd.classList.add('langdd--start');
+    }
+    dd.classList.toggle('is-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+  };
+  btn.addEventListener('click', () => set(!dd.classList.contains('is-open')));
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+  dd.addEventListener('focusout', e => { if (!dd.contains(e.relatedTarget)) set(false); });
+  dd.addEventListener('keydown', e => { if (e.key === 'Escape' && dd.classList.contains('is-open')) { set(false); btn.focus(); } });
+});

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edulab — корпоративная LMS для обучения сотрудников в Узбекистане</title>
+  <meta name="description" content="Корпоративное обучение без сложного внедрения. Зарегистрируйтесь, добавьте сотрудников и запустите первый курс сегодня. 7 дней бесплатно. Ташкент, Узбекистан.">
+
+  <!-- Превью для соцсетей и мессенджеров -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Edulab">
+  <meta property="og:title" content="Edulab — корпоративное обучение без сложного внедрения">
+  <meta property="og:description" content="Зарегистрируйтесь, добавьте сотрудников и запустите первый курс сегодня. 7 дней бесплатно.">
+  <meta property="og:image" content="assets/img/screen-learner-hero.jpg">
+  <!-- TODO: когда появится домен, добавить canonical и hreflang (ru / uz) с полными адресами -->
+
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=v2-44">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ================= Шапка ================= -->
+  <header class="header">
+    <div class="header__bar">
+      <a class="header__logo" href="index.html" aria-label="Edulab — на главную">
+        <img src="assets/img/logo.svg" alt="Edulab Corp" width="98" height="28">
+      </a>
+
+      <nav class="header__nav" aria-label="Основное меню">
+        <a href="#features">Возможности</a>
+        <a href="#start">Как начать</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+        <a href="blog.html">Блог</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" aria-label="Язык сайта">
+          <a href="index.html" aria-current="true" lang="ru">RU</a>
+          <a href="uz/index.html" lang="uz">UZ</a>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="#login" data-link="login">Войти</a>
+        <a class="btn btn--primary btn--sm" href="#signup" data-link="signup">Начать бесплатно</a>
+      </div>
+
+      <button class="header__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__nav" aria-label="Мобильное меню">
+      <a href="#features">Возможности</a>
+      <a href="#start">Как начать</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#faq">FAQ</a>
+      <a href="blog.html">Блог</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a class="btn btn--primary" href="#signup" data-link="signup">
+        Начать бесплатно
+        <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
+      </a>
+      <a class="btn btn--ghost" href="#login" data-link="login">Войти</a>
+      <div class="lang-switch" aria-label="Язык сайта">
+        <a href="index.html" aria-current="true" lang="ru">RU</a>
+        <a href="uz/index.html" lang="uz">UZ</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ================= Блок 1. Первый экран ================= -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__content">
+          <span class="label reveal">Корпоративная LMS-платформа</span>
+          <h1 class="hero__title reveal" style="--delay: 0.08s">
+            Корпоративное обучение<br>
+            <span class="text-gradient">без сложного внедрения</span>
+          </h1>
+          <p class="hero__lead reveal" style="--delay: 0.16s">
+            Зарегистрируйтесь, добавьте сотрудников и запустите первый курс уже сегодня. Без своих серверов, IT-отдела и&nbsp;заявок на&nbsp;демо.
+          </p>
+          <div class="hero__buttons reveal" style="--delay: 0.24s">
+            <a class="btn btn--primary" href="#signup" data-link="signup">
+              Начать бесплатно
+              <span class="btn__arrow" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg></span>
+            </a>
+            <a class="btn btn--ghost" href="#start">Как это работает</a>
+          </div>
+          <ul class="hero__facts reveal" style="--delay: 0.32s">
+            <li>7 дней бесплатно</li>
+            <li>Регистрация по номеру телефона</li>
+            <li>Доступ сразу после регистрации</li>
+          </ul>
+        </div>
+
+        <div class="stage" aria-label="Интерфейс Edulab">
+
+          <div class="mock-window reveal" style="--delay: 0.35s">
+            <div class="mock-window__bar" aria-hidden="true"><i></i><i></i><i></i><span>Edulab Corp</span></div>
+            <img src="assets/img/screen-learner-hero.jpg" width="1440" height="950"
+                 alt="Главная страница сотрудника в Edulab: назначенные курсы, каталог и лента анонсов компании">
+          </div>
+
+          <div class="mock-phone reveal" style="--delay: 0.55s">
+            <div class="mock-phone__screen">
+              <img src="assets/img/app-main.jpg" width="780" height="3158"
+                   alt="Главный экран приложения Edulab: обязательный курс с прогрессом и статистика обучения">
+            </div>
+          </div>
+
+          <img class="mock-card reveal" style="--delay: 0.7s" src="assets/img/screen-workspace.png" width="426" height="562"
+               alt="Форма создания рабочего пространства: название компании, отрасль, размер команды и имя">
+        </div>
+      </div>
+    </section>
+
+{SECTIONS}
+  </main>
+
+{FOOTER}
+
+  <script src="assets/js/main.js?v=v2-44" defer></script>
+</body>
+</html>

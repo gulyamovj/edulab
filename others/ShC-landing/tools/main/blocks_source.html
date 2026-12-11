@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edulab — корпоративная LMS для обучения сотрудников в Узбекистане</title>
+  <meta name="description" content="Корпоративное обучение без сложного внедрения. Зарегистрируйтесь, добавьте сотрудников и запустите первый курс сегодня. 7 дней бесплатно. Ташкент, Узбекистан.">
+
+  <!-- Превью для соцсетей и мессенджеров -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Edulab">
+  <meta property="og:title" content="Edulab — корпоративное обучение без сложного внедрения">
+  <meta property="og:description" content="Зарегистрируйтесь, добавьте сотрудников и запустите первый курс сегодня. 7 дней бесплатно.">
+  <meta property="og:image" content="assets/img/screen-learner-home.jpg">
+  <!-- TODO: когда появится домен, добавить canonical и hreflang (ru / uz) с полными адресами -->
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261125-2">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- ================= Шапка ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="Edulab — на главную">
+        <img src="assets/img/logo.svg" alt="Edulab Corp" width="98" height="28">
+      </a>
+
+      <nav class="header__nav" aria-label="Основное меню">
+        <a href="#features">Возможности</a>
+        <a href="#start">Как начать</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+        <a href="blog.html">Блог</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" aria-label="Язык сайта">
+          <a href="index.html" aria-current="true" lang="ru">RU</a>
+          <a href="uz/index.html" lang="uz">UZ</a>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="#login" data-link="login">Войти</a>
+        <a class="btn btn--primary btn--sm" href="#signup" data-link="signup">Начать бесплатно</a>
+      </div>
+
+      <button class="header__burger" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-menu__nav" aria-label="Мобильное меню">
+      <a href="#features">Возможности</a>
+      <a href="#start">Как начать</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#faq">FAQ</a>
+      <a href="blog.html">Блог</a>
+    </nav>
+    <div class="mobile-menu__actions">
+      <a class="btn btn--primary" href="#signup" data-link="signup">Начать бесплатно</a>
+      <a class="btn btn--secondary" href="#login" data-link="login">Войти</a>
+      <div class="lang-switch" aria-label="Язык сайта">
+        <a href="index.html" aria-current="true" lang="ru">RU</a>
+        <a href="uz/index.html" lang="uz">UZ</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ================= Блок 1. Первый экран ================= -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow">Корпоративная LMS-платформа</span>
+          <h1 class="hero__title">
+            Корпоративное обучение <span class="hero__title-accent">без&nbsp;сложного внедрения</span>
+          </h1>
+          <p class="hero__lead">
+            Зарегистрируйтесь, добавьте сотрудников и запустите первый курс уже сегодня. Без своих серверов, IT-отдела и заявок на демо.
+          </p>
+          <div class="hero__buttons">
+            <a class="btn btn--primary btn--lg" href="#signup" data-link="signup">Начать бесплатно</a>
+            <a class="btn btn--secondary btn--lg" href="#start">Как это работает</a>
+          </div>
+          <ul class="checks hero__checks">
+            <li>7 дней бесплатно</li>
+            <li>Регистрация по номеру телефона</li>
+            <li>Доступ сразу после регистрации</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="window">
+            <div class="window__bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span>Edulab Corp</span>
+            </div>
+            <img src="assets/img/screen-learner-home.jpg" width="1440" height="958"
+                 alt="Главная страница сотрудника в Edulab: назначенные курсы, каталог и лента анонсов компании">
+          </div>
+          <img class="hero__card" src="assets/img/screen-workspace.png" width="426" height="562"
+               alt="Форма создания рабочего пространства: название компании, отрасль, размер команды и имя">
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 1.1. О команде ================= -->
+    <section class="section team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="team__inner">
+          <div class="section__head team__intro">
+            <span class="label">О команде</span>
+            <h2 class="section__title" id="team-title">Делаем LMS в&nbsp;Ташкенте</h2>
+            <p class="section__lead">Edulab — команда из Ташкента. Семь лет мы делаем системы обучения для университетов. Edulab Corp вырос из этого опыта: мы убрали всё лишнее и оставили то, что нужно компаниям.</p>
+            <a class="btn btn--primary" href="#signup" data-link="signup">Начать бесплатно</a>
+          </div>
+
+          <!-- «7 лет» подтверждено 29.11.2026. TODO: проверить актуальность 20 и 10+ (взяты со старого сайта 2024 года) -->
+          <ul class="team__bento">
+            <li class="team__tile team__tile--accent reveal">
+              <!-- отсчитывается только цифра, «лет» стоит рядом мелко -->
+              <b class="team__num"><span data-count>7</span><small class="team__unit">лет</small></b>
+              <div class="team__text">
+                <span class="team__name">Лет опыта</span>
+                <span class="team__note">Создаём системы обучения для вузов и компаний</span>
+              </div>
+            </li>
+            <li class="team__tile reveal">
+              <b class="team__num" data-count>20</b>
+              <div class="team__text">
+                <span class="team__name">Специалистов</span>
+                <span class="team__note">Разрабатываем, поддерживаем и развиваем платформу</span>
+              </div>
+            </li>
+            <li class="team__tile reveal">
+              <b class="team__num" data-count>10+</b>
+              <div class="team__text">
+                <span class="team__name">Проектов</span>
+                <span class="team__note">Образовательные платформы, которые мы запустили</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Лента логотипов университетов. TODO: получить согласие вузов на показ логотипов -->
+        <div class="clients__marquee" data-marquee>
+          <ul class="clients__track" aria-label="Университеты, которые пользуются решениями Edulab">
+            <li class="clients__tile"><img src="assets/img/logos/team.svg" width="77" height="25" alt="TEAM University"></li>
+            <li class="clients__tile"><img src="assets/img/logos/udea.svg" width="110" height="27" alt="UDEA"></li>
+            <li class="clients__tile"><img class="is-tall" src="assets/img/logos/isft.png?v=2" width="240" height="186" alt="ISFT"></li>
+            <li class="clients__tile"><img src="assets/img/logos/idu.png?v=2" width="350" height="100" alt="IDU — International Digital University"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 3. Что такое Edulab ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="section__title">Всё обучение компании в&nbsp;одной цифровой среде</h2>
+          <p class="section__lead">Edulab связывает структуру компании, людей и обучение: каждый видит своё, а руководство видит общую картину.</p>
+        </div>
+
+        <div class="grid grid--4">
+          <article class="card card--muted">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M15 9h2a2 2 0 0 1 2 2v10M9 7h2M9 11h2M9 15h2"/></svg>
+            </span>
+            <h3 class="card__title">Организация</h3>
+            <p class="card__text">Структура компании и департаменты.</p>
+          </article>
+          <article class="card card--muted">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20l4-4 4 4M7 8.5h7M7 11.5h4"/></svg>
+            </span>
+            <h3 class="card__title">Инструкторы</h3>
+            <p class="card__text">Создают курсы и делятся опытом.</p>
+          </article>
+          <article class="card card--muted">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>
+            </span>
+            <h3 class="card__title">Сотрудники</h3>
+            <p class="card__text">Учатся по назначенным курсам.</p>
+          </article>
+          <article class="card card--muted">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20v-6M11 20V9M16 20V4M6 10l5-4 5-2"/></svg>
+            </span>
+            <h3 class="card__title">Обучение</h3>
+            <p class="card__text">Доступ к курсам и прогресс каждого.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 4. Как начать ================= -->
+    <!-- На широком и высоком экране секция закрепляется, этапы сменяются в одной карточке
+         (скрипт в main.js). На телефоне, планшете и без анимации — карточки друг под другом. -->
+    <section class="section section--alt launch" id="start" data-launch>
+      <div class="launch__track">
+        <div class="launch__stage">
+          <div class="container">
+            <div class="section__head section__head--center launch__head">
+              <h2 class="section__title">Запуск за 4&nbsp;шага</h2>
+            </div>
+
+            <ol class="launch__progress" aria-hidden="true">
+              <li>Регистрация</li>
+              <li>Рабочее пространство</li>
+              <li>Добавление команды</li>
+              <li>Начало обучения</li>
+            </ol>
+
+            <ol class="launch__steps">
+              <li class="launch-step reveal">
+                <div class="launch-step__text">
+                  <span class="launch-step__num" aria-hidden="true">01<span> / 04</span></span>
+                  <h3 class="launch-step__title">Регистрация</h3>
+                  <p class="launch-step__desc">Вводите номер телефона и код из SMS. Без паролей и писем на почту.</p>
+                </div>
+                <div class="launch-step__media launch-step__media--form">
+                  <img src="assets/img/screen-signup.png" width="852" height="708" loading="lazy"
+                       alt="Вход в Edulab по номеру телефона">
+                </div>
+              </li>
+              <li class="launch-step reveal">
+                <div class="launch-step__text">
+                  <span class="launch-step__num" aria-hidden="true">02<span> / 04</span></span>
+                  <h3 class="launch-step__title">Рабочее пространство</h3>
+                  <p class="launch-step__desc">Одна короткая форма: название компании, отрасль, размер команды и ваше имя. Нажимаете «Создать», и платформа готова. Отделы и должности можно добавить сразу или позже.</p>
+                </div>
+                <div class="launch-step__media launch-step__media--form">
+                  <img src="assets/img/screen-workspace.png" width="852" height="1124" loading="lazy"
+                       alt="Форма создания рабочего пространства: название компании, отрасль, размер команды и имя">
+                </div>
+              </li>
+              <li class="launch-step reveal">
+                <div class="launch-step__text">
+                  <span class="launch-step__num" aria-hidden="true">03<span> / 04</span></span>
+                  <h3 class="launch-step__title">Добавление команды</h3>
+                  <p class="launch-step__desc">Добавляете сотрудников и инструкторов, назначаете роли.</p>
+                </div>
+                <div class="launch-step__media launch-step__media--app">
+                  <img src="assets/img/screen-org-settings.jpg" width="1440" height="1343" loading="lazy"
+                       alt="Настройки организации: данные компании, фирменный цвет, логотипы и шрифты">
+                </div>
+              </li>
+              <li class="launch-step reveal">
+                <div class="launch-step__text">
+                  <span class="launch-step__num" aria-hidden="true">04<span> / 04</span></span>
+                  <h3 class="launch-step__title">Начало обучения</h3>
+                  <p class="launch-step__desc">Создаёте курсы, назначаете их сотрудникам и следите за прогрессом.</p>
+                </div>
+                <div class="launch-step__media launch-step__media--app">
+                  <img src="assets/img/screen-course-audience.jpg" width="1440" height="1000" loading="lazy"
+                       alt="Настройки курса: тип записи, обязательное обучение, срок доступа и выбор аудитории">
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="steps__footer">
+          <p>Не нужны внедренцы, консультанты и технические специалисты. Если что-то непонятно, поможем по телефону.</p>
+          <a class="btn btn--primary btn--lg" href="#signup" data-link="signup">Начать бесплатно</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 5. Для кого внутри компании ================= -->
+    <section class="section role-stack-section" id="roles">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="section__title">У каждого свой кабинет и&nbsp;свои задачи</h2>
+        </div>
+
+        <div class="role-stack" data-role-stack>
+          <article class="role-card">
+            <div class="window window--screen">
+              <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>Моё обучение</span></div>
+              <img src="assets/img/screen-my-learning.jpg" width="1440" height="992" loading="lazy"
+                   alt="Страница «Моё обучение»: серия дней, график времени обучения, статистика и назначенные курсы">
+            </div>
+            <div class="role-card__text">
+              <span class="role-card__num" aria-hidden="true">01</span>
+              <h3 class="role__title">Сотрудник</h3>
+              <p class="role__lead">Учится в удобное время, с компьютера или телефона.</p>
+              <ul class="bullets">
+                <li>Назначенные и обязательные курсы на главной, кнопка «Продолжить» с места, где остановился</li>
+                <li>Каталог курсов компании: на открытые курсы можно записаться самому</li>
+                <li>Личная статистика: время обучения, пройденные уроки и тесты, средний балл</li>
+                <li>Серия дней обучения, которая мотивирует заниматься регулярно</li>
+                <li>Сертификат после прохождения курса</li>
+                <li>Анонсы компании и чаты</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-card">
+            <div class="window window--screen">
+              <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки курса</span></div>
+              <img src="assets/img/screen-course-audience.jpg" width="1440" height="1000" loading="lazy"
+                   alt="Настройки курса: тип записи, обязательное обучение, срок доступа и выбор аудитории">
+            </div>
+            <div class="role-card__text">
+              <span class="role-card__num" aria-hidden="true">02</span>
+              <h3 class="role__title">Инструктор</h3>
+              <p class="role__lead">Делится опытом и обучает коллег.</p>
+              <ul class="bullets">
+                <li>Собирает курс из глав и уроков: видео, текст, файлы, тесты</li>
+                <li>Перед публикацией видит, что ещё не заполнено в курсе</li>
+                <li>Выбирает, для кого курс: вся компания, отделы или конкретные сотрудники</li>
+                <li>Делает курс обязательным и задаёт срок доступа</li>
+                <li>Видит прогресс каждого ученика</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-card">
+            <div class="window window--screen">
+              <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>Настройки организации</span></div>
+              <img src="assets/img/screen-org-settings.jpg" width="1440" height="1343" loading="lazy"
+                   alt="Настройки организации: данные компании, фирменный цвет, логотипы и шрифты">
+            </div>
+            <div class="role-card__text">
+              <span class="role-card__num" aria-hidden="true">03</span>
+              <h3 class="role__title">Администратор</h3>
+              <p class="role__lead">Управляет компанией на платформе.</p>
+              <ul class="bullets">
+                <li>Сотрудники, отделы и должности</li>
+                <li>Роли и права доступа</li>
+                <li>Анонсы для всей компании или отдельных групп</li>
+                <li>Брендинг: цвет, логотип и шрифты компании</li>
+                <li>Подписка, оплата и история платежей</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 6. Ваши эксперты — ваши инструкторы ================= -->
+    <section class="section section--tight" id="experts">
+      <div class="container">
+        <div class="panel">
+          <div>
+            <h2 class="section__title">Знания экспертов работают на&nbsp;всю команду</h2>
+            <p class="panel__text">Лучшие специалисты компании становятся инструкторами: создают курсы и обучают коллег. Опыт остаётся в компании, даже когда сотрудник уходит.</p>
+          </div>
+          <ul class="panel__points">
+            <li class="panel__point">
+              <b>Без методистов</b>
+              <span>Курсы пишут те, кто знает работу изнутри.</span>
+            </li>
+            <li class="panel__point">
+              <b>Несколько инструкторов</b>
+              <span>Свои в каждом отделе, на тарифе Large и выше.</span>
+            </li>
+            <li class="panel__point">
+              <b>Прогресс на виду</b>
+              <span>Видно, кто прошёл курс, а кому нужно повторить.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 7. Обучение и общение ================= -->
+    <section class="section" id="communication">
+      <div class="container split">
+        <div>
+          <h2 class="section__title">Учёба, чаты и новости в&nbsp;одном месте</h2>
+          <p class="section__lead">Без переключения между LMS, мессенджером и рассылкой.</p>
+
+          <ul class="feature-list">
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2V5z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Обучение</h3>
+                <p class="feature__text">Курсы и личный прогресс.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Чаты</h3>
+                <p class="feature__text">Вопрос инструктору прямо из урока.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4a1 1 0 0 0 1 1h2l7 4.5v-15L7 9H5a1 1 0 0 0-1 1z"/><path d="M18 8.5a5 5 0 0 1 0 7"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Анонсы</h3>
+                <p class="feature__text">Новости для всей компании или отдельных групп.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="device-stack">
+          <div class="window">
+            <div class="window__bar" aria-hidden="true"><i></i><i></i><i></i><span>Анонсы</span></div>
+            <img src="assets/img/screen-announcements.jpg" width="1440" height="944" loading="lazy"
+                 alt="Список анонсов компании с аудиторией: все сотрудники, отдел, новые сотрудники, руководители">
+          </div>
+          <div class="phone">
+            <img src="assets/img/app-chat.png" width="780" height="1690" loading="lazy"
+                 alt="Чат с инструктором в мобильном приложении Edulab">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 8. Мобильное приложение ================= -->
+    <!-- TODO: добавить кнопки App Store и Google Play, когда появятся ссылки на приложение -->
+    <section class="section section--alt" id="app">
+      <div class="container split split--reverse">
+        <div>
+          <h2 class="section__title">Обучение всегда под рукой</h2>
+          <p class="section__lead">Учиться можно в офисе, в дороге и даже без интернета.</p>
+
+          <ul class="feature-list feature-list--grid">
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Вход за минуту</h3>
+                <p class="feature__text">Телефон или почта и код из SMS, без паролей.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5L12 3.5l8.5 7V20a1 1 0 0 1-1 1h-4.5v-6h-6v6H4.5a1 1 0 0 1-1-1v-9.5z"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Всё на главной</h3>
+                <p class="feature__text">Курсы, прогресс и кнопка «Продолжить». Серия дней и сертификаты.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4a1 1 0 0 0 1 1h2l7 4.5v-15L7 9H5a1 1 0 0 0-1 1z"/><path d="M18 8.5a5 5 0 0 1 0 7"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Новости компании</h3>
+                <p class="feature__text">Анонсы в приложении, с комментариями.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M10 9.2v5.6l4.8-2.8L10 9.2z"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Видео, тексты и тесты</h3>
+                <p class="feature__text">Результат теста виден сразу.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Чат с инструктором</h3>
+                <p class="feature__text">Вопрос прямо из урока.</p>
+              </div>
+            </li>
+            <li class="feature">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4 17v2.5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V17"/></svg>
+              </span>
+              <div>
+                <h3 class="feature__title">Без интернета</h3>
+                <p class="feature__text">Видео можно скачать заранее и смотреть офлайн.</p>
+              </div>
+            </li>
+          </ul>
+
+          <p class="app-note">Узбекский, русский и английский. Светлая и тёмная тема.</p>
+        </div>
+
+        <div class="split__visual phones">
+          <div class="phone phone--crop">
+            <img src="assets/img/app-main.jpg" width="780" height="3158" loading="lazy"
+                 alt="Главный экран приложения Edulab: обязательный курс с прогрессом и статистика обучения">
+          </div>
+          <div class="phone phone--crop">
+            <img src="assets/img/app-downloads.png" width="780" height="1704" loading="lazy"
+                 alt="Настройки загрузки видео в приложении: качество, загрузка только по Wi-Fi, занятое место">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 9. Без IT-инфраструктуры ================= -->
+    <!-- Метка стоит в разметке: сборщик ставит метки только перед .section__title -->
+    <section class="section" id="no-it" aria-labelledby="strike-title">
+      <div class="container">
+        <span class="label">Инфраструктура</span>
+        <div class="strike">
+          <div>
+            <p class="strike__kicker">Не нужно:</p>
+            <ul class="strike__list">
+              <li class="strike__word reveal">Сервер</li>
+              <li class="strike__word reveal">Развёртывание</li>
+              <li class="strike__word reveal">Настройка</li>
+              <li class="strike__word reveal">Обслуживание</li>
+            </ul>
+          </div>
+          <div class="strike__claim reveal">
+            <h2 class="strike__title" id="strike-title">Технику мы берём на&nbsp;себя</h2>
+            <p class="strike__text">Обновления, безопасность и поддержка входят в тариф.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 10. Возможности ================= -->
+    <!-- TODO: добавить карточку «Отчёты и аналитика по отделам», когда в макетах появятся экраны отчётов -->
+    <section class="section section--alt" id="features">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="section__title">Всё для обучения сотрудников</h2>
+        </div>
+
+        <div class="features">
+          <article class="feature-card feature-card--accent feature-card--wide">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8" r="3.5"/><path d="M3 20a6.5 6.5 0 0 1 11.5-4.2M18.5 13v6M15.5 16h6"/></svg>
+            </span>
+            <h3 class="card__title">Курсы новичкам автоматически</h3>
+            <p class="card__text">Назначьте курс отделу, и каждый новичок получит его сам.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11M7.5 10l4.5 4.5 4.5-4.5M4 17v2.5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V17"/></svg>
+            </span>
+            <h3 class="card__title">Обучение без интернета</h3>
+            <p class="card__text">Видео можно скачать и смотреть офлайн.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 4.5-9 4.5-9-4.5L12 3z"/><path d="M3 12l9 4.5 9-4.5M3 16.5L12 21l9-4.5"/></svg>
+            </span>
+            <h3 class="card__title">Конструктор курсов</h3>
+            <p class="card__text">Уроки из видео, текста, файлов и тестов.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="0.8" fill="currentColor"/></svg>
+            </span>
+            <h3 class="card__title">Гибкое назначение</h3>
+            <p class="card__text">Всей компании, отделу или конкретным людям. Открытые курсы — в каталоге.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>
+            </span>
+            <h3 class="card__title">Обязательное обучение</h3>
+            <p class="card__text">Пометка «обязательный курс» и срок доступа.</p>
+            <span class="plan-tag">Medium и выше</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.3L7 21l5-2.5 5 2.5-1.5-7.7"/></svg>
+            </span>
+            <h3 class="card__title">Тесты и сертификаты</h3>
+            <p class="card__text">Проверка знаний и сертификат за курс.</p>
+            <span class="plan-tag">Medium и выше</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20v-6M11 20V9M16 20V4"/></svg>
+            </span>
+            <h3 class="card__title">Личная статистика</h3>
+            <p class="card__text">Время, уроки, баллы за тесты и серия дней.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+            </span>
+            <h3 class="card__title">Анонсы и чаты</h3>
+            <p class="card__text">Новости с комментариями и чаты для вопросов.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2"/></svg>
+            </span>
+            <h3 class="card__title">Структура компании</h3>
+            <p class="card__text">Отделы, должности, роли и права доступа.</p>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z"/><circle cx="7.5" cy="11" r="1" fill="currentColor"/><circle cx="10.5" cy="7" r="1" fill="currentColor"/><circle cx="15" cy="7.5" r="1" fill="currentColor"/></svg>
+            </span>
+            <h3 class="card__title">Свой брендинг</h3>
+            <p class="card__text">Ваш цвет, логотипы и шрифты.</p>
+            <span class="plan-tag">Large и выше</span>
+          </article>
+
+          <article class="feature-card">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg>
+            </span>
+            <h3 class="card__title">Три языка и тёмная тема</h3>
+            <p class="card__text">Узбекский, русский и английский.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 11. Тарифы ================= -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <h2 class="section__title">Выберите тариф под размер команды</h2>
+          <p class="section__lead">7 дней бесплатно. Тариф выбираете после демо-периода.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan">
+            <h3 class="plan__name">Small</h3>
+            <p class="plan__size">до 10 сотрудников</p>
+            <p class="plan__price">59&nbsp;999 <small>сум</small></p>
+            <p class="plan__per">за сотрудника в месяц</p>
+            <p class="plan__total">Пакет: 599&nbsp;990 сум в месяц за 10 сотрудников</p>
+            <ul class="bullets">
+              <li>До 5 активных курсов</li>
+              <li>Управление пользователями</li>
+              <li>Поддержка по email</li>
+            </ul>
+            <a class="btn btn--secondary" href="#signup" data-link="signup">Начать бесплатно</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Medium</h3>
+            <p class="plan__size">11–50 сотрудников</p>
+            <p class="plan__price">119&nbsp;999 <small>сум</small></p>
+            <p class="plan__per">за сотрудника в месяц</p>
+            <p class="plan__total">Пакет: 5&nbsp;999&nbsp;950 сум в месяц за 50 сотрудников</p>
+            <ul class="bullets">
+              <li class="is-base">Всё из Small</li>
+              <li>Обязательное обучение</li>
+              <li>Оценка знаний по курсам</li>
+              <li>Сертификаты</li>
+            </ul>
+            <a class="btn btn--secondary" href="#signup" data-link="signup">Начать бесплатно</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Популярный</span>
+            <h3 class="plan__name">Large</h3>
+            <p class="plan__size">51–100 сотрудников</p>
+            <p class="plan__price">89&nbsp;999 <small>сум</small></p>
+            <p class="plan__per">за сотрудника в месяц</p>
+            <p class="plan__hint">Самая выгодная цена за сотрудника</p>
+            <p class="plan__total">Пакет: 8&nbsp;999&nbsp;900 сум в месяц за 100 сотрудников</p>
+            <ul class="bullets">
+              <li class="is-base">Всё из Medium</li>
+              <li>Расширенные отчёты</li>
+              <li>Несколько инструкторов</li>
+              <li>Аналитика по департаментам</li>
+              <li>Свой брендинг</li>
+            </ul>
+            <a class="btn btn--primary" href="#signup" data-link="signup">Начать бесплатно</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">Enterprise</h3>
+            <p class="plan__size">больше 100 сотрудников</p>
+            <p class="plan__price">По запросу</p>
+            <p class="plan__per">индивидуальные условия</p>
+            <ul class="bullets">
+              <li class="is-base">Всё из Large</li>
+              <li>Без лимита сотрудников</li>
+              <li>Персональный менеджер</li>
+              <li>Индивидуальное подключение</li>
+              <li>Расширенная безопасность</li>
+            </ul>
+            <a class="btn btn--secondary" href="tel:+998909727214">Связаться с нами</a>
+          </article>
+        </div>
+
+        <p class="pricing__note">7 дней бесплатно на любом тарифе. Оплачивается пакет целиком по верхней границе тарифа.</p>
+      </div>
+    </section>
+
+    <!-- ================= Блок 12. Частые вопросы ================= -->
+    <section class="section section--alt" id="faq">
+      <div class="container faq">
+        <div class="faq__aside">
+          <h2 class="section__title">Частые вопросы</h2>
+          <p>Не нашли ответ? Позвоните в отдел продаж: <a href="tel:+998909727214">+998 (90) 972 72 14</a></p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item" open>
+            <summary>Что нужно, чтобы начать?</summary>
+            <p class="faq__answer">Только номер телефона. Регистрируетесь и сразу попадаете в платформу. Устанавливать ничего не нужно.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Сколько стоит?</summary>
+            <p class="faq__answer">От 59 999 сум за сотрудника в месяц. Оплачивается пакет по верхней границе тарифа: например, Medium стоит 5 999 950 сум в месяц за 50 сотрудников. Первые 7 дней бесплатно.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Что будет после демо-периода?</summary>
+            <p class="faq__answer">После окончания демо-периода с вами свяжется наш специалист: узнает, как всё прошло, и ответит на вопросы. Если решите продолжить, оформим подписку на подходящий тариф, и все курсы, сотрудники и прогресс сохранятся. Если нет, данные вашей компании будут удалены.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Нужен ли IT-специалист?</summary>
+            <p class="faq__answer">Нет. Платформа работает на наших серверах, а настройку компании, сотрудников и курсов делает администратор через обычный интерфейс.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Как сотрудник попадает на платформу?</summary>
+            <p class="faq__answer">Администратор добавляет его в компанию. После этого сотрудник входит по номеру телефона или почте с кодом из SMS, пароль не нужен.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Кто создаёт курсы?</summary>
+            <p class="faq__answer">Инструкторы, то есть ваши сотрудники с ролью «Инструктор». Они создают курсы, управляют ими и видят прогресс учеников.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Какие материалы можно добавлять в курсы?</summary>
+            <p class="faq__answer">Видео, текст и файлы. Для проверки знаний есть тесты.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Как сотрудники узнают о курсах?</summary>
+            <p class="faq__answer">Инструктор выбирает, для кого курс: вся компания, отделы или конкретные сотрудники. Курс сразу появляется у них на главной и в уведомлениях. Если курс назначен на всю компанию или отдел, новые сотрудники получают его автоматически.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Можно ли учиться с телефона?</summary>
+            <p class="faq__answer">Да. В приложении Edulab сотрудник проходит курсы, сдаёт тесты, получает сертификаты, пишет инструктору, читает анонсы компании и скачивает видео, чтобы смотреть без интернета. Инструкторы и администраторы работают в веб-версии.</p>
+          </details>
+          <details class="faq__item">
+            <summary>На каких языках работает платформа?</summary>
+            <p class="faq__answer">На узбекском, русском и английском. Каждый сотрудник может выбрать удобный ему язык.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Можно ли оформить платформу в стиле компании?</summary>
+            <p class="faq__answer">Да. На тарифе Large и выше можно выбрать фирменный цвет, загрузить логотип и задать шрифты.</p>
+          </details>
+          <!-- TODO: когда станет известно, где хранятся данные, добавить страну и соответствие закону «О персональных данных» -->
+          <details class="faq__item">
+            <summary>Где хранятся данные?</summary>
+            <p class="faq__answer">Платформа работает на серверах Edulab, своё оборудование компании не нужно. Доступ к данным разграничен по ролям: сотрудник, инструктор и администратор видят только то, что относится к их работе.</p>
+          </details>
+          <details class="faq__item">
+            <summary>Чем Edulab отличается от других LMS?</summary>
+            <p class="faq__answer">Не нужны внедрение, заявка и ожидание демо: вы регистрируетесь и пользуетесь сразу. Плюс в одном приложении есть обучение, чат с инструктором и анонсы компании, а видео можно смотреть без интернета.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Блок 13. Финальный призыв ================= -->
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta">
+          <h2 class="section__title">Готовы организовать обучение в&nbsp;своей компании?</h2>
+          <p class="cta__text">Зарегистрируйтесь в Edulab, настройте рабочее пространство и начните развивать команду уже сегодня.</p>
+          <a class="btn btn--primary btn--lg" href="#signup" data-link="signup">Начать бесплатно: 7 дней</a>
+          <p class="cta__phone">Остались вопросы? Отдел продаж: <a href="tel:+998909727214">+998 (90) 972 72 14</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= Подвал ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="assets/img/logo.svg" alt="Edulab Corp" width="98" height="28">
+          <p>Корпоративная LMS-платформа для обучения сотрудников. Ташкент, Узбекистан.</p>
+        </div>
+
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3>Продукт</h3>
+            <ul>
+              <li><a href="#features">Возможности</a></li>
+              <li><a href="#start">Как начать</a></li>
+              <li><a href="#pricing">Тарифы</a></li>
+              <li><a href="#faq">Частые вопросы</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3>Ресурсы</h3>
+            <ul>
+              <li><a href="blog.html">Блог</a></li>
+              <li><a href="#signup" data-link="signup">Регистрация</a></li>
+              <li><a href="#login" data-link="login">Вход</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3>Контакты</h3>
+            <ul>
+              <li><a href="tel:+998909727214">+998 (90) 972 72 14</a></li>
+              <li>Отдел продаж</li>
+              <li>Ташкент, Узбекистан</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Edulab</p>
+        <div class="footer__legal">
+          <a href="#privacy">Политика конфиденциальности</a>
+          <a href="#terms">Условия использования</a>
+        </div>
+        <div class="lang-switch" aria-label="Язык сайта">
+          <a href="index.html" aria-current="true" lang="ru">RU</a>
+          <a href="uz/index.html" lang="uz">UZ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=20261125-2" defer></script>
+</body>
+</html>
